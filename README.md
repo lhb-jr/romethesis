@@ -5,40 +5,55 @@ A forensic, source-critical taxonomy and literary dependency model mapping the c
 
 ## Canonical Dependency Graph
 
+
 ```mermaid
 graph TD
-    EXT["<b>External Classical & Jewish Control Corpus</b><br/>Josephus, Homer, Euripides, LXX, Philo,<br/>Seneca, Cicero/Demosthenes, Stoic Diatribe, Pliny/Menander"]
+    EXT["<b>External Classical & Jewish Sources</b><br/>Josephus, Homer, Euripides, LXX, Philo,<br/>Seneca, Cicero/Demosthenes, Stoic Diatribe, Pliny/Menander"]
 
-    EXT --> MARK["<b>Gospel of Mark</b><br/><i>Generative Narrative Parent Node</i>"]
-    EXT --> MATT_LUKE
+    MARK["<b>Gospel of Mark</b><br/><i>Narrative Archetype</i>"]
+    MATT_LUKE["<b>Matthew & Luke-Acts</b><br/><i>Narrative & Apostolic Expansion</i>"]
+
+    COR1["<b>1 Corinthians</b><br/><i>Root: Ecclesiology / Stoic Casuistry</i>"]
+    THESS1["<b>1 Thessalonians</b><br/><i>Root: Parousia / Consolation</i>"]
+    PHLM["<b>Philemon</b><br/><i>Root: Legal / Patronage</i>"]
+    JOHN["<b>Gospel of John</b><br/><i>Theological Rewrite of Synoptics</i>"]
+
+    GAL["<b>Galatians</b><br/><i>Polemical Spin-off</i>"]
+    ROM["<b>Romans</b><br/><i>Systematic Treatise</i>"]
+    COR2["<b>2 Corinthians</b><br/><i>Sequel / Apologia</i>"]
+    THESS2["<b>2 Thessalonians</b><br/><i>Apocalyptic Correction</i>"]
+
+    COL["<b>Colossians</b><br/><i>Cosmic Head + Philemon Cast</i>"]
+    EPH["<b>Ephesians</b><br/><i>Liturgical Expansion</i>"]
+    PAST["<b>Pastoral Epistles</b><br/><i>1 & 2 Timothy, Titus — Institutional Domestication</i>"]
+
+    EXT --> MARK
     EXT --> COR1
     EXT --> THESS1
     EXT --> PHLM
 
-    MARK --> MATT_LUKE["<b>Matthew & Luke-Acts</b><br/><i>Narrative & Apostolic Expansion</i>"]
-    MARK --> JOHN["<b>Gospel of John</b><br/><i>Philosophical Rewrite</i>"]
+    MARK --> MATT_LUKE
     MARK --> GAL
+    MARK --> JOHN
 
+    MATT_LUKE --> COR1
+    MATT_LUKE --> THESS1
     MATT_LUKE --> JOHN
-    MATT_LUKE --> COR1["<b>1 Corinthians</b><br/><i>Root Node: Ecclesiology & Stoic Casuistry</i>"]
-    MATT_LUKE --> THESS1["<b>1 Thessalonians</b><br/><i>Root Node: Consolation & Parousia</i>"]
 
-    PHLM["<b>Philemon</b><br/><i>Root Node: Legal & Patronage</i>"] --> COL
-
-    COR1 --> GAL["<b>Galatians</b><br/><i>Polemical Spin-off</i>"]
-    COR1 --> ROM["<b>Romans</b><br/><i>Systematic Treatise</i>"]
-    COR1 --> COR2["<b>2 Corinthians</b><br/><i>Sequel & Apologia</i>"]
+    COR1 --> GAL
+    COR1 --> ROM
+    COR1 --> COR2
     COR1 --> COL
 
-    THESS1 --> THESS2["<b>2 Thessalonians</b><br/><i>Apocalyptic Correction</i>"]
-    THESS1 --> COR1
-
     ROM --> GAL
-    ROM --> COL["<b>Colossians</b><br/><i>Cosmic Head + Philemon Cast</i>"]
-    GAL --> COL
 
-    COL --> EPH["<b>Ephesians</b><br/><i>Liturgical Expansion</i>"]
-    EPH --> PAST["<b>Pastoral Epistles</b><br/><i>1 & 2 Timothy, Titus</i>"]
+    THESS1 --> THESS2
+    THESS1 --> COL
+
+    PHLM --> COL
+
+    COL --> EPH
+    EPH --> PAST
 ```
 ## Overview
 
