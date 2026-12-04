@@ -2,6 +2,44 @@
 
 A forensic, source-critical taxonomy and literary dependency model mapping the compositional mechanics of the New Testament canon against contemporaneous Greco-Roman and Hellenistic-Jewish literature.
 
+
+## Canonical Dependency Graph
+
+```mermaid
+graph TD
+    EXT["<b>External Classical & Jewish Control Corpus</b><br/>Josephus, Homer, Euripides, LXX, Philo,<br/>Seneca, Cicero/Demosthenes, Stoic Diatribe, Pliny/Menander"]
+
+    EXT --> MARK["<b>Gospel of Mark</b><br/><i>Generative Narrative Parent Node</i>"]
+    EXT --> MATT_LUKE
+    EXT --> COR1
+    EXT --> THESS1
+    EXT --> PHLM
+
+    MARK --> MATT_LUKE["<b>Matthew & Luke-Acts</b><br/><i>Narrative & Apostolic Expansion</i>"]
+    MARK --> JOHN["<b>Gospel of John</b><br/><i>Philosophical Rewrite</i>"]
+    MARK --> GAL
+
+    MATT_LUKE --> JOHN
+    MATT_LUKE --> COR1["<b>1 Corinthians</b><br/><i>Root Node: Ecclesiology & Stoic Casuistry</i>"]
+    MATT_LUKE --> THESS1["<b>1 Thessalonians</b><br/><i>Root Node: Consolation & Parousia</i>"]
+
+    PHLM["<b>Philemon</b><br/><i>Root Node: Legal & Patronage</i>"] --> COL
+
+    COR1 --> GAL["<b>Galatians</b><br/><i>Polemical Spin-off</i>"]
+    COR1 --> ROM["<b>Romans</b><br/><i>Systematic Treatise</i>"]
+    COR1 --> COR2["<b>2 Corinthians</b><br/><i>Sequel & Apologia</i>"]
+    COR1 --> COL
+
+    THESS1 --> THESS2["<b>2 Thessalonians</b><br/><i>Apocalyptic Correction</i>"]
+    THESS1 --> COR1
+
+    ROM --> GAL
+    ROM --> COL["<b>Colossians</b><br/><i>Cosmic Head + Philemon Cast</i>"]
+    GAL --> COL
+
+    COL --> EPH["<b>Ephesians</b><br/><i>Liturgical Expansion</i>"]
+    EPH --> PAST["<b>Pastoral Epistles</b><br/><i>1 & 2 Timothy, Titus</i>"]
+```
 ## Overview
 
 Rather than treating early Christian texts as unmediated historical reportage or isolated oral traditions, this repository models the canon as a unified, multi-layered literary workshop. By cross-referencing internal narrative seams, lexical borrowings, and proper nouns against primary classical and first-century control texts (Flavius Josephus, the Septuagint, Homer, Euripides, Philo of Alexandria, Seneca, and Cicero), two core structural mechanisms emerge:
