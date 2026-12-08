@@ -1,0 +1,3392 @@
+\documentclass[10pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[LGR,T1]{fontenc}
+\usepackage[greek.polutoniko,english]{babel}
+\usepackage{alphabeta}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{xltabular}
+\usepackage{pdflscape}
+\usepackage{ragged2e}
+\usepackage[margin=0.8in]{geometry}
+ 
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\raggedbottom
+
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+
+\newenvironment{josephustable}[4]{%
+  \xltabular{\textwidth}{L L}
+  \caption{#1}\label{#2}\\
+  \toprule
+  \multicolumn{2}{c}{\textbf{#3}}\\
+  \midrule
+  \textbf{Josephus (\textit{Life}, \textit{Ant.}, \textit{War}) \& Greek Terms}
+  &
+  \textbf{#4}\\
+  \midrule
+  \endfirsthead
+
+  \toprule
+  \multicolumn{2}{c}{\textbf{#3} \textit{(cont.)}}\\
+  \midrule
+  \textbf{Josephus (\textit{Life}, \textit{Ant.}, \textit{War}) \& Greek Terms}
+  &
+  \textbf{#4}\\
+  \midrule
+  \endhead
+
+  \midrule
+  \multicolumn{2}{r}{\textit{Continued on next page}}\\
+  \bottomrule
+  \endfoot
+
+  \bottomrule
+  \endlastfoot
+}{%
+  \endxltabular
+  \vspace{1em}
+}
+
+\begin{document}
+
+
+\begin{xltabular}{\textwidth}{>{\RaggedRight\arraybackslash}p{0.29\textwidth} L}
+\caption{The large-scale narrative sequence of Mark and Josephus's \textit{Life}.}
+\label{tab:mark-vita-macro-sequence}\\
+
+\toprule
+\textbf{Mark's Nine Divisions}
+&
+\textbf{Corresponding Josephan Material in the \textit{Life}}
+\\
+\midrule
+\endfirsthead
+
+\toprule
+\textbf{Mark's Nine Divisions}
+&
+\textbf{Corresponding Josephan Material in the \textit{Life} (cont.)}
+\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{2}{r}{\textit{Continued on next page}}\\
+\bottomrule
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{1. Mark 1:1--13}
+&
+\textit{Life} §§2--3: Bannus, wilderness formation, and purification. \\
+\addlinespace
+
+\textbf{2. Mark 1:14--3:6}
+&
+\textit{Life} §§21--69: Josephus arrives in Galilee, encounters crowds and factions, and faces opposition. \\
+\addlinespace
+
+\textbf{3. Mark 3:7--6:6}
+&
+\textit{Life} §§70--188: Josephus consolidates authority, appoints men, and faces rival leaders and crowds. \\
+\addlinespace
+
+\textbf{4. Mark 6:7--8:26}
+&
+\textit{Life} §§189--335: Continuing Galilean operations, boats, crowds, and struggles over authority. \\
+\addlinespace
+
+\textbf{5. Mark 8:27--30}
+&
+\textit{Life} §§309--335: Josephus reasserts leadership. No direct equivalent to Peter's confession is identified in the present comparison. \\
+\addlinespace
+
+\textbf{6. Mark 8:31--10:52}
+&
+\textit{Life} §§368--413: Rival leaders, accusations, divided loyalties, and precarious leadership. \\
+\addlinespace
+
+\textbf{7. Mark 11:1--13:37}
+&
+\textit{Life} §§416--418: Josephus accompanies Titus to Jerusalem and witnesses its capture and destruction. \\
+\addlinespace
+
+\textbf{8. Mark 14:1--15:47}
+&
+\textit{Life} §§419--421: Crucified acquaintances, Josephus's intervention with Titus, and their removal from the crosses. \\
+\addlinespace
+
+\textbf{9. Mark 16:1--8}
+&
+\textit{Life} §§422--429: Josephus's release, journey to Rome, citizenship, pension, and Roman honours. \\
+
+\end{xltabular}
+
+
+\begin{longtable}{p{0.15\textwidth} p{0.79\textwidth}}
+\hline
+\textbf{Mark} & \textbf{Possible source / primary germ} \\
+\hline
+\endfirsthead
+
+\hline
+\textbf{Mark} & \textbf{Possible source / primary germ} \\
+\hline
+\endhead
+
+1:1--13 & Josephus, \textit{Antiquities} 18.116--119 (John the Baptist); \textit{Life} §§2--3, 10--12 (Bannus and wilderness initiation). \\
+
+1:14--20 & Josephus, \textit{Life} §§21--22, 28--69 (Josephus's return to Galilee, recruitment, and emergence as a leader). \\
+
+1:21--28 & Josephus, \textit{Antiquities} 8.45--49 (Eleazar's public exorcism before Vespasian); Plutarch, \textit{Moralia}, \textit{De defectu oraculorum} 417B--C (discussion of daimones and spiritual forces). \\
+
+1:29--34 & Epidaurian healing inscriptions, IG IV² 1.121--122 (individual healing narratives); Aelius Aristides, \textit{Hieroi Logoi} 2.1--7 (healing through divine intervention). \\
+
+1:35--39 & Josephus, \textit{Life} §§21--27 (movement through Galilee and the gathering of followers); §§28--69 (itinerant leadership). \\
+
+1:40--45 & Epidaurian healing inscriptions, IG IV² 1.121.33, 72, 120 and 122.7, 64 (cures of blindness and bodily afflictions); Pausanias 2.27.3 (the healing records at Epidauros). \\
+
+2:1--12 & Epidaurian healing inscriptions, IG IV² 1.121--122 (healing narratives); Josephus, \textit{Antiquities} 8.45--49 (public demonstration of healing and exorcistic power). \\
+
+2:13--17 & Josephus, \textit{Life} §§28--69 (recruitment and association with socially marginal Galileans); \textit{Life} §§70--76 (appointment of local leaders). \\
+
+2:18--22 & Hesiod, \textit{Works and Days} 368--369 (the old and new jar); Plato, \textit{Republic} 2.377A--B (the use of images and stories in instruction); compare the wine and wineskin imagery in Greek sympotic literature. \\
+
+2:23--28 & Josephus, \textit{War} 2.147 (Essene strictness regarding Sabbath observance and food preparation); \textit{Antiquities} 14.63 (Sabbath restrictions and practical necessity under crisis). \\
+
+3:1--6 & Josephus, \textit{Antiquities} 13.171--173 (Pharisees and Sadducees); 18.11--25 (Jewish sectarian divisions and doctrines). \\
+
+3:7--12 & Josephus, \textit{Life} §§21, 27 (crowds gathering around Josephus); §§28--29 (his growing public following). \\
+
+3:13--19 & Xenophon, \textit{Anabasis} 1.1.2--3 (appointment of commanders); Josephus, \textit{Life} §§70--76 (appointment of leaders and subordinate officers). \\
+
+3:20--35 & Aesop, \textit{The Stomach and the Feet}, Perry 130 (the body divided against itself); Plato, \textit{Republic} 4.440B--441C (conflict within the divided soul); compare the household and kinship conflicts in Euripides, \textit{Medea} 1021--1080. \\
+
+4:1--9 & Hesiod, \textit{Works and Days} 383--617 (sowing, cultivation, and harvest); Theophrastus, \textit{Enquiry into Plants} 8.1--4 (agricultural practice and seed). \\
+
+4:10--12 & Aristotle, \textit{Rhetoric} 3.2, 1404b--1405a (riddles and metaphor); Theon, \textit{Progymnasmata} 67--70 (fable and its interpretation). \\
+
+4:13--20 & Theon, \textit{Progymnasmata} 72--75 (interpretation and elaboration of fables); Aesop, \textit{The Eagle and the Beetle}, Perry 3 (a narrative whose meaning depends on interpretation). \\
+
+4:21--25 & Hesiod, \textit{Works and Days} 349--351 (measure and reciprocal measure); Euripides, \textit{Phoenician Women} 531--534 (the image of light); compare the lamp imagery in Plato, \textit{Republic} 6.507A--509B. \\
+
+4:26--29 & Theophrastus, \textit{Enquiry into Plants} 2.1--2 (the development and growth of plants); Aristotle, \textit{Physics} 2.8, 199a--b (natural processes and their ends). \\
+
+4:30--32 & Pliny, \textit{Natural History} 19.170 (mustard and its extraordinary growth); Theophrastus, \textit{Enquiry into Plants} 7.1.2--3 (mustard as a cultivated plant). \\
+
+4:33--34 & Theon, \textit{Progymnasmata} 67--70 (pedagogical adaptation of fables to the audience's capacity); Aristotle, \textit{Rhetoric} 3.10, 1410b (instruction through likeness and private explanation). \\
+
+4:35--41 & Josephus, \textit{Life} §§13--16 (shipwreck in the Adriatic and rescue at sea); \textit{War} 3.9.3--4 (the storm at Joppa, ships wrecked by the waves). \\
+
+5:1--20 & Josephus, \textit{War} 4.487--489 (Gerasa); \textit{Antiquities} 8.45--49 (Eleazar's exorcism); Philostratus, \textit{Life of Apollonius} 4.20 (exorcistic practices). \\
+
+5:21--43 & Epidaurian healing inscriptions, IG IV² 1.121--122 (individual healing and restoration narratives); Aelius Aristides, \textit{Hieroi Logoi} 2.1--7 (divine healing). \\
+
+6:1--6 & Plato, \textit{Apology} 30E--31A (the rejected truth-teller); Euripides, \textit{Hecuba} 295--331 (the failure to heed a truthful warning); Josephus, \textit{Antiquities} 10.141--143 (the rejection of prophetic warnings). \\
+
+6:7--13 & Diogenes Laertius 6.20--21 (Diogenes's itinerant philosophical life); Epictetus, \textit{Discourses} 3.22.45--51 (the Cynic as a travelling messenger); Josephus, \textit{Life} §§28--69 (the dispatch and organization of followers). \\
+
+6:14--29 & Josephus, \textit{Antiquities} 18.109--119 (Herod Antipas, Herodias, and John the Baptist). \\
+
+6:30--44 & Josephus, \textit{Antiquities} 15.299--316 (Herod's famine relief and mass distribution of grain and bread); 3.26--31 (manna supplied to the multitude in the wilderness). \\
+
+6:45--52 & Josephus, \textit{Antiquities} 2.334--339 (Moses at the sea and divine intervention); Homer, \textit{Iliad} 13.17--31 (Poseidon moving across the sea). \\
+
+6:53--56 & Epidaurian healing inscriptions, IG IV² 1.121--122 (healing narratives); IG IV² 1.126 (the healing testimonial of Marcus Julius Apellas, ca. 160 CE). \\
+
+7:1--23 & Plato, \textit{Laws} 10.885E--886A (religious purity and piety); Plutarch, \textit{Moralia}, \textit{De Iside et Osiride} 352B--C (purity of the soul and religious observance); Josephus, \textit{Against Apion} 2.190--219 (Jewish law and conduct). \\
+
+7:24--30 & Josephus, \textit{Antiquities} 12.213 (Tryphon's banquet joke about dogs eating scraps from a plate and Joseph's reply). \\
+
+7:31--37 & Epidaurian healing inscriptions, IG IV² 1.121--122 (healing of bodily impairments); Pindar, \textit{Pythian} 3.51--53 (Asclepius treating illness through remedies and surgery). \\
+
+8:1--10 & Josephus, \textit{Antiquities} 3.26--31 (manna supplied to the multitude in the wilderness); 15.299--316 (Herod's mass famine relief). \\
+
+8:11--13 & Herodotus 1.86 (the demand for a sign and the proof of an oracle); Euripides, \textit{Bacchae} 912--976 (Pentheus's demand for proof and Dionysus's response). \\
+
+8:14--21 & Aesop, \textit{The Swollen Fox}, Perry 24 (failure to understand a warning); Plato, \textit{Theaetetus} 191C--D (the mind as a receptacle); compare the leaven imagery in Plutarch, \textit{Moralia}, \textit{Quaestiones convivales} 2.1. \\
+
+8:22--26 & Epidaurian healing inscriptions, IG IV² 1.121.33, 72, 120 and 122.7, 64 (cures of blindness); IG IV² 1.126 (Apellas's healing testimonial). \\
+
+8:27--30 & Josephus, \textit{Antiquities} 18.28 (Caesarea Philippi/Panias and the region of the sanctuary of Pan). \\
+
+8:31--9:1 & Plato, \textit{Apology} 28B--30C (the philosopher's willingness to face death); Euripides, \textit{Heracles} 1341--1393 (suffering, endurance, and honor); Epictetus, \textit{Discourses} 1.2.19--23 (the cost of fidelity). \\
+
+9:2--13 & Euripides, \textit{Bacchae} 306--327, 918--924 (divine metamorphosis, blinding radiance, and epiphany on a mountain); Homer, \textit{Odyssey} 16.172--185 (Athena transforming Odysseus's appearance and garments into dazzling brilliance). \\
+
+9:14--29 & Josephus, \textit{Antiquities} 8.45--49 (Eleazar's exorcism); Epidaurian healing inscriptions, IG IV² 1.121--122 (healing narratives). \\
+
+9:30--37 & Diogenes Laertius 6.37 (Diogenes and the child drinking from his hands); Plutarch, \textit{Lycurgus} 16 (the training and public display of Spartan children). \\
+
+9:38--41 & Plato, \textit{Apology} 29D--30B (allegiance to the good rather than to social approval); Xenophon, \textit{Memorabilia} 1.2.1--4 (Socrates and the limits of factional loyalty). \\
+
+9:42--50 & Hesiod, \textit{Works and Days} 240--247 (the consequences of injustice); Plato, \textit{Gorgias} 525A--526D (punishment and moral consequence); Plutarch, \textit{Moralia}, \textit{De sera numinis vindicta} 550C--551A (divine punishment). \\
+
+10:1--12 & Xenophon, \textit{Oeconomicus} 7.4--43 (marriage and the household); Plato, \textit{Laws} 6.773A--E (marriage and household regulation); Josephus, \textit{Antiquities} 15.259--266 (Herod's marriage to Mariamne and the politics of marriage). \\
+
+10:13--16 & Plato, \textit{Laws} 7.788A--C (the education and care of children); Plutarch, \textit{Moralia}, \textit{De liberis educandis} 1--3 (the upbringing of children). \\
+
+10:17--31 & Plato, \textit{Republic} 550D--553A (wealth and the oligarchic character); Diogenes Laertius 6.50--51 (Diogenes and the rejection of wealth); Plutarch, \textit{Moralia}, \textit{De cupiditate divitiarum} 523C--525A (the desire for riches). \\
+
+10:32--34 & Josephus, \textit{War} 3.399--408 (Josephus's prophetic foresight concerning arrest, Roman custody, and eventual vindication); Plato, \textit{Republic} 2.361E--362A (the just man scourged, bound, and impaled). \\
+
+10:35--45 & Xenophon, \textit{Memorabilia} 2.1.21--34 (leadership, service, and command); Herodotus 7.104 (the contrast between power and freedom); Plato, \textit{Republic} 1.347A--D (the ruler's service to those ruled). \\
+
+10:46--52 & Epidaurian healing inscriptions, IG IV² 1.121.33, 72, 120 and 122.7, 64 (blindness and restored sight); IG IV² 1.126 (Apellas's healing testimonial). \\
+
+11:1--11 & Plutarch, \textit{Caesar} 60 (triumphal public entry, crowds strewing garments, and royal acclamation); Josephus, \textit{War} 5.205--206 (royal and military spectacle in Jerusalem). \\
+
+
+11:12--14, 20--25 & Aesop, \textit{The Jackdaw and the Fox}, Perry 126 (a jackdaw perched in a fig tree); compare the fig-tree and fruit imagery in Theophrastus, \textit{Enquiry into Plants} 2.8.1--4. \\
+11:15--19 & Josephus, \textit{War} 4.151--157 (factional conflict and violence in Jerusalem); 5.184--227 (Temple activity and the conflict surrounding the sanctuary). \\
+11:27--33 & Plato, \textit{Euthyphro} 5D--6E (a question answered by a counter-question); Plato, \textit{Gorgias} 461B--462A (Socratic questioning and the challenge to authority). \\
+12:1--12 & Aesop, \textit{The Farmer's Bequest to His Sons}, Perry 42 (an absentee owner, agricultural estate/vineyard, and succession crisis); Josephus, \textit{War} 2.266--270 (violent provincial resistance against absentee landlords and elite agents in Judea). \\
+12:13--17 & Josephus, \textit{Antiquities} 18.1--10 (Judas the Galilean and the Roman census/taxation); Josephus, \textit{War} 2.117--118 (the revolt against taxation); Roman imperial coinage bearing the emperor's image. \\
+12:18--27 & Josephus, \textit{War} 2.162--166 (Pharisaic and Sadducean beliefs concerning the soul and afterlife); \textit{Antiquities} 18.14--17 (the doctrines of the Jewish sects). \\
+12:28--34 & Diogenes Laertius 7.87--89 (Stoic \textit{chreia} summarizing ethics and law into a single overarching principle of piety and human fellowship); Philo, \textit{On the Special Laws} 2.63--64 (reduction of the laws to duty to God and duty to humans). \\
+12:35--37 & Homer, \textit{Odyssey} 19.560--569 (the concealed identity riddle concerning the returning ruler); Plato, \textit{Symposium} 202A--204C (dialectical refutation exposing a contradiction in conventional lineage and status claims). \\
+12:38--40 & Theophrastus, \textit{Characters} 5 (The Flatterer); 21 (The Oligarch); Plato, \textit{Republic} 8.553A--555B (status, wealth, and public display). \\
+12:41--44 & Plutarch, \textit{Moralia}, \textit{De cupiditate divitiarum} 523C--525A (wealth and generosity); Seneca, \textit{De beneficiis} 1.6.1--2 (the value of a gift and the intention of the giver). \\
+13:1--37 & Josephus, \textit{War} 6.288--309 (portents, prophetic warnings, and the destruction of Jerusalem); \textit{War} 5.361--419 (the siege and the Temple's fate). \\
+14:1--11 & Euripides, \textit{Medea} 364--409 (conspiracy and betrayal); Thucydides 6.27--29 (the conspiracy surrounding the mutilation of the Hermae); Josephus, \textit{Life} §§62--69 (political defections and shifting loyalties). \\
+14:12--26 & Euripides, \textit{Bacchae} 55--67, 275--285, 703--711, 1120--1150 (Dionysus gathering his sacred group, ritual identity, sacred rites, and ritualized consumption); Xenophon, \textit{Memorabilia} 3.14.1--7 (sympotic fellowship meal and moral instruction). \\
+14:27--31 & Josephus, \textit{Life} §§62--69 (shifting allegiance, defections, and the failure of political loyalty); Homer, \textit{Iliad} 17.404--455 (loyalty to a fallen companion). \\
+14:32--42 & Euripides, \textit{Heracles} 1046--1088 (solitary suffering and the collapse of the hero); Sophocles, \textit{Ajax} 815--865 (isolation and the hero's final crisis). \\
+14:43--52 & Josephus, \textit{War} 2.254--263 (arrests and factional violence); \textit{Life} §§28--69 (political conflict and the seizure of opponents). \\
+14:53--65 & Josephus, \textit{War} 6.300--309 (Jesus son of Ananias, his seizure, interrogation, and treatment by the authorities). \\
+14:66--72 & Sophocles, \textit{Oedipus Tyrannus} 1182--1185 (recognition and the collapse of assumed identity); Euripides, \textit{Ion} 1250--1280 (recognition through testimony and signs). \\
+15:1--15 & Josephus, \textit{Antiquities} 18.55--89 (Pontius Pilate and his administration); \textit{War} 2.169--177 (Pilate's confrontation with the Jerusalem population). \\
+15:16--20 & Plutarch, \textit{Caesar} 60 (mocking public spectacle and royal acclamation); Suetonius, \textit{Divus Julius} 79 (mocking treatment of Caesar); Josephus, \textit{War} 2.56--65 (royal and political spectacle under Roman rule). \\
+15:21--32 & Josephus, \textit{Life} §§420--421 (crucified acquaintances, appeal to Roman authority, and removal from crosses); Josephus, \textit{War} 5.449--451 (crucifixions during the siege). \\
+15:33--39 & Euripides, \textit{Bacchae} 1120--1150 (the death of Pentheus); Sophocles, \textit{Ajax} 815--865 (the death of the tragic hero); Euripides, \textit{Heracles} 1046--1088 (suffering and the hero's final crisis). \\
+15:40--47 & Josephus, \textit{Life} §§420--421 (the removal of crucified men from crosses following Josephus's intervention); Josephus, \textit{War} 4.317--325 (burial and the treatment of the dead). \\
+16:1--8 & Chariton, \textit{Chaereas and Callirhoe} 3.3.1--7 (visitors arriving at a sealed tomb at dawn, finding the stone rolled away and the body missing, and reacting with terror and amazement). \\
+\hline
+\end{longtable}
+
+\begin{enumerate}
+\item \textbf{Mark 1:1--13 --- Wilderness Prologue, Baptism, and Testing.}
+Josephus (\textit{Antiquities} 18.116--119; \textit{Life} §§2--3, 10--12) provides the historical figure of John the Baptist, Bannus's wilderness asceticism, garment, diet, and water-immersion initiation.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Wilderness setting and prophetic herald (John and Bannus) (Josephus, \textit{Antiquities} 18.116--119; \textit{Life} §11) & \textbf{Exodus 23:20; Malachi 3:1; Isaiah 40:3:} Composite prophetic oracle of the messenger preparing the way in the wilderness (\textit{ἀποστέλλω τὸν ἄγγελόν μου, κατασκευάσει τὴν ὁδόν, φωνὴ βοῶντος ἐν τῇ ἐρήμῳ}). \\
+\hline
+Ascetic clothing and desert subsistence (Bannus's garments and wild food) (Josephus, \textit{Life} §11) & \textbf{2 Kings 1:8:} Elijah's hair garment and leather belt (\textit{ζώνην δερματίνην περιεζωσμένος τὴν ὀσφὺν αὐτοῦ}). \\
+\hline
+Water-immersion initiation rite (Josephus, \textit{Antiquities} 18.117; \textit{Life} §11) & \textbf{Psalm 2:7; Isaiah 42:1; Isaiah 11:2; 61:1:} Heavenly voice declaring divine sonship and spirit descent upon the anointed figure (\textit{υἱός μου εἶ σύ, εὐδόκησεν, τὸ πνεῦμα ἐπ᾿ αὐτόν}). \\
+\hline
+Solitary desert probation and three-year wilderness sojourn (Josephus, \textit{Life} §§11--12) & \textbf{Exodus 34:28; 1 Kings 19:8; Deuteronomy 8:2--5; Psalm 91:11--13:} Forty-day fasts, wilderness testing, and angelic protection among wild beasts (\textit{τεσσαράκοντα ἡμέρας, ἐν τῇ ἐρήμῳ, τοῖς ἀγγέλοις αὐτοῦ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 1:14--20 --- Galilean Arrival and Recruitment of Followers.}
+Josephus (\textit{Life} §§21--22, 28--69) supplies the pattern of returning to Galilee amid political upheaval, traversing the region, and recruiting an immediate inner circle of followers.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Return to Galilee following political arrest/upheaval and public proclamation (Josephus, \textit{Life} §§21--22, 28--29) & \textbf{Isaiah 9:1--2 (8:23--9:1 LXX); 52:7; 61:1:} Galilean light/proclamation of good news and the arrival of the appointed time (\textit{Γαλιλαία, εὐαγγελίζομαι, πεπλήρωται}). \\
+\hline
+Immediate summons of fishermen from their trade to follow the leader (Josephus, \textit{Life} §§30--31, 66) & \textbf{1 Kings 19:19--21; Jeremiah 16:16:} Elijah's sudden call of Elisha away from his livelihood, combined with prophetic ``fishers'' imagery (\textit{δεῦτε ὀπίσω μου, ἀκολουθέω, ἁλιεῖς}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 1:21--28 --- Synagogue Teaching and Public Exorcism.}
+Josephus (\textit{Antiquities} 8.45--49) and Plutarch (\textit{De defectu oraculorum} 417B--C) provide the framework of public spirit-expulsion before astonished witnesses and the conceptual vocabulary of \textit{daimones}.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Confrontation between a spirit/demon and an authoritative figure (Josephus, \textit{Antiquities} 8.46--47; Plutarch, \textit{De def. orac.} 417B--C) & \textbf{1 Kings 17:18; Zechariah 3:2; 13:2:} Prophetic confrontation formula (``What have you to do with me?'') and the banishment of unclean spirits (\textit{τί ἡμῖν καὶ σοί, πνεῦμα ἀκάθαρτον, ἐπιτιμάω}). \\
+\hline
+Violent convulsion, loud cry, and public demonstration of power before spectators (Josephus, \textit{Antiquities} 8.47--48) & \textbf{Exodus 15:11; Psalm 111:9 (110:9 LXX):} Recognition of the ``Holy One of God'' and awe at authoritative speech (\textit{ὁ ἅγιος τοῦ θεοῦ, ἐξουσία}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 1:29--34 --- Domestic Healing and Evening Summary of Cures.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122) and Aelius Aristides (\textit{Hieroi Logoi} 2.1--7) provide the standard structure of rapid physical restoration through divine touch/intervention and cumulative healing testimonials.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Sudden cessation of fever and immediate return to normal activity (IG IV\textsuperscript{2} 1.121--122; Aelius Aristides, \textit{Hieroi Logoi} 2.5--7) & \textbf{Deuteronomy 28:22; Leviticus 26:16; Psalm 107:20 (106:20 LXX):} Fever as covenantal affliction relieved by divine raising (\textit{πυρετός, ἐγείρω, διακονέω}). \\
+\hline
+Crowds bringing all the sick at sunset for mass healing (IG IV\textsuperscript{2} 1.121--122) & \textbf{Isaiah 53:4; Psalm 103:3 (102:3 LXX):} Bearing and healing all bodily diseases (\textit{νόσος, θεραπεύω}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 1:35--39 --- Solitary Withdrawal and Galilean Circuit.}
+Josephus (\textit{Life} §§21--27, 28--69) supplies the model of withdrawing from crowds, being sought out by followers, and conducting an itinerant circuit across Galilean towns and villages.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Pre-dawn departure to a solitary place and pursuit by associates (Josephus, \textit{Life} §§24--27) & \textbf{Psalm 5:3 (5:4 LXX); 63:1 (62:2 LXX):} Seeking God at dawn in a deserted place (\textit{πρωΐ, ἔρημος τόπος, προσεύχομαι}). \\
+\hline
+Itinerant preaching tour throughout regional towns and synagogues (Josephus, \textit{Life} §§28--69) & \textbf{Isaiah 61:1--2:} Sending out of the anointed herald to proclaim deliverance (\textit{κηρύσσω, ἐξῆλθον}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 1:40--45 --- Cleansing of a Leper and Cultic Verification.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121.33, 72, 120; 122.7, 64) and Pausanias (2.27.3) provide the pattern of supplication, physical contact/pronouncement, instantaneous bodily cleansing, and public proclamation.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Supplication of a physically defiled petitioner and instantaneous cure by touch/word (IG IV\textsuperscript{2} 1.121.33, 72; 122.7) & \textbf{2 Kings 5:1--14; Numbers 12:10--15:} Cleansing of leprosy (Naaman and Miriam) by prophetic command (\textit{λεπρός, καθαρίζω, ἅπτομαι}). \\
+\hline
+Directive to undergo official inspection and offer required thanksgiving (Pausanias 2.27.3; IG IV\textsuperscript{2} 1.121--122) & \textbf{Leviticus 14:1--32:} Priestly inspection and Mosaic purification offerings for a cleansed leper (\textit{δεῖξον σεαυτὸν τῷ ἱερεῖ, προσένεγκε περὶ τοῦ καθαρισμοῦ σου, ἃ προσέταξεν Μωϋσῆς}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 2:1--12 --- Healing of the Paralytic and Public Authority.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122) and Josephus (\textit{Antiquities} 8.45--49) supply the motif of an immobilized suppliant carried into a healing precinct, cured by authoritative command, and walking out before an amazed crowd.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Transport of a paralyzed suppliant and instantaneous restoration to walking (IG IV\textsuperscript{2} 1.121.15, 113; 122.82) & \textbf{Isaiah 35:5--6; Psalm 103:3 (102:3 LXX):} Pardon of iniquity linked directly to the healing of the lame (\textit{ἀφίενταί σου αἱ ἁμαρτίαι, ἔγειρε, περιπάτει}). \\
+\hline
+Public demonstration of authority silencing skeptical onlookers (Josephus, \textit{Antiquities} 8.46--49) & \textbf{Daniel 7:13--14; Exodus 34:6--7:} ``Son of Man'' exercising divine prerogative to forgive sins (\textit{ὁ υἱὸς τοῦ ἀνθρώπου, ἐξουσία, ἀφιέναι ἁμαρτίας}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 2:13--17 --- Call of Levi and Table Fellowship with Outsiders.}
+Josephus (\textit{Life} §§28--69, 70--76) provides the model of recruiting socially marginal Galileans, building a coalition outside elite circles, and facing criticism from Jerusalem authorities.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Recruitment of a marginal local agent and communal banquet (Josephus, \textit{Life} §§28--69) & \textbf{1 Kings 19:19--21; Proverbs 9:1--6:} Immediate abandonment of post to follow and host a banquet (\textit{ἀκολούθει μοι, κατακεῖσθαι}). \\
+\hline
+Critique by rival elites and aphoristic defense of associating with the afflicted (Josephus, \textit{Life} §§70--76) & \textbf{Hosea 6:6; Jeremiah 8:22; Ezekiel 34:4, 16:} The physician metaphor and divine calling of the wayward (\textit{ἰσχύοντες, ἰατρός, κακῶς ἔχοντες}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 2:18--22 --- Dispute over Fasting, New Patches, and New Wineskins.}
+Hesiod (\textit{Works and Days} 368--369), Plato (\textit{Republic} 2.377A--B), and Greek sympotic literature supply the pedagogical imagery of old versus new storage vessels and wine preservation.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Contrast between ascetic abstinence and celebratory feasting (Greek sympotic literature) & \textbf{Isaiah 54:5--6; 62:5; Hosea 2:19--20 (2:21--22 LXX); Joel 2:15--16:} Bridegroom imagery marking a period of divine joy incompatible with mourning/fasting (\textit{νυμφίος, νηστεύω, πενθέω}). \\
+\hline
+Proverbial imagery of old and new jars/vessels and unshrunk cloth (Hesiod, \textit{Works and Days} 368--369; Plato, \textit{Republic} 2.377A--B) & \textbf{Job 32:19; Jeremiah 13:12--14; 31:31--33:} Bursting wineskins and the incompatibility of old and new covenants/garments (\textit{οἶνος νέος, ἀσκοί, ἱμάτιον παλαιόν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 2:23--28 --- Plucking Grain on the Sabbath.}
+Josephus (\textit{War} 2.147; \textit{Antiquities} 14.63) supplies the context of strict Sabbath food-preparation restrictions versus physical necessity under crisis.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Conflict between strict Sabbath food rules and immediate hunger/necessity (Josephus, \textit{War} 2.147; \textit{Antiquities} 14.63) & \textbf{Deuteronomy 23:25 (23:26 LXX); 1 Samuel 21:1--6 (21:2--7 LXX):} Plucking grain in a neighbor's field and David eating the consecrated bread of the Presence (\textit{τίλλειν τοὺς στάχυας, οἱ ἄρτοι τῆς προθέσεως, Ἀβιαθὰρ ἀρχιερεύς}). \\
+\hline
+Subordination of Sabbath restriction to human need (Josephus, \textit{Antiquities} 14.63) & \textbf{Exodus 16:29; 23:12; Daniel 7:13--14:} Sabbath instituted for humanity and the authority of the ``Son of Man'' (\textit{σάββατον, διὰ τὸν ἄνθρωπον, κύριός ἐστιν ὁ υἱὸς τοῦ ἀνθρώπου}). \\
+\hline
+\end{tabular}
+\end{center}
+
+
+
+\item \textbf{Mark 3:1--6 --- Healing of the Withered Hand on the Sabbath.}
+Josephus (\textit{Antiquities} 13.171--173; 18.11--25) supplies the historical framework of Jewish sectarian divisions, legal strictness, and factional hostility.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Sectarian surveillance and legal entrapment over Sabbath observance (Josephus, \textit{Antiquities} 13.171--173; 18.11--25) & \textbf{Psalm 37:32 (36:32 LXX); Exodus 20:8--11:} The wicked watching the righteous to accuse them regarding Sabbath law (\textit{παρατηρέω, κατηγορέω, σάββατον}). \\
+\hline
+Restoration of a withered hand by command and hostile coalition against the healer (Josephus, \textit{Antiquities} 18.16--17) & \textbf{1 Kings 13:4--6 (3 Kingdoms 13:4--6 LXX); Psalm 2:2:} Jeroboam's withered hand stretched out and restored, followed by rulers conspiring together (\textit{ἐξηραμμένην ἔχων τὴν χεῖρα, ἔκτεινον τὴν χεῖρά σου, συμβούλιον}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 3:7--12 --- Sea-Side Crowds and Demon Acclamations.}
+Josephus (\textit{Life} §§21, 27, 28--29) provides the model of massive regional crowds converging on a popular Galilean leader.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Convergence of multitudes from surrounding regions onto a Galilean leader (Josephus, \textit{Life} §§21, 27--29) & \textbf{Isaiah 42:1--4; Psalm 72:8 (71:8 LXX); Joel 3:4 (4:4 LXX):} Gathering of people from Judea, Jerusalem, Idumea, Transjordan, and Tyre and Sidon (\textit{πλῆθος πολύ, Ἰουδαία, Ἰεροσόλυμα, Τύρος καὶ Σιδών}). \\
+\hline
+Prostration and public recognition by unclean spirits silenced by command (Josephus, \textit{Life} §§28--29) & \textbf{Psalm 2:7; 89:26--27 (88:27--28 LXX); Zechariah 13:2:} Acclamation as ``Son of God'' and silencing of unclean spirits (\textit{τὰ πνεύματα τὰ ἀκάθαρτα, σὺ εἶ ὁ υἱὸς τοῦ θεοῦ, ἐπιτιμάω}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 3:13--19 --- Mountain Ascent and Appointment of the Twelve.}
+Xenophon (\textit{Anabasis} 1.1.2--3) and Josephus (\textit{Life} §§70--76) supply the administrative and military convention of appointing an inner council of subordinate leaders and envoys.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Ascent to high ground and selection of trusted companions from a wider following (Xenophon, \textit{Anabasis} 1.1.2--3; Josephus, \textit{Life} §§70--72) & \textbf{Exodus 19:3, 20; 24:1, 9:} Moses ascending the mountain and summoning chosen representatives of Israel (\textit{ἀναβαίνει εἰς τὸ ὄρος, προσκαλεῖται οὓς ἤθελεν αὐτός}). \\
+\hline
+Appointment of twelve subordinate officers and envoys (Josephus, \textit{Life} §§73--76) & \textbf{Exodus 24:4; Joshua 3:12; 4:2:} Twelve representatives corresponding to the twelve tribes of Israel (\textit{ἐποίησεν δώδεκα, ἀποστέλλῃ αὐτούς}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 3:20--35 --- Beelzebul Controversy, Divided House, and True Kinship.}
+Aesop (\textit{The Stomach and the Feet}, Perry 130), Plato (\textit{Republic} 4.440B--441C), and Euripides (\textit{Medea} 1021--1080) provide the motif of an organism/state divided against itself and conflict with biological kin.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Internal division of a kingdom or household leading to collapse (Aesop, Perry 130; Plato, \textit{Republic} 4.440B--441C) & \textbf{Isaiah 19:2; Judges 9:23--24:} Kingdom rising against kingdom and internal household strife (\textit{βασιλεία ἐφ᾿ ἑαυτὴν μερισθῇ, οἰκία, Σατανᾶς}). \\
+\hline
+Binding the strong man to plunder his house (Aesop, Perry 130) & \textbf{Isaiah 49:24--25; Psalm 107:10--16 (106:10--16 LXX):} Binding the mighty warrior and seizing his plunder (\textit{τὸν ἰσχυρὸν δήσῃ, τὰ σκεύη αὐτοῦ διαρπάσει}). \\
+\hline
+Alienation from biological family and redefinition of kinship around obedience (Euripides, \textit{Medea} 1021--1080) & \textbf{Deuteronomy 33:9; Psalm 69:8 (68:9 LXX):} Estrangement from mother and brothers in favor of those who do God's will (\textit{ἡ μήτηρ μου καὶ οἱ ἀδελφοί μου, τὸ θέλημα τοῦ θεοῦ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:1--9 --- Parable of the Sower.}
+Hesiod (\textit{Works and Days} 383--617) and Theophrastus (\textit{Enquiry into Plants} 8.1--4) supply the concrete agricultural mechanics of broadcasting seed, soil variation, and differential crop yields.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Broadcasting seed across varied soils, birds, thorns, and fertile ground (Hesiod, \textit{Works and Days} 441--478; Theophrastus, \textit{Enquiry into Plants} 8.1.1--4) & \textbf{Isaiah 55:10; Jeremiah 4:3; Hosea 10:12:} Sowing seed among thorns versus prepared soil (\textit{ἐξῆλθεν ὁ σπείρων τοῦ σπεῖραι, τὰ πετεινά, αἱ ἄκανθαι, ἡ γῆ ἡ καλή}). \\
+\hline
+Multiplied harvest yield and call to attentive hearing (Hesiod, \textit{Works and Days} 473--478) & \textbf{Genesis 26:12; Deuteronomy 29:4 (29:3 LXX); Ezekiel 12:2:} Hundredfold yield and the prophetic formula for ears to hear (\textit{καρπὸν φέρον, ἑκατόν, ὃς ἔχει ὦτα ἀκούειν ἀκουέτω}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:10--12 --- Purpose of Parables and Outsider Obduracy.}
+Aristotle (\textit{Rhetoric} 3.2, 1404b--1405a) and Theon (\textit{Progymnasmata} 67--70) provide the rhetorical distinction between public riddling/fable and esoteric instruction.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Esoteric disclosure to an inner circle versus riddling speech for outsiders (Aristotle, \textit{Rhetoric} 3.2, 1404b--1405a; Theon, \textit{Progymnasmata} 67--70) & \textbf{Daniel 2:18--19, 27--30; Psalm 78:2 (77:2 LXX):} Revelation of divine mystery and speaking in parables (\textit{τὸ μυστήριον δέδοται, ἐν παραβολαῖς}). \\
+\hline
+Hearing and seeing without comprehension or turning (Theon, \textit{Progymnasmata} 67--70) & \textbf{Isaiah 6:9--10:} Direct citation of Isaiah's hardening oracle against seeing and hearing (\textit{βλέποντες βλέπωσιν καὶ μὴ ἴδωσιν, ἀκούοντες ἀκούωσιν καὶ μὴ συνιῶσιν, μήποτε ἐπιστρέψωσιν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:13--20 --- Allegorical Interpretation of the Sower.}
+Theon (\textit{Progymnasmata} 72--75) and Aesop (\textit{The Eagle and the Beetle}, Perry 3) supply the school-rhetoric exercise of decoding a fable element by element into moral/practical equivalents.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Clause-by-clause allegorical decoding of an agricultural narrative (Theon, \textit{Progymnasmata} 72--75; Aesop, Perry 3) & \textbf{Isaiah 55:10--11; Proverbs 13:13:} Identification of the seed with the divine word (\textit{ὁ σπείρων τὸν λόγον σπείρει}). \\
+\hline
+Withering under heat/adversity and choking by anxieties and wealth (Theon, \textit{Progymnasmata} 72--75) & \textbf{Jeremiah 17:5--8; Psalm 1:3; Ezekiel 17:6--10:} Rootlessness, scorching heat, and unfruitfulness (\textit{ῥίζαν, θλῖψις ἢ διωγμός, ἄκαρπος}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:21--25 --- Lamp, Concealment, and Reciprocal Measure.}
+Hesiod (\textit{Works and Days} 349--351), Euripides (\textit{Phoenician Women} 531--534), and Plato (\textit{Republic} 6.507A--509B) provide the maxims on light placement and exact reciprocal measure.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Placement of a lamp to illuminate rather than remain hidden (Euripides, \textit{Phoenician Women} 531--534; Plato, \textit{Republic} 6.507A--509B) & \textbf{Psalm 18:28 (17:29 LXX); 119:105 (118:105 LXX); 2 Samuel 22:29 (2 Kingdoms 22:29 LXX):} Lamp imagery for divine revelation and light (\textit{ὁ λύχνος, ἐπὶ τὴν λυχνίαν τεθῇ, φανερωθῇ}). \\
+\hline
+Proverbial maxim of exact reciprocal measure (Hesiod, \textit{Works and Days} 349--351) & \textbf{Proverbs 11:24--25; Isaiah 27:8:} Reciprocal measure and abundance given to the attentive (\textit{ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν, προστεθήσεται ὑμῖν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:26--29 --- Parable of the Seed Growing Secretly.}
+Theophrastus (\textit{Enquiry into Plants} 2.1--2) and Aristotle (\textit{Physics} 2.8, 199a--b) supply the botanical and teleological account of autonomous plant maturation from blade to full ear.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Autonomous germination and staged botanical maturation without human intervention (Theophrastus, \textit{Enquiry into Plants} 2.1--2; Aristotle, \textit{Physics} 2.8, 199a--b) & \textbf{Isaiah 55:10--11; 61:11; Leviticus 25:5:} The earth bringing forth growth automatically (\textit{αὐτομάτη ἡ γῆ καρποφορεῖ, χόρτον, στάχυν, σῖτον}). \\
+\hline
+Sudden arrival of harvest and deployment of the sickle (Theophrastus, \textit{Enquiry into Plants} 8.2.4--6) & \textbf{Joel 3:13 (4:13 LXX):} Direct verbal echo of sending forth the sickle because the harvest has arrived (\textit{ἀποστέλλει τὸ δρέπανον, ὅτι παρέστηκεν ὁ θερισμός}). \\
+\hline
+\end{tabular}
+\end{center}
+
+
+\item \textbf{Mark 4:30--32 --- Parable of the Mustard Seed.}
+Pliny (\textit{Natural History} 19.170) and Theophrastus (\textit{Enquiry into Plants} 7.1.2--3) supply the botanical observation of the tiny mustard seed growing into a disproportionately large garden plant.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Contrast between the smallest cultivated seed and its rapid, large-scale growth (Pliny, \textit{Natural History} 19.170; Theophrastus, \textit{Enquiry into Plants} 7.1.2--3) & \textbf{Ezekiel 17:22--24; 31:3--6; Daniel 4:10--12 (4:7--9 LXX):} Small shoot growing into a great tree with large branches (\textit{κόκκῳ σινάπεως, μικρότερον πάντων τῶν σπερμάτων, κλάδους μεγάλους}). \\
+\hline
+Birds nesting in the shade of the grown plant's branches (Pliny, \textit{Natural History} 19.170) & \textbf{Ezekiel 17:23; 31:6; Daniel 4:12 (4:9 LXX); Psalm 104:12 (103:12 LXX):} Birds of the sky nesting under the branches (\textit{ὑπὸ τὴν σκιὰν αὐτοῦ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνοῦν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:33--34 --- Summary on Parabolic Teaching and Private Explanation.}
+Theon (\textit{Progymnasmata} 67--70) and Aristotle (\textit{Rhetoric} 3.10, 1410b) provide the pedagogical convention of adapting public discourse through likenesses while reserving full explanations for disciples.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Instruction through likenesses adapted to the audience's capacity (Theon, \textit{Progymnasmata} 67--70; Aristotle, \textit{Rhetoric} 3.10, 1410b) & \textbf{Psalm 78:2 (77:2 LXX); Ezekiel 17:2; 20:49 (21:5 LXX):} Speaking exclusively in parables to the crowd (\textit{τοιαύταις παραβολαῖς πολλαῖς ἐλάλει αὐτοῖς τὸν λόγον, καθὼς ἠδύναντο ἀκούειν}). \\
+\hline
+Private decoding of all riddles for the inner circle (Theon, \textit{Progymnasmata} 72--75) & \textbf{Daniel 2:19, 28; Genesis 40:8:} Private interpretation and resolution of hidden meanings (\textit{κατ᾿ ἰδίαν δὲ τοῖς ἰδίοις μαθηταῖς ἐπέλυεν πάντα}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 4:35--41 --- Stilling of the Storm at Sea.}
+Josephus (\textit{Life} §§13--16; \textit{War} 3.9.3--4) supplies the maritime peril of a violent Mediterranean/Joppa storm threatening to swamp a vessel and survival from shipwreck.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Sudden windstorm, waves swamping the boat, and terror of perishing (Josephus, \textit{Life} §§13--15; \textit{War} 3.9.3) & \textbf{Jonah 1:4--6; Psalm 107:23--28 (106:23--28 LXX):} Violent tempest at sea while the protagonist sleeps below deck and terrified sailors rouse him (\textit{λαῖλαψ μεγάλη ἀνέμου, τὰ κύματα, ἐκάθευδεν, ἀπολλύμεθα}). \\
+\hline
+Sudden calm and sailors' awe at the one commanding wind and sea (Josephus, \textit{Life} §16; \textit{War} 3.9.4) & \textbf{Psalm 107:29--30 (106:29--30 LXX); 89:9 (88:10 LXX); 65:7 (64:8 LXX):} Rebuking the wind and sea into a great calm (\textit{ἐπετίμησεν τῷ ἀνέμῳ, σιώπα πεφίμωσο, γαλήνη μεγάλη, ὁ ἄνεμος καὶ ἡ θάλασσα ὑπακούει αὐτῷ}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 5:1--20 --- Gerasene Demoniac and the Swine.}
+Josephus (\textit{War} 4.487--489; \textit{Antiquities} 8.45--49) and Philostratus (\textit{Life of Apollonius} 4.20) supply the Transjordanian setting of Gerasa and the mechanics of public exorcism involving physical proof of departure.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dwelling among tombs, superhuman strength, and breaking restraints (Josephus, \textit{War} 4.487--489; Philostratus, \textit{Life of Apollonius} 4.20) & \textbf{Isaiah 65:4; Psalm 68:6 (67:7 LXX):} Dwelling among tombs and sepulchres (\textit{ἐν τοῖς μνήμασιν, ἁλύσεσιν}). \\
+\hline
+Confrontation, adjuration by divine name, and expulsion with visible sign (Josephus, \textit{Antiquities} 8.46--48; Philostratus, \textit{Life of Apollonius} 4.20) & \textbf{1 Kings 17:18; Psalm 57:2 (56:3 LXX); Exodus 14:27--28:} Adjuration by ``God Most High'' and drowning of hostile forces in the sea (\textit{τί ἐμοὶ καὶ σοί, τοῦ θεοῦ τοῦ ὑψίστου, ὁρκίζω σε, εἰς τὴν θάλασσαν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 5:21--43 --- Jairus's Daughter and the Hemorrhaging Woman.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122) and Aelius Aristides (\textit{Hieroi Logoi} 2.1--7) provide the model of chronic, incurable illness failed by physicians and sudden restoration of life and health.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Twelve-year hemorrhage untouched by physicians and cured by touching garments (IG IV\textsuperscript{2} 1.121--122; Aelius Aristides, \textit{Hieroi Logoi} 2.5--7) & \textbf{Leviticus 15:25--27; 2 Kings 13:21:} Ritual discharge impurity and instantaneous healing via prophetic contact (\textit{ῥύσει αἵματος, δώδεκα ἔτη, τῶν ἱματίων αὐτοῦ, ἰάθη}). \\
+\hline
+Raising a dead twelve-year-old girl by taking her hand and commanding her to rise (IG IV\textsuperscript{2} 1.121--122) & \textbf{1 Kings 17:17--24; 2 Kings 4:32--37:} Elijah and Elisha closing the room and raising a dead child (\textit{ἐκβαλὼν πάντας, κρατήσας τῆς χειρὸς τοῦ παιδίου, ἀνέστη}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:1--6 --- Rejection at Nazareth.}
+Plato (\textit{Apology} 30E--31A), Euripides (\textit{Hecuba} 295--331), and Josephus (\textit{Antiquities} 10.141--143) supply the topos of the truth-teller or prophet rejected by his own community.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Astonishment and skepticism of townspeople toward a local figure's wisdom and deeds (Plato, \textit{Apology} 30E--31A; Euripides, \textit{Hecuba} 295--331) & \textbf{Isaiah 53:1--3; Ezekiel 2:3--7:} Contempt for the messenger's humble origin and unbelief of his own household (\textit{ἐσκανδαλίζοντο ἐν αὐτῷ, ἀπιστία}). \\
+\hline
+Proverbial rejection of a prophet in his homeland and among kin (Josephus, \textit{Antiquities} 10.141--143) & \textbf{Jeremiah 11:21; 12:6; 2 Chronicles 36:15--16:} Prophet dishonored in his own town and family (\textit{οὐκ ἔστιν προφήτης ἄτιμος εἰ μὴ ἐν τῇ πατρίδι αὐτοῦ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:7--13 --- Mission of the Twelve.}
+Diogenes Laertius (6.20--21), Epictetus (\textit{Discourses} 3.22.45--51), and Josephus (\textit{Life} §§28--69) supply the Cynic itinerant-messenger equipment (staff, sandals, single tunic) and the dispatch of regional envoys.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dispatch of envoys in pairs with authority over unclean spirits (Josephus, \textit{Life} §§28--69) & \textbf{Exodus 4:14--16; Ecclesiastes 4:9; Zechariah 13:2:} Sending messengers two by two with delegated authority (\textit{δύο δύο, ἐξουσίαν τῶν πνευμάτων τῶν ἀκαθάρτων}). \\
+\hline
+Minimalist travel gear (staff, sandals, no bread, bag, money, or extra tunic) and hospitality rules (Diogenes Laertius 6.20--21; Epictetus, \textit{Discourses} 3.22.45--51) & \textbf{Exodus 12:11; 2 Kings 4:29; Nehemiah 5:13:} Staff and sandals of urgent travel, plus shaking off dust as a witness (\textit{ῥάβδον, σανδάλια, μὴ δύο χιτῶνας, ἐκτινάξατε τὸν χοῦν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:14--29 --- Execution of John the Baptist.}
+Josephus (\textit{Antiquities} 18.109--119) provides the historical account of Herod Antipas, his marriage to Herodias, John the Baptist's arrest, and his execution.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Popular speculation about a prophet and Antipas's fear of John (Josephus, \textit{Antiquities} 18.116--119) & \textbf{Malachi 4:5 (3:22 LXX); 2 Kings 1:8:} Identification of the prophet with Elijah (\textit{Ἠλίας ἐστίν, προφήτης ὡς εἷς τῶν προφητῶν}). \\
+\hline
+Hostility of Herodias over Antipas's unlawful marriage and imprisonment of John (Josephus, \textit{Antiquities} 18.109--110, 119) & \textbf{1 Kings 19:1--2; 21:20--25; Leviticus 18:16; 20:21:} Jezebel's vendetta against Elijah and Levitical prohibition of taking a brother's wife (\textit{οὐκ ἔξεστίν σοι ἔχειν τὴν γυναῖκα τοῦ ἀδελφοῦ σου}). \\
+\hline
+Banquet oath granting up to half the kingdom and beheading of the prophet (Josephus, \textit{Antiquities} 18.119) & \textbf{Esther 5:3, 6; 7:2:} Royal banquet vow offering ``up to half my kingdom'' (\textit{ἕως ἡμίσους τῆς βασιλείας μου, ἐπὶ πίνακι}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:30--44 --- Feeding of the Five Thousand.}
+Josephus (\textit{Antiquities} 15.299--316; 3.26--31) supplies the model of mass famine relief, organized grain/bread distribution to thousands, and desert sustenance.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Withdrawal to a deserted place and compassion for a leaderless multitude (Josephus, \textit{Antiquities} 3.26--28) & \textbf{Numbers 27:17; 1 Kings 22:17; Ezekiel 34:5:} Shepherdless flock imagery (\textit{ὡς πρόβατα μὴ ἔχοντα ποιμένα, ἔρημος τόπος}). \\
+\hline
+Multiplication of loaves and fish and organized seating in companies on green grass (Josephus, \textit{Antiquities} 15.299--316; 3.29--31) & \textbf{2 Kings 4:42--44; Exodus 18:21, 25; Psalm 23:2 (22:2 LXX):} Elisha feeding a multitude with a few loaves with leftovers, and Mosaic grouping by hundreds and fifties (\textit{πέντε ἄρτους, ἔφαγον πάντες καὶ ἐχορτάσθησαν, κατὰ ἑκατὸν καὶ κατὰ πεντήκοντα}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:45--52 --- Walking on the Sea.}
+Josephus (\textit{Antiquities} 2.334--339) and Homer (\textit{Iliad} 13.17--31) provide the motif of divine mastery over the sea and a deity striding across the waves.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Striding across the sea waves amid contrary winds (Josephus, \textit{Antiquities} 2.334--339; Homer, \textit{Iliad} 13.17--31) & \textbf{Job 9:8; Psalm 77:19 (76:20 LXX); Isaiah 43:16:} God alone treading upon the waves of the sea (\textit{περιπατῶν ἐπὶ τῆς θαλάσσης}). \\
+\hline
+Passing by the terrified observers and self-identification formula (Homer, \textit{Iliad} 13.27--31) & \textbf{Exodus 33:19, 22; 34:6; 3:14; Isaiah 41:4, 10:} Divine ``passing by'' epiphany and ``I am / Do not fear'' formula (\textit{παρελθεῖν αὐτούς, θαρσεῖτε ἐγώ εἰμι μὴ φοβεῖσθε}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 6:53--56 --- Healings at Gennesaret.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122; IG IV\textsuperscript{2} 1.126) supply the pattern of suppliants converging on a healing precinct and achieving cures through physical contact.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Carrying the sick on mats into public marketplaces and healing by touch (IG IV\textsuperscript{2} 1.121--122; IG IV\textsuperscript{2} 1.126) & \textbf{Numbers 15:38--39; Deuteronomy 22:12; Malachi 4:2 (3:20 LXX):} Touching the fringe/tassel of the garment for healing (\textit{τοῦ κρασπέδου τοῦ ἱματίου αὐτοῦ, ἐσῴζοντο}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 7:1--23 --- Purity Dispute, Corban, and Internal Defilement.}
+Plato (\textit{Laws} 10.885E--886A), Plutarch (\textit{De Iside et Osiride} 352B--C), and Josephus (\textit{Against Apion} 2.190--219) provide the philosophical and Hellenistic-Jewish contrast between external ritual washings and inner moral purity.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Critique of external ritual washings versus internal soul-purity (Plato, \textit{Laws} 10.885E--886A; Plutarch, \textit{De Is. et Os.} 352B--C) & \textbf{Isaiah 29:13; Psalm 24:3--4 (23:3--4 LXX):} Direct quotation condemning lip-service and human precepts (\textit{ὁ λαὸς οὗτος τοῖς χείλεσίν με τιμᾷ, ἡ δὲ καρδία αὐτῶν πόρρω ἀπέχει ἀπ᾿ ἐμοῦ, διδασκαλίας ἐντάλματα ἀνθρώπων}). \\
+\hline
+Vow-dedication overriding filial obligation (Josephus, \textit{Against Apion} 2.190--219) & \textbf{Exodus 20:12; 21:17; Leviticus 20:9; Deuteronomy 5:16:} Direct citation of the Decalogue command to honor father and mother (\textit{τίμα τὸν πατέρα σου καὶ τὴν μητέρα σου, ὁ κακολογῶν πατέρα ἢ μητέρα θανάτῳ τελευτάτω}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 7:24--30 --- The Syrophoenician Woman's Daughter.}
+Josephus (\textit{Antiquities} 12.213) supplies the exact banquet witticism turning an insult about dogs eating table scraps into a winning reply.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Banquet repartee regarding dogs eating scraps falling from the table (Josephus, \textit{Antiquities} 12.213) & \textbf{Judges 1:7; 1 Kings 21:23 (3 Kingdoms 20:23 LXX); Psalm 22:16 (21:17 LXX):} Dogs as a biblical trope for Gentiles/outsiders eating scraps beneath the table (\textit{τοῖς κυναρίοις, ὑποκάτω τῆς τραπέζης, τῶν ψιχίων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 7:31--37 --- Healing of the Deaf and Mute Man.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122) and Pindar (\textit{Pythian} 3.51--53) provide the pattern of tactile remedies (fingers, saliva, groan/pronouncement) restoring speech and hearing.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Physical manipulation of ears and tongue with saliva and upward gaze (IG IV\textsuperscript{2} 1.121--122; Pindar, \textit{Pythian} 3.51--53) & \textbf{Isaiah 35:5--6; 29:18; 32:3--4:} Prophetic restoration of deaf ears and stammering tongues (\textit{κωφούς, μογιλάλον, διηνοίχθησαν αἱ ἀκοαί}). \\
+\hline
+Acclamation of the crowd that all things have been done well (IG IV\textsuperscript{2} 1.121--122) & \textbf{Genesis 1:31; Isaiah 35:5--6:} Echo of creation's ``all things very good'' alongside Isaiah's healing signs (\textit{καλῶς πάντα πεποίηκεν, καὶ τοὺς κωφοὺς ποιεῖ ἀκούειν καὶ ἀλάλους λαλεῖν}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 8:1--10 --- Feeding of the Four Thousand.}
+Josephus (\textit{Antiquities} 3.26--31; 15.299--316) supplies the model of desert provisioning for a famished multitude and organized mass distribution of bread.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Three-day desert stay, exhaustion from hunger, and impossibility of desert supply (Josephus, \textit{Antiquities} 3.26--28) & \textbf{Exodus 15:22; Numbers 11:4, 13, 21--22; Psalm 107:4--9 (106:4--9 LXX):} Three days in the wilderness without food and questioning how to feed a multitude in a desert (\textit{ἡμέραι τρεῖς, ἔρημος, ἄρτοις χορτάσαι ἐπ᾿ ἐρημίας}). \\
+\hline
+Thanksgiving, breaking seven loaves, and collecting seven baskets of leftovers (Josephus, \textit{Antiquities} 15.299--316; 3.29--31) & \textbf{2 Kings 4:42--44; Deuteronomy 8:10:} Prophetic multiplication of loaves with abundant leftovers (\textit{ἑπτὰ ἄρτους, εὐχαριστήσας ἔκλασεν, ἔφαγον καὶ ἐχορτάσθησαν, περισσεύματα κλασμάτων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 8:11--13 --- Demand for a Sign from Heaven.}
+Herodotus (1.86) and Euripides (\textit{Bacchae} 912--976) supply the motif of testing a divine figure with a demand for an authenticating sign or oracle.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Adversaries testing a claimant by demanding a visible sign (Herodotus 1.86; Euripides, \textit{Bacchae} 912--976) & \textbf{Exodus 17:2, 7; Numbers 14:11, 22; Psalm 95:8--9 (94:8--9 LXX):} Testing God in the wilderness and demanding signs despite prior wonders (\textit{πειράζοντες αὐτόν, σημεῖον ἀπὸ τοῦ οὐρανοῦ, τῇ γενεᾷ ταύτῃ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 8:14--21 --- Leaven of the Pharisees and Herod, and Blindness of the Disciples.}
+Aesop (\textit{The Swollen Fox}, Perry 24), Plato (\textit{Theaetetus} 191C--D), and Plutarch (\textit{Quaestiones convivales} 2.1) provide the motif of failing to grasp a warning, cognitive dullness, and leaven imagery.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Warning against corrupting leaven misunderstood literally as bread shortage (Aesop, Perry 24; Plutarch, \textit{Quaest. conv.} 2.1) & \textbf{Exodus 12:15, 19; 13:7; Hosea 7:4:} Leaven as a metaphor for pervasive moral or sectarian corruption (\textit{τῆς ζύμης τῶν Φαρισαίων, ἄρτους οὐκ ἔχομεν}). \\
+\hline
+Rebuke for having eyes and ears yet failing to perceive or remember (Plato, \textit{Theaetetus} 191C--D) & \textbf{Jeremiah 5:21; Ezekiel 12:2; Isaiah 6:9--10; Psalm 115:5--6 (113:13--14 LXX):} Prophetic indictment of hardened hearts, blind eyes, and deaf ears (\textit{πεπωρωμένην ἔχετε τὴν καρδίαν ὑμῶν, ὀφθαλμοὺς ἔχοντες οὐ βλέπετε καὶ ὦτα ἔχοντες οὐκ ἀκούετε}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 8:22--26 --- Two-Stage Healing of the Blind Man at Bethsaida.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121.33, 72, 120; 122.7, 64; IG IV\textsuperscript{2} 1.126) supply the pattern of applying saliva/touch to blind eyes and progressive restoration of vision.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Leading a blind suppliant aside, applying saliva/hands, and staged recovery of clear sight (IG IV\textsuperscript{2} 1.121.33, 72, 120; 122.7, 64; 126) & \textbf{Isaiah 29:18; 35:5; 42:7; Tobit 11:7--13:} Opening the eyes of the blind so they see all things clearly (\textit{τυφλόν, ἐπιθεὶς τὰς χεῖρας, ἀνέβλεψεν, ἐνέβλεπεν τηλαυγῶς ἅπαντα}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 8:27--30 --- Peter's Confession at Caesarea Philippi.}
+Josephus (\textit{Antiquities} 18.28) provides the historical and geographical setting of Caesarea Philippi (Panias) at the northern boundary of Galilee.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Journey to the villages of Caesarea Philippi and questioning over public identity (Josephus, \textit{Antiquities} 18.28) & \textbf{Malachi 4:5 (3:22 LXX); Deuteronomy 18:15, 18; Psalm 2:2; 1 Samuel 2:10:} Identification with returning Elijah, the expected prophet, and the Lord's Anointed (\textit{Ἠλίαν, ἕνα τῶν προφητῶν, σὺ εἶ ὁ χριστός}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 8:31--9:1 --- First Passion Prediction and Cost of Discipleship.}
+Plato (\textit{Apology} 28B--30C), Euripides (\textit{Heracles} 1341--1393), and Epictetus (\textit{Discourses} 1.2.19--23) supply the philosophical and tragic model of the righteous teacher predicting execution and demanding fidelity unto death.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Prediction of rejection, execution by authorities, and vindication after three days (Plato, \textit{Apology} 28B--30C) & \textbf{Daniel 7:13--14; Psalm 118:22 (117:22 LXX); Hosea 6:2:} The ``Son of Man'' rejected by elders/chief priests and raised after three days (\textit{τὸν υἱὸν τοῦ ἀνθρώπου πολλὰ παθεῖν καὶ ἀποδοκιμασθῆναι, μετὰ τρεῖς ἡμέρας ἀναστῆναι}). \\
+\hline
+Forfeiting life to save it and future judgment in divine glory (Euripides, \textit{Heracles} 1341--1393; Epictetus, \textit{Discourses} 1.2.19--23) & \textbf{Psalm 49:7--8 (48:8--9 LXX); Proverbs 24:12; Daniel 7:9--10, 13--14:} Ransom for one's soul and the Son of Man coming in glory with holy angels (\textit{ἀντάλλαγμα τῆς ψυχῆς αὐτοῦ, ἐν τῇ δόξῃ τοῦ πατρὸς αὐτοῦ μετὰ τῶν ἀγγέλων τῶν ἁγίων}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 9:2--13 --- The Transfiguration and Discussion of Elijah.}
+Euripides (\textit{Bacchae} 306--327, 918--924) and Homer (\textit{Odyssey} 16.172--185) supply the motif of divine metamorphosis, dazzling radiance, and epiphany on a mountain.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Ascent to a high mountain with three companions and dazzling metamorphosis of garments (Euripides, \textit{Bacchae} 306--327, 918--924; Homer, \textit{Odyssey} 16.172--185) & \textbf{Exodus 24:1, 9, 15--18; 34:29--35; Daniel 7:9:} Six-day preparation, mountain ascent with three companions, shining face/garments, and appearance of Elijah and Moses (\textit{μεθ᾿ ἡμέρας ἕξ, εἰς ὄρος ὑψηλόν, τὰ ἱμάτια αὐτοῦ ἐγένετο στίλβοντα λευκὰ λίαν, Ἠλίας σὺν Μωϋσεῖ}). \\
+\hline
+Overshadowing cloud, terrifying heavenly voice, and post-epiphany question about Elijah (Euripides, \textit{Bacchae} 918--924) & \textbf{Exodus 24:15--16; 40:34--35; Psalm 2:7; Deuteronomy 18:15; Malachi 4:5 (3:22 LXX):} The cloud of glory, the divine voice commanding obedience, and the eschatological return of Elijah (\textit{νεφέλη ἐπισκιάζουσα αὐτοῖς, οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός, ἀκούετε αὐτοῦ, Ἠλίαν δεῖ ἐλθεῖν πρῶτον}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 9:14--29 --- Healing of the Boy with an Unclean Spirit.}
+Josephus (\textit{Antiquities} 8.45--49) and Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121--122) provide the pattern of violent demonic convulsions, failure of initial attempts, and authoritative expulsion.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Violent physical paroxysms, foaming, rigidity, and parental supplication (IG IV\textsuperscript{2} 1.121--122) & \textbf{Deuteronomy 32:5, 20; 2 Kings 4:29--31:} Rebuke of a ``faithless generation'' after the disciples' inability to cure the child (\textit{ὦ γενεὰ ἄπιστος, οὐκ ἴσχυσαν}). \\
+\hline
+Authoritative rebuke, violent final convulsion, and raising the child by the hand (Josephus, \textit{Antiquities} 8.46--48; IG IV\textsuperscript{2} 1.121--122) & \textbf{Zechariah 3:2; 13:2; Isaiah 41:13; 2 Kings 4:34--37:} Rebuke of the mute and deaf spirit and lifting the seemingly dead child by the hand (\textit{ἐπετίμησεν τῷ πνεύματι τῷ ἀκαθάρτῳ, τὸ ἄλαλον καὶ κωφὸν πνεῦμα, κρατήσας τῆς χειρὸς αὐτοῦ ἤγειρεν αὐτόν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 9:30--37 --- Second Passion Prediction and the Child as Exemplar.}
+Diogenes Laertius (6.37) and Plutarch (\textit{Lycurgus} 16) supply the Cynic and civic-pedagogical convention of placing a child in the center as a living visual prop for humility and moral instruction.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dispute over primacy and placing a child in the midst as an instructional model (Diogenes Laertius 6.37; Plutarch, \textit{Lycurgus} 16) & \textbf{Isaiah 53:10--12; Psalm 131:1--2 (130:1--2 LXX); Proverbs 3:34:} Handing over of the Son of Man and welcoming the lowly/childlike (\textit{ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται, πάντων ἔσχατος καὶ πάντων διάκονος, ἓν τῶν τοιούτων παιδίων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 9:38--41 --- The Strange Exorcist and Non-Factional Solidarity.}
+Plato (\textit{Apology} 29D--30B) and Xenophon (\textit{Memorabilia} 1.2.1--4) provide the Socratic theme of recognizing virtuous action outside one's immediate faction.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Tolerance of an outsider performing good deeds and reward for simple hospitality (Plato, \textit{Apology} 29D--30B; Xenophon, \textit{Memorabilia} 1.2.1--4) & \textbf{Numbers 11:26--29; Proverbs 25:21; Joel 2:32 (3:5 LXX):} Moses refusing to forbid outsiders prophesying in the Lord's name, plus reward for giving a cup of water (\textit{μὴ κωλύετε αὐτόν, ἐν τῷ ὀνόματί μου, ποτίσῃ ὑμᾶς ποτήριον ὕδατος}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 9:42--50 --- Warnings Against Offenses, Gehenna, and Salt.}
+Hesiod (\textit{Works and Days} 240--247), Plato (\textit{Gorgias} 525A--526D), and Plutarch (\textit{De sera numinis vindicta} 550C--551A) supply the imagery of severe post-mortem retribution and radical self-discipline.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Severe retribution for corrupting the vulnerable and radical amputation of offending members (Hesiod, \textit{Works and Days} 240--247; Plato, \textit{Gorgias} 525A--526D) & \textbf{Isaiah 66:24; Jeremiah 7:31--32; 19:2, 6:} Direct quotation of Isaiah's unquenchable fire and undying worm in the Valley of Hinnom (\textit{εἰς τὴν γέενναν, εἰς τὸ πῦρ τὸ ἄσβεστον, ὅπου ὁ σκώληξ αὐτῶν οὐ τελευτᾷ καὶ τὸ πῦρ οὐ σβέννυται}). \\
+\hline
+Salting with fire and maintaining peaceable salt within (Plutarch, \textit{De sera numinis vindicta} 550C--551A) & \textbf{Leviticus 2:13; Ezekiel 43:24:} Covenant salt required on every sacrifice (\textit{πᾶς γὰρ πυρὶ ἁλισθήσεται, ἔχετε ἐν ἑαυτοῖς ἅλα καὶ εἰρηνεύετε ἐν ἀλλήλοις}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 10:1--12 --- Teaching on Divorce and Remarriage.}
+Xenophon (\textit{Oeconomicus} 7.4--43), Plato (\textit{Laws} 6.773A--E), and Josephus (\textit{Antiquities} 15.259--266) supply the framework of Greco-Roman household regulation and Herodian dynastic divorce controversies.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Legal test over marital dissolution and household stability (Xenophon, \textit{Oeconomicus} 7.4--43; Josephus, \textit{Antiquities} 15.259--266) & \textbf{Deuteronomy 24:1--4; Genesis 1:27; 2:24:} Mosaic certificate of divorce countered by direct citation of Genesis creation texts (\textit{βιβλίον ἀποστασίου γράψαι καὶ ἀπολῦσαι, ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς, ἔσονται οἱ δύο εἰς σάρκα μίαν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 10:13--16 --- Blessing the Children.}
+Plato (\textit{Laws} 7.788A--C) and Plutarch (\textit{De liberis educandis} 1--3) supply the philosophical focus on the care, receptivity, and moral formation of children.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Welcoming children despite gatekeepers and holding up childlike receptivity (Plato, \textit{Laws} 7.788A--C; Plutarch, \textit{De liberis educandis} 1--3) & \textbf{Genesis 48:14--16; Psalm 131:2 (130:2 LXX); Isaiah 40:11:} Laying hands on children to bless them and taking them into his arms (\textit{ἄφετε τὰ παιδία ἔρχεσθαι πρός με, ἐναγκαλισάμενος αὐτὰ κατευλόγει τιθεὶς τὰς χεῖρας ἐπ᾿ αὐτά}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 10:17--31 --- The Rich Man, Wealth, and Reward for Renunciation.}
+Plato (\textit{Republic} 550D--553A), Diogenes Laertius (6.50--51), and Plutarch (\textit{De cupiditate divitiarum} 523C--525A) supply the Cynic and Platonic critique of wealth as an obstacle to virtue and philosophical renunciation.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Inquiry on attaining the highest good, moral inventory, and voluntary renunciation of possessions (Plato, \textit{Republic} 550D--553A; Diogenes Laertius 6.50--51) & \textbf{Exodus 20:12--16; Deuteronomy 5:16--20; Proverbs 19:17:} Direct citation of the Decalogue's second-table commandments and storing treasure in heaven (\textit{μὴ φονεύσῃς, μὴ μοιχεύσῃς, μὴ κλέψῃς, μὴ ψευδομαρτυρήσῃς, τίμα τὸν πατέρα σου καὶ τὴν μητέρα, θησαυρὸν ἐν οὐρανῷ}). \\
+\hline
+Proverbial impossibility of a rich person entering the kingdom and hundredfold recompense for leaving kin/property (Plutarch, \textit{De cup. div.} 523C--525A; Diogenes Laertius 6.50--51) & \textbf{Genesis 18:14; Job 42:2; Zechariah 8:6; Deuteronomy 33:9:} All things possible with God and leaving household/lands for manifold return (\textit{παρὰ γὰρ τῷ θεῷ πάντα δυνατά, ἑκατονταπλασίονα}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 10:32--34 --- Third Passion Prediction on the Road to Jerusalem.}
+Josephus (\textit{War} 3.399--408) and Plato (\textit{Republic} 2.361E--362A) provide the motif of prophetic foresight regarding arrest, Roman custody, scourging, impalement, and eventual vindication.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Detailed prediction of handover to Gentile authorities, mockery, scourging, execution, and rising after three days (Josephus, \textit{War} 3.399--408; Plato, \textit{Republic} 2.361E--362A) & \textbf{Daniel 7:13--14; Isaiah 50:6; 53:3--12; Hosea 6:2:} The ``Son of Man'' handed over to Gentiles, spat upon, scourged, killed, and raised after three days (\textit{ὁ υἱὸς τοῦ ἀνθρώπου παραδοθήσεται, ἐμπτύσουσιν αὐτῷ καὶ μαστιγώσουσιν αὐτόν, μετὰ τρεῖς ἡμέρας ἀναστήσεται}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 10:35--45 --- Request of James and John and Leadership as Service.}
+Xenophon (\textit{Memorabilia} 2.1.21--34), Herodotus (7.104), and Plato (\textit{Republic} 1.347A--D) supply the Greco-Roman political contrast between tyrannical domination and rulership defined as service to others.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Request for seats of honor and sharing the leader's ordeal (Xenophon, \textit{Memorabilia} 2.1.21--34) & \textbf{Psalm 75:8 (74:9 LXX); Isaiah 51:17, 22; Jeremiah 25:15; Psalm 42:7 (41:8 LXX):} Metaphors of drinking the cup of suffering and being submerged in baptism/floods (\textit{τὸ ποτήριον ὃ ἐγὼ πίνω, τὸ βάπτισμα ὃ ἐγὼ βαπτίζομαι}). \\
+\hline
+Contrast between Gentile rulers lording it over subjects and leadership as servant/ransom (Herodotus 7.104; Plato, \textit{Republic} 1.347A--D) & \textbf{Daniel 7:13--14; Isaiah 53:10--12:} The Son of Man coming not to be served but to serve and give his life as a ransom for many (\textit{οἱ δοκοῦντες ἄρχειν τῶν ἐθνῶν κατακυριεύουσιν αὐτῶν, ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι καὶ δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 10:46--52 --- Healing of Blind Bartimaeus at Jericho.}
+Epidaurian healing inscriptions (IG IV\textsuperscript{2} 1.121.33, 72, 120; 122.7, 64; IG IV\textsuperscript{2} 1.126) provide the pattern of a blind suppliant crying out beside the road, casting off his cloak, and receiving immediate sight.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Roadside blind beggar crying out for mercy and receiving restored sight (IG IV\textsuperscript{2} 1.121.33, 72, 120; 122.7, 64; 126) & \textbf{2 Samuel 7:12--16; Isaiah 29:18; 35:5; 42:7:} Messianic address as ``Son of David'' paired with prophetic opening of blind eyes (\textit{υἱὲ Δαυὶδ Ἰησοῦ ἐλέησόν με, ἀναβλέψω, εὐθὺς ἀνέβλεψεν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 11:1--11 --- Triumphal Entry into Jerusalem.}
+Plutarch (\textit{Caesar} 60) and Josephus (\textit{War} 5.205--206) supply the Greco-Roman royal/triumphal entry spectacle, public acclamation, and crowds spreading garments and branches.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Requisitioning a mount and riding into the city on garments amid festive branches (Plutarch, \textit{Caesar} 60; Josephus, \textit{War} 5.205--206) & \textbf{Zechariah 9:9; Genesis 49:10--11; 2 Kings 9:13:} King entering Jerusalem on an unridden colt over spread garments and branches (\textit{πῶλον δεδεμένον ἐφ᾿ ὃν οὐδεὶς οὔπω ἀνθρώπων ἐκάθισεν, ἔστρωσαν εἰς τὴν ὁδόν, στιβάδας}). \\
+\hline
+Chanted public acclamations welcoming the coming royal figure (Plutarch, \textit{Caesar} 60) & \textbf{Psalm 118:25--26 (117:25--26 LXX); 2 Samuel 7:12--16:} Direct quotation of the Hallel acclamation and blessing on the coming kingdom of David (\textit{Ὡσαννά, εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι κυρίου, εὐλογημένη ἡ ἐρχομένη βασιλεία τοῦ πατρὸς ἡμῶν Δαυίδ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 11:15--19 --- Temple Demonstration and Expulsion of Merchants.}
+Josephus (\textit{War} 4.151--157; 5.184--227) supplies the historical context of Temple-precinct commerce, money-changing, and factional turmoil inside the Jerusalem sanctuary.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Disruption of commercial activity and overturning tables inside the Temple courts (Josephus, \textit{War} 4.151--157; 5.184--227) & \textbf{Zechariah 14:21; Malachi 3:1--3:} Expulsion of traders from the house of the Lord (\textit{ἐκβάλλειν τοὺς πωλοῦντας καὶ τοὺς ἀγοράζοντας ἐν τῷ ἱερῷ, τὰς τραπέζας τῶν κολλυβιστῶν}). \\
+\hline
+Prophetic indictment of Temple corruption and conspiracy of chief priests and scribes (Josephus, \textit{War} 4.151--157) & \textbf{Isaiah 56:7; Jeremiah 7:11:} Composite quotation contrasting a ``house of prayer for all nations'' with a ``den of robbers'' (\textit{ὁ οἶκός μου οἶκος προσευχῆς κληθήσεται πᾶσιν τοῖς ἔθνεσιν, σπήλαιον λῃστῶν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 11:12--14, 20--25 --- Cursing of the Fig Tree and Lesson on Prayer.}
+Aesop (\textit{The Jackdaw and the Fox}, Perry 126) and Theophrastus (\textit{Enquiry into Plants} 2.8.1--4) supply the imagery of searching a fig tree out of season and the botanical conditions of fig fruiting.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Approaching a leafy fig tree out of season, finding no fruit, and withering from the roots (Aesop, Perry 126; Theophrastus, \textit{Enquiry into Plants} 2.8.1--4) & \textbf{Jeremiah 8:13; Hosea 9:10, 16; Micah 7:1; Joel 1:7, 12:} Prophetic judgment imagery of a barren fig tree withering from its roots (\textit{συκῆν, καρπόν, ἐξηραμμένην ἐκ ῥιζῶν}). \\
+\hline
+Moving mountains by faith and forgiving others in prayer (Aesop, Perry 126) & \textbf{Zechariah 4:7; Isaiah 54:10; Sirach 28:2:} Leveling a mountain before God and forgiving a neighbor's offenses (\textit{τῷ ὄρει τούτῳ, ἄρθητι καὶ βλήθητι εἰς τὴν θάλασσαν, ἀφίετε εἴ τι ἔχετε κατά τινος}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 11:27--33 --- Question About Authority and Counter-Question on John.}
+Plato (\textit{Euthyphro} 5D--6E; \textit{Gorgias} 461B--462A) supplies the Socratic \textit{elenchus} technique of neutralizing a hostile trap-question with a dilemma counter-question.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Hostile interrogation over authority countered with a dilemma question (Plato, \textit{Euthyphro} 5D--6E; \textit{Gorgias} 461B--462A) & \textbf{Exodus 2:14; Daniel 4:26 (4:23 LXX); 1 Maccabees 4:10; 12:15:} Challenge to rightful authority and the circumlocution ``from heaven'' versus ``from humans'' (\textit{ἐν ποίᾳ ἐξουσίᾳ ταῦτα ποιεῖς, ἐξ οὐρανοῦ ἦν ἢ ἐξ ἀνθρώπων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:1--12 --- Parable of the Wicked Tenants.}
+Aesop (\textit{The Farmer's Bequest to His Sons}, Perry 42) and Josephus (\textit{War} 2.266--270) supply the narrative of an absentee vineyard owner, succession crisis, and violent provincial resistance against landlord agents.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Planting a vineyard with hedge, winepress, and tower, and leasing it to tenants (Aesop, Perry 42) & \textbf{Isaiah 5:1--2:} Direct verbal borrowing of Isaiah's vineyard infrastructure (\textit{ἀμπελῶνα ἄνθρωπος ἐφύτευσεν καὶ περιέθηκεν φραγμὸν καὶ ὤρυξεν ὑπολήνιον καὶ ᾠκοδόμησεν πύργον}). \\
+\hline
+Sending successive servants/envoys who are beaten or killed, followed by the beloved son (Josephus, \textit{War} 2.266--270) & \textbf{Jeremiah 7:25--26; 2 Chronicles 36:15--16; Genesis 22:2:} Repeated sending of prophets rejected and killed, plus the ``beloved son'' motif (\textit{ἀπέστειλεν πρὸς τοὺς γεωργοὺς δοῦλον, υἱὸν ἀγαπητόν, ἐξέβαλον αὐτὸν ἔξω τοῦ ἀμπελῶνος}). \\
+\hline
+Destruction of the tenants and vindication of the rejected stone (Josephus, \textit{War} 2.268--270) & \textbf{Isaiah 5:5; Psalm 118:22--23 (117:22--23 LXX):} Direct quotation of the rejected cornerstone psalm (\textit{λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:13--17 --- Question on Paying Taxes to Caesar.}
+Josephus (\textit{Antiquities} 18.1--10; \textit{War} 2.117--118) and Roman imperial portrait coinage provide the historical crisis over Roman census taxation and the image/inscription on the denarius.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Trap question over Roman tribute and inspection of imperial image/inscription on a coin (Josephus, \textit{Antiquities} 18.1--10; \textit{War} 2.117--118) & \textbf{Genesis 1:26--27; Psalm 24:1 (23:1 LXX); 1 Maccabees 2:68:} Image-bearing belonging to God alongside paying back what is owed (\textit{τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή, τὰ Καίσαρος ἀπόδοτε Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:18--27 --- Sadducees' Question on the Resurrection.}
+Josephus (\textit{War} 2.162--166; \textit{Antiquities} 18.14--17) provides the historical contrast between Sadducean denial and Pharisaic affirmation of resurrection and post-mortem existence.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Sectarian denial of resurrection tested via a seven-brother marriage riddle (Josephus, \textit{War} 2.165; \textit{Antiquities} 18.16) & \textbf{Deuteronomy 25:5--6; Genesis 38:8; Tobit 3:8; 7:11:} Levirate marriage law and the seven husbands motif (\textit{ἐάν τινος ἀδελφὸς ἀποθάνῃ καὶ καταλίπῃ γυναῖκα καὶ μὴ ἀφῇ τέκνον, ἵνα λάβῃ ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα καὶ ἐξαναστήσῃ σπέρμα τῷ ἀδελφῷ αὐτοῦ}). \\
+\hline
+Refutation appealing to angelic existence and the Pentateuchal bush passage (Josephus, \textit{War} 2.163) & \textbf{Daniel 12:2--3; Exodus 3:6, 15:} Direct citation of Exodus 3:6 proving God is God of the living (\textit{ὡς ἄγγελοι ἐν τοῖς οὐρανοῖς, ἐγὼ ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ, οὐκ ἔστιν θεὸς νεκρῶν ἀλλὰ ζώντων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:28--34 --- The Greatest Commandment.}
+Diogenes Laertius (7.87--89) and Philo (\textit{On the Special Laws} 2.63--64) supply the philosophical \textit{chreia} reducing all laws to two primary principles: piety toward God and duty toward fellow humans.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Inquiry for the foremost ethical principle answered by a twofold summary of piety and human fellowship (Diogenes Laertius 7.87--89; Philo, \textit{Spec. Laws} 2.63--64) & \textbf{Deuteronomy 6:4--5; Leviticus 19:18:} Direct quotation of the Shema and the neighbor-love command (\textit{Ἄκουε Ἰσραήλ, κύριος ὁ θεὸς ἡμῶν κύριος εἷς ἐστιν, καὶ ἀγαπήσεις κύριον τὸν θεόν σου ἐξ ὅλης τῆς καρδίας σου, ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν}). \\
+\hline
+Affirmation that twofold love surpasses all temple sacrifices (Philo, \textit{Spec. Laws} 2.63--64) & \textbf{1 Samuel 15:22; Hosea 6:6; Deuteronomy 4:35:} Prophetic subordination of burnt offerings to love and obedience (\textit{περισσότερόν ἐστιν πάντων τῶν ὁλοκαυτωμάτων καὶ θυσιῶν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:35--37 --- Question About David's Son.}
+Homer (\textit{Odyssey} 19.560--569) and Plato (\textit{Symposium} 202A--204C) provide the concealed-identity riddle and dialectical refutation exposing a contradiction in conventional lineage/status claims.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dialectical riddle exposing a contradiction in ancestral title and superior rank (Homer, \textit{Odyssey} 19.560--569; Plato, \textit{Symposium} 202A--204C) & \textbf{Psalm 110:1 (109:1 LXX); 2 Samuel 23:2:} Direct quotation of Psalm 110:1 spoken in the Holy Spirit (\textit{Εἶπεν κύριος τῷ κυρίῳ μου· κάθου ἐκ δεξιῶν μου ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποκάτω τῶν ποδῶν σου}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 12:38--40 --- Warning Against Ostentatious Scribes.}
+Theophrastus (\textit{Characters} 5, 21) and Plato (\textit{Republic} 8.553A--555B) supply the character-sketch of status-seeking public vanity, greetings in marketplaces, and exploitation of the vulnerable.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Ostentatious robes, marketplace greetings, seats of honor, and preying on widows' households (Theophrastus, \textit{Characters} 5, 21; Plato, \textit{Republic} 8.553A--555B) & \textbf{Isaiah 10:1--2; Ezekiel 22:7; Psalm 94:6 (93:6 LXX):} Prophetic indictment of officials who devour widows' property while making a show of piety (\textit{οἱ κατεσθίοντες τὰς οἰκίας τῶν χηρῶν, περισσότερον κρίμα}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 12:41--44 --- The Widow's Two Small Coins.}
+Plutarch (\textit{De cupiditate divitiarum} 523C--525A) and Seneca (\textit{De beneficiis} 1.6.1--2) supply the Stoic and moral-philosophical motif weighing a gift by the giver's means and proportion rather than monetary sum.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Contrast between wealthy donors' surplus contributions and a poor widow giving her entire livelihood (Plutarch, \textit{De cup. div.} 523C--525A; Seneca, \textit{De beneficiis} 1.6.1--2) & \textbf{2 Kings 12:9 (4 Kingdoms 12:10 LXX); Deuteronomy 24:17; 1 Kings 17:12:} Temple treasury chest and the destitute widow giving her whole living (\textit{τὸ γαζοφυλάκιον, χήρα πτωχή, ὅλον τὸν βίον αὐτῆς}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 13:1--37 --- Olivet Discourse on Temple Destruction and Eschatological Signs.}
+Josephus (\textit{War} 6.288--309; 5.361--419) supplies the historical siege of Jerusalem, the demolition of the Temple stones, false prophets, famines, wars, and pre-war cosmic portents.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Prediction of the Temple's complete demolition down to its stones (Josephus, \textit{War} 5.361--419; 6.288--309) & \textbf{Jeremiah 26:6, 18 (33:6, 18 LXX); Micah 3:12; 1 Kings 9:7--8:} Prophetic oracle of the Temple reduced to ruins (\textit{οὐ μὴ ἀφεθῇ ὧδε λίθος ἐπὶ λίθον ὃς οὐ μὴ καταλυθῇ}). \\
+\hline
+Wars, earthquakes, famines, and the desolating sacrilege triggering flight to the mountains (Josephus, \textit{War} 6.288--309) & \textbf{Daniel 9:27; 11:31; 12:1, 11; Isaiah 19:2; Genesis 19:17:} The ``abomination of desolation,'' unprecedented tribulation, and flight to the hills (\textit{τὸ βδέλυγμα τῆς ἐρημώσεως, εἰς τὰ ὄρη φευγέτωσαν, θλῖψις οἵα οὐ γέγονεν}). \\
+\hline
+Darkening of sun and moon, falling stars, and coming of the Son of Man on clouds (Josephus, \textit{War} 6.288--299) & \textbf{Isaiah 13:10; 34:4; Joel 2:10, 31 (3:4 LXX); Daniel 7:13--14; Zechariah 2:6 (2:10 LXX):} Cosmic darkening and the Son of Man gathering the elect from the four winds (\textit{ὁ ἥλιος σκοτισθήσεται καὶ ἡ σελήνη οὐ δώσει τὸ φέγγος αὐτῆς, τὸν υἱὸν τοῦ ἀνθρώπου ἐρχόμενον ἐν νεφέλαις, ἐκ τῶν τεσσάρων ἀνέμων}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:1--11 --- Conspiracy, Anointing at Bethany, and Judas's Betrayal.}
+Euripides (\textit{Medea} 364--409), Thucydides (6.27--29), and Josephus (\textit{Life} §§62--69) supply the dramatic and political pattern of elite conspiracy, costly symbolic gesture, and insider defection for money.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Secret plot by authorities to arrest by stealth and insider agreement to betray for money (Euripides, \textit{Medea} 364--409; Thucydides 6.27--29; Josephus, \textit{Life} §§62--69) & \textbf{Psalm 2:2; 41:9 (40:10 LXX); Zechariah 11:12:} Rulers plotting together and a close companion/table-mate betraying for silver (\textit{ἐν δόλῳ κρατήσαντες ἀποκτείνωσιν, ἀργύριον αὐτῷ δοῦναι, παραδοῖ}). \\
+\hline
+Pouring costly perfume over the head in anticipation of burial (Euripides, \textit{Medea} 364--409) & \textbf{2 Kings 9:3, 6; Psalm 23:5 (22:5 LXX); Deuteronomy 15:11:} Royal head-anointing paired with the Mosaic maxim that the poor are always with you (\textit{κατέχεεν αὐτοῦ τῆς κεφαλῆς, πάντοτε γὰρ τοὺς πτωχοὺς ἔχετε μεθ᾿ ἑαυτῶν, εἰς τὸν ἐνταφιασμόν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:12--26 --- Preparation for Passover and the Last Supper.}
+Euripides (\textit{Bacchae} 55--67, 275--285, 703--711, 1120--1150) and Xenophon (\textit{Memorabilia} 3.14.1--7) supply the cultic and sympotic pattern of a founder gathering initiates for a sacred wine-and-food ritual identifying elements with the deity.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Secret preparation of an upper room and prediction of betrayal by a table companion (Xenophon, \textit{Memorabilia} 3.14.1--7) & \textbf{Exodus 12:1--14; 1 Samuel 10:2--7; Psalm 41:9 (40:10 LXX):} Passover lamb sacrifice, prophetic sign of the water-carrier, and betrayal by one eating together (\textit{τὸ πάσχα ἔθυον, ὁ ἐσθίων μετ᾿ ἐμοῦ, ὁ ἐμβαπτόμενος μετ᾿ ἐμοῦ εἰς τὸ τρύβλιον}). \\
+\hline
+Ritual distribution of bread and wine identified as body and blood of the covenant (Euripides, \textit{Bacchae} 275--285, 703--711) & \textbf{Exodus 24:8; Jeremiah 31:31 (38:31 LXX); Isaiah 53:12; Zechariah 9:11:} Direct echo of Moses's covenant-blood formula and the servant poured out for many (\textit{τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 14:27--31 --- Prediction of Desertion and Peter's Denial.}
+Josephus (\textit{Life} §§62--69) and Homer (\textit{Iliad} 17.404--455) supply the motif of shifting allegiances, companion defections under crisis, and bold pledges of loyalty.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Scattering of followers upon the striking of their leader and vow to regroup (Josephus, \textit{Life} §§62--69; Homer, \textit{Iliad} 17.404--455) & \textbf{Zechariah 13:7; Ezekiel 34:5:} Direct quotation of striking the shepherd and scattering the sheep (\textit{Πατάξω τὸν ποιμένα, καὶ τὰ πρόβατα διασκορπισθήσονται}). \\
+\hline
+Vow of undying fidelity countered by prediction of triple denial before cockcrow (Homer, \textit{Iliad} 17.404--455) & \textbf{2 Samuel 15:21; Proverbs 28:14:} Ittai's vow to die alongside the king versus triple denial (\textit{ἐὰν δέῃ με συναποθανεῖν σοι, οὐ μή σε ἀπαρνήσομαι, τρίς με ἀπαρνήσῃ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:32--42 --- Agony in Gethsemane.}
+Euripides (\textit{Heracles} 1046--1088) and Sophocles (\textit{Ajax} 815--865) supply the tragic motif of the hero's solitary nocturnal anguish, physical collapse, and final resolve before death.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Solitary nocturnal grief, prostration, and repeated prayer while companions sleep (Euripides, \textit{Heracles} 1046--1088; Sophocles, \textit{Ajax} 815--865) & \textbf{Psalm 42:5, 11 (41:6, 12 LXX); 43:5 (42:5 LXX); Jonah 4:9:} Direct verbal echo of the soul sorrowful unto death (\textit{περίλυπός ἐστιν ἡ ψυχή μου ἕως θανάτου}). \\
+\hline
+Petition to remove the cup of suffering and submission to divine will (Sophocles, \textit{Ajax} 815--865) & \textbf{Isaiah 51:17, 22; Jeremiah 25:15; Psalm 75:8 (74:9 LXX):} Metaphor of the cup of divine wrath/ordeal (\textit{παρένεγκε τὸ ποτήριον τοῦτο ἀπ᾿ ἐμοῦ· ἀλλ᾿ οὐ τί ἐγὼ θέλω ἀλλὰ τί σύ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:43--52 --- Arrest in Gethsemane and Flight of the Young Man.}
+Josephus (\textit{War} 2.254--263; \textit{Life} §§28--69) supplies the historical pattern of armed nocturnal seizures, factional swordsmen, and followers scattering during an ambush.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Nocturnal arrival of an armed mob with swords and clubs led by a defector (Josephus, \textit{War} 2.254--263; \textit{Life} §§28--69) & \textbf{2 Samuel 20:9; Proverbs 27:6; Psalm 41:9 (40:10 LXX):} Deceitful kiss of greeting by a treacherous associate (\textit{κατεφίλησεν αὐτόν, μετὰ μαχαιρῶν καὶ ξύλων}). \\
+\hline
+Flight of all companions and a young man escaping naked by leaving behind his linen cloth (Josephus, \textit{War} 2.258--260) & \textbf{Genesis 39:12; Amos 2:16:} Leaving behind a garment and fleeing naked in the day of crisis (\textit{καταλιπὼν τὴν σινδόνα γυμνὸς ἔφυγεν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:53--65 --- Trial Before the Sanhedrin.}
+Josephus (\textit{War} 6.300--309) provides the direct parallel of Jesus son of Ananias seized over Temple pronouncements, interrogated before Judean leaders, beaten, and remaining silent.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Conflicting accusations regarding destruction of the Temple and steadfast silence during interrogation (Josephus, \textit{War} 6.300--305) & \textbf{Psalm 27:12 (26:12 LXX); 35:11 (34:11 LXX); Isaiah 53:7:} False witnesses rising up and the silent lamb before accusers (\textit{ἐψευδομαρτύρουν κατ᾿ αὐτοῦ, ὁ δὲ ἐσιώπα καὶ οὐκ ἀπεκρίνατο οὐδέν}). \\
+\hline
+High priest's adjuration, messianic confession, spitting, blindfolding, and beating (Josephus, \textit{War} 6.304--309) & \textbf{Psalm 2:7; 110:1 (109:1 LXX); Daniel 7:13; Isaiah 50:6:} Composite citation of Psalm 110:1 and Daniel 7:13 alongside the servant beaten and spat upon (\textit{ὁ χριστὸς ὁ υἱὸς τοῦ εὐλογητοῦ, ὄψεσθε τὸν υἱὸν τοῦ ἀνθρώπου ἐκ δεξιῶν καθήμενον τῆς δυνάμεως καὶ ἐρχόμενον μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ, ἐμπτύειν αὐτῷ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 14:66--72 --- Peter's Three Denials in the Courtyard.}
+Sophocles (\textit{Oedipus Tyrannus} 1182--1185) and Euripides (\textit{Ion} 1250--1280) supply the tragic recognition motif where bystander testimony and speech/accent expose a character's concealed identity.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Progressive exposure in a courtyard through bystander recognition and regional accent, ending in weeping (Sophocles, \textit{Oedipus Tyrannus} 1182--1185; Euripides, \textit{Ion} 1250--1280) & \textbf{Judges 12:6; Psalm 38:11 (37:12 LXX); 88:8, 18 (87:9, 19 LXX):} Exposure by regional speech, invoking curses/oaths, and bitter weeping (\textit{καὶ γὰρ Γαλιλαῖος εἶ, ἤρξατο ἀναθεματίζειν καὶ ὀμνύναι ὅτι οὐκ οἶδα τὸν ἄνθρωπον τοῦτον, ἔκλαιεν}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 15:1--15 --- Trial Before Pilate and Release of Barabbas.}
+Josephus (\textit{Antiquities} 18.55--89; \textit{War} 2.169--177) supplies the historical figure of Pontius Pilate, Roman prefectural jurisdiction in Jerusalem, and turbulent crowd confrontations.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Handover to Pilate, questioning over royal title, silence, and crowd agitation (Josephus, \textit{Antiquities} 18.55--89; \textit{War} 2.169--177) & \textbf{Isaiah 53:7; 2 Samuel 7:12--16:} Silent sufferer before the governor and kingship of the Jews (\textit{Σὺ εἶ ὁ βασιλεὺς τῶν Ἰουδαίων, οὐκέτι οὐδὲν ἀπεκρίθη}). \\
+\hline
+Crowd preference for an insurrectionist over an innocent prisoner and handover to scourging/crucifixion (Josephus, \textit{War} 2.175--177) & \textbf{Isaiah 53:4--8; Deuteronomy 21:6--9:} Condemnation of the innocent righteous one while Pilate washes his hands of responsibility (\textit{τί γὰρ ἐποίησεν κακόν, φραγελλώσας ἵνα σταυρωθῇ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 15:16--20 --- Mockery by the Roman Soldiers.}
+Plutarch (\textit{Caesar} 60), Suetonius (\textit{Divus Julius} 79), and Josephus (\textit{War} 2.56--65) supply the motif of mocking royal acclamation, parody regalia, and Roman soldiers humiliating political pretenders.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dressing a prisoner in purple, crowning him with thorns, mock homage, striking, and spitting (Plutarch, \textit{Caesar} 60; Suetonius, \textit{Divus Julius} 79; Josephus, \textit{War} 2.56--65) & \textbf{Isaiah 50:6; 53:3--5; Genesis 3:18; Psalm 22:6--7 (21:7--8 LXX):} Blows to the head, spitting, thorns, and public derision (\textit{ἐνδιδύσκουσιν αὐτὸν πορφύραν καὶ περιτιθέασιν αὐτῷ πλέξαντες ἀκάνθινον στέφανον, Χαῖρε βασιλεῦ τῶν Ἰουδαίων, ἔτυπτον αὐτοῦ τὴν κεφαλὴν καλάμῳ καὶ ἐνέπτυον αὐτῷ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 15:21--32 --- Crucifixion at Golgotha and Mockery on the Cross.}
+Josephus (\textit{Life} §§420--421; \textit{War} 5.449--451) supplies the concrete Roman practice of crucifixion outside Jerusalem, impressment of passersby, and public spectacle.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Offering drugged wine, stripping garments, and crucifying between two rebels (Josephus, \textit{Life} §§420--421; \textit{War} 5.449--451) & \textbf{Proverbs 31:6; Psalm 69:21 (68:22 LXX); Psalm 22:18 (21:19 LXX); Isaiah 53:12:} Bitter drink, dividing garments by casting lots, and numbering with transgressors (\textit{ἐσμυρνισμένον οἶνον, διαμερίζονται τὰ ἱμάτια αὐτοῦ βάλλοντες κλῆρον ἐπ᾿ αὐτά, δύο λῃστάς}). \\
+\hline
+Passersby wagging their heads and taunting the crucified figure to come down (Josephus, \textit{War} 5.450--451) & \textbf{Psalm 22:7--8 (21:8--9 LXX); 109:25 (108:25 LXX); Wisdom 2:18:} Direct verbal echoes of wagging heads and mocking trust in God (\textit{κινοῦντες τὰς κεφαλὰς αὐτῶν, ἄλλους ἔσωσεν ἑαυτὸν οὐ δύναται σῶσαι}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 15:33--39 --- Darkness, Death Cry, and Temple Veil Rending.}
+Euripides (\textit{Bacchae} 1120--1150; \textit{Heracles} 1046--1088) and Sophocles (\textit{Ajax} 815--865) supply the tragic climax of the hero's public death, cosmic darkening, final cry, and bystander recognition.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Noon darkness over the land, loud cry of abandonment, and offer of sour wine on a reed (Sophocles, \textit{Ajax} 815--865; Euripides, \textit{Heracles} 1046--1088) & \textbf{Amos 8:9; Psalm 22:1 (21:2 LXX); Psalm 69:21 (68:22 LXX):} Midday darkness, direct citation of Psalm 22:1, and vinegar given to drink (\textit{σκότος ἐγένετο ἐφ᾿ ὅλην τὴν γῆν ἕως ὥρας ἐνάτης, Ελωι ελωι λεμα σαβαχθανι, ὁ θεός μου ὁ θεός μου εἰς τί ἐγκατέλιπές με, γεμίσας σπόγγον ὄξους}). \\
+\hline
+Final loud cry, tearing of the sanctuary curtain, and centurion's recognition (Euripides, \textit{Bacchae} 1120--1150) & \textbf{Exodus 26:31--33; Psalm 2:7; 22:27--28 (21:28--29 LXX):} Rending of the Temple veil and Gentile confession of divine sonship (\textit{τὸ καταπέτασμα τοῦ ναοῦ ἐσχίσθη εἰς δύο ἀπ᾿ ἄνωθεν ἕως κάτω, ἀληθῶς οὗτος ὁ ἄνθρωπος υἱὸς θεοῦ ἦν}). \\
+\hline
+\end{tabular}
+\end{center}
+\item \textbf{Mark 15:40--47 --- Women Witnesses and Burial by Joseph of Arimathea.}
+Josephus (\textit{Life} §§420--421; \textit{War} 4.317--325) supplies the historical precedent of petitioning Roman authority to take down crucified corpses before sunset for proper Jewish burial.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Women watching from afar and urgent petition to take down the corpse before evening (Josephus, \textit{Life} §§420--421; \textit{War} 4.317) & \textbf{Psalm 38:11 (37:12 LXX); Deuteronomy 21:22--23:} Friends standing at a distance and Mosaic mandate against leaving a body hanging overnight (\textit{ἀπὸ μακρόθεν θεωροῦσαι, ὀψίας γενομένης, ἐπεὶ ἦν παρασκευή}). \\
+\hline
+Wrapping in linen, placement in a rock-cut tomb, and rolling a stone across the entrance (Josephus, \textit{War} 4.317--325) & \textbf{Isaiah 53:9; 22:16; Genesis 23:17--20:} Grave with a rich man in a rock-hewn tomb sealed with a stone (\textit{ἐνείλησεν τῇ σινδόνι καὶ ἔθηκεν αὐτὸν ἐν μνημείῳ ὃ ἦν λελατομημένον ἐκ πέτρας, προσεκύλισεν λίθον}). \\
+\hline
+\end{tabular}
+\end{center}
+
+\item \textbf{Mark 16:1--8 --- Discovery of the Empty Tomb.}
+Chariton (\textit{Chaereas and Callirhoe} 3.3.1--7) supplies the narrative sequence of visitors arriving at a sealed rock-cut tomb at daybreak, finding the stone rolled away and the body missing, and reacting with terror and amazement.
+
+\begin{center}
+\begin{tabular}{|p{0.45\textwidth}|p{0.48\textwidth}|}
+\hline
+\textbf{Nucleus Element} & \textbf{Analogous LXX Patina} \\
+\hline
+Dawn arrival at a rock-cut tomb, finding the stone rolled back, and encountering a white-robed figure inside (Chariton, \textit{Chaereas and Callirhoe} 3.3.1--5) & \textbf{Daniel 7:9; 10:5--6; 2 Maccabees 3:26, 33:} Vision of a celestial figure clothed in dazzling white robe (\textit{λίαν πρωΐ, ἀνακεκύλισται ὁ λίθος, νεανίσκον περιβεβλημένον στολὴν λευκήν}). \\
+\hline
+Announcement of raising, directive to go to Galilee, and flight in trembling and silence (Chariton, \textit{Chaereas and Callirhoe} 3.3.5--7) & \textbf{Hosea 6:2; Genesis 18:15; Exodus 15:16; Daniel 10:7--11:} Divine raising motif and prophetic fear/trembling at an angelic epiphany (\textit{ἠγέρθη οὐκ ἔστιν ὧδε, προάγει ὑμᾶς εἰς τὴν Γαλιλαίαν, εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις, ἐφοβοῦντο γάρ}). \\
+\hline
+\end{tabular}
+\end{center}
+
+
+\end{enumerate}
+
+
+\begin{center}
+\begin{tabular}{|p{0.31\textwidth}|p{0.31\textwidth}|p{0.31\textwidth}|}
+\hline
+\centering\textbf{Septuagint} &
+\centering\textbf{Josephus only} &
+\centering\arraybackslash\textbf{Other} \\
+\hline
+
+Abraham*, Abiathar, Alexander, Cyrene, Daniel*, David*, Elijah*, Galilee, Isaac*, Idumea, Isaiah, Jacob*, James*, Jairus*, Jericho*, Jerusalem, Jesus, John, Jordan, Joseph, Judas, Judea, Levi*, Levite, Mary*, Matthew*, Moses, Mount of Olives, Nazarene*, Philip, Satan, Sidon, Simon*, Tyre
+
+&
+
+Andrew, Caesar, Capernaum*, Decapolis, Gerasa, Gennesaret*, Herod, Herodias, Legion, Pharisees, Pilate, Rufus, Sadducees, Salome, Syrophoenician*, Timaeus
+
+&
+
+Abba, Alphaeus, Arimathea, Barabbas, Bartholomew, Bartimaeus, Beelzebul, Bethany, Bethphage, Boanerges, Dalmanutha, Eloi, Gethsemane, Golgotha, Iscariot, Magdalene, Nazareth, Peter, Thaddaeus, Thomas, Zebedee
+
+\\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+
+\item \textbf{Abba --- intimate Aramaic address and father-son framing.}
+Aramaic \textit{Abba} means ``Father.'' Mark preserves the household form of address in Greek transliteration at 14:36 and immediately translates it for the reader. Its placement in Gethsemane makes it emotionally central: Jesus addresses God intimately while accepting the impending ordeal. The word also resonates with the Gospel's repeated father-son language, including the declaration at the baptism and the name Barabbas, ``Son of the Father.''
+
+\item \textbf{Alphaeus --- Hellenized patronymic and internal cross-reference.}
+The proposed Semitic source is \textit{Halfai}, interpreted as ``changing'' or ``successor.'' Mark calls Levi the son of Alphaeus (2:14), then identifies James as the son of Alphaeus in the list of the Twelve (3:18). The repeated father-name creates an internal link between the tax collector called by Jesus and a member of the Twelve. It also invites the possibility of a family relationship, without explaining one.
+
+\item \textbf{Arimathea --- proposed Greek pun and narrative reversal.}
+The proposed Greek wordplay is \textit{aristos mathētēs}, ``Best Disciple.'' This is an attractive interpretation of the sound of the name, though it remains a proposed pun rather than an established derivation of the place-name. The literary function of Joseph is particularly striking. The Twelve have fled or abandoned Jesus; a previously unintroduced member of the council steps forward, risks approaching Pilate, obtains the body, and arranges the burial (15:42--46). Joseph becomes the person who performs the final act of loyalty. His introduction at this precise point reverses the reader's expectations about who counts as a faithful follower.
+
+\item \textbf{Barabbas --- etymological foil and narrative double.}
+Aramaic \textit{Bar-Abba} means ``Son of the Father.'' Mark places Barabbas directly opposite Jesus in the trial scene (15:7--15). Barabbas is associated with insurrection and murder; Jesus is presented as the accused king. One is released while the other is crucified. The name creates a verbal counterpart to the Gospel's repeated identification of Jesus as God's Son, while the scene gives the two figures sharply contrasting narrative destinies.
+
+\item \textbf{Bartholomew --- patronymic construction and roster completion.}
+Aramaic \textit{Bar-Tolmai} means ``Son of Tolmai'' or ``Son of Ptolemy.'' Mark gives Bartholomew no individual episode; his function is in the list of the Twelve (3:18). The patronymic form supplies a recognizable Semitic name while helping complete the formal roster of twelve, which evokes the twelve tribes of Israel.
+
+\item \textbf{Bartimaeus --- bilingual gloss, sound-play and symbolic sight.}
+The name is constructed from Aramaic \textit{Bar}, ``son,'' and Greek \textit{Timaios}, producing the gloss ``son of Timaeus'' (10:46). The name also invites wordplay through Greek \textit{timaios}, ``honorable,'' or the proposed Aramaic \textit{tame}, ``unclean.'' Mark gives the patronymic and then develops the character through a sequence of symbolic actions: Bartimaeus is blind, calls Jesus ``Son of David,'' receives sight, and follows Jesus on the road. His movement from blindness to sight becomes a movement into discipleship. The Greek name \textit{Timaeus} also evokes Plato's dialogue of that name, associated with vision and knowledge.
+
+\item \textbf{Beelzebul --- polemical renaming and wordplay.}
+The name is related to the biblical \textit{Baal-zebub}, ``Lord of Flies.'' Mark's form shifts the ending to \textit{-zebul}, associated in the proposed interpretation with ``Lord of the Dung'' or ``Lord of the Dwelling.'' The altered form functions as a derogatory designation for the ruler of demons in the accusation against Jesus (3:22). The surrounding argument makes the name especially suggestive: Jesus responds with images of a divided kingdom, a divided house, and the strong man's house (3:23--27). The proposed association of \textit{zebul} with dwelling or house places the name within the very imagery of the passage.
+
+\item \textbf{Bethany --- ``House of the Poor/Afflicted,'' hospitality and preparation for death.}
+The proposed Aramaic derivation is \textit{Beit Anya}, ``House of the Poor'' or ``House of the Afflicted.'' Mark makes Bethany the location of Jesus's lodging near Jerusalem and of the anointing at the house of Simon the Leper (11:1; 14:3). The woman anoints Jesus shortly before the Passion, and Jesus interprets the act in relation to his burial (14:8). The place thus becomes the setting for an intimate act of hospitality that anticipates death. The proposed meaning reinforces the association with Simon the Leper and the woman who performs the anointing.
+
+\item \textbf{Bethphage --- ``House of Unripe Figs'' and etymological foreshadowing.}
+The proposed Aramaic derivation is \textit{Beit Pagi}, ``House of Unripe Figs.'' Mark names Bethphage in 11:1, immediately before the fig-tree episode in 11:12--14. Jesus approaches Jerusalem from Bethphage; the following day he encounters a fig tree bearing leaves but no fruit and curses it. The place-name thus prepares the reader for the symbolic action that follows. The proposed etymology and its immediate narrative placement create a compact instance of name-and-event wordplay.
+
+\item \textbf{Boanerges --- symbolic sobriquet and characterization.}
+Mark presents \textit{Boanerges} as a title given to James and John and immediately translates it as ``Sons of Thunder'' (3:17). The name gives the brothers a mythic, storm-like character before their later display of aggressive ambition, when they ask for privileged seats beside Jesus in glory (10:35--40). It is an example of name interpretation in which an epithet characterizes its bearers and anticipates their behavior.
+
+\item \textbf{Dalmanutha --- proposed Aramaic derivation and narrative waypoint.}
+The proposed phrase \textit{d'almanuta} means ``of widowhood.'' The name may represent a garbled or misread Aramaic expression turned into a geographical designation. It appears only in Mark 8:10, immediately after the feeding episode. Its narrative function is clear: it marks Jesus's arrival at a new location and carries the story from the feeding and boat episodes into the next confrontation with the Pharisees. The proposed ``widowhood'' derivation adds a possible layer of wordplay to this otherwise brief geographical transition.
+
+\item \textbf{Eloi --- Aramaic gloss, phonetic misunderstanding and dramatic irony.}
+Aramaic \textit{Elahi} means ``My God.'' Mark preserves the cry as \textit{Eloi} and translates it in 15:34. The bystanders then mistake the sound for a call to Elijah (\textit{Elias}) in 15:35. The scene depends on phonetic resemblance: the audience hears the original expression and watches the characters misinterpret it. This bilingual wordplay intensifies Jesus's isolation at the moment of death.
+
+\item \textbf{Gethsemane --- ``Oil Press'' and symbolic setting.}
+The Aramaic derivation is \textit{Gat Shemanim}, ``Oil Press.'' Mark places Jesus at Gethsemane immediately before his arrest (14:32). There he experiences anguish, prays, and submits to the ordeal ahead. The image of pressing resonates with the emotional and physical pressure of the scene. The name functions as more than a geographical label: its meaning is appropriate to the Passion episode staged there.
+
+\item \textbf{Golgotha --- ``Skull,'' etymological gloss and death imagery.}
+The proposed Semitic form is \textit{Gulgulta}, ``Skull.'' Mark explicitly translates the name as ``Place of a Skull'' (15:22), giving the reader the meaning of the foreign place-name at the moment Jesus arrives for execution. The proposed account of its Greek form involves smoothing the word by dropping the second \textit{l}. The explicit translation makes the place itself carry the imagery of death at the narrative's central moment of execution.
+
+\item \textbf{Iscariot --- narrative identification and prolepsis.}
+The proposed derivations include a Semitic root \textit{S-K-R}, ``to hand over'' or ``deliver up,'' and Latin \textit{sicarius}, ``assassin.'' Whatever the ultimate etymology, Mark makes the designation function as a label for Judas's narrative role. When Judas is introduced among the Twelve, the narrator immediately identifies him as the one who will betray Jesus (3:19). The betrayal is disclosed before the Passion begins: the name and its accompanying explanation establish the character's future role in advance.
+
+
+\item \textbf{Magdalene --- geographic epithet and witness identification.}
+The proposed derivation is from \textit{magdala}, ``tower,'' yielding ``Tower-woman.'' Mark uses the designation to distinguish Mary from the other women named Mary. Her presence links the Passion narrative across its final stages: she watches the crucifixion (15:40), observes the burial (15:47), and returns to the tomb (16:1). The epithet becomes a narrative thread connecting death, burial and the empty tomb.
+
+\item \textbf{Nazareth --- etymological association and identity motif.}
+The proposed derivation connects the name with Hebrew \textit{netzer}, ``branch'' or ``shoot,'' or \textit{nazir}, ``consecrated'' or ``set apart.'' Nazareth is introduced as Jesus's point of origin (1:9), while ``the Nazarene'' becomes a recurring designation throughout the narrative. The title appears in the demon's address to Jesus (1:24), Bartimaeus's appeal (10:47), the servant girl's identification of Peter (14:67), and the young man's announcement at the tomb (16:6). The proposed ``Branch'' association gives the designation a messianic dimension, particularly alongside the Davidic language in Bartimaeus's address. The place-name and the recurring epithet work together to frame Jesus's identity from the beginning to the end of the Gospel.
+
+\item \textbf{Nazarene --- sectarian or messianic title and narrative framing.}
+The proposed derivations are Hebrew \textit{netzer}, ``Branch'' or ``Shoot,'' and \textit{nazir}, ``Set Apart'' or ``Consecrated One.'' The title is the group-name counterpart to Nazareth and is repeatedly applied to Jesus. It appears at the opening of his public activity, in Bartimaeus's appeal, during Peter's denial, and at the empty tomb (1:24; 10:47; 14:67; 16:6). Its repetition gives the Gospel a narrative frame: the figure introduced and known as Jesus the Nazarene is identified again at the end as the crucified and risen one. The proposed ``Branch'' derivation also supplies a messianic association.
+
+\item \textbf{Peter --- symbolic renaming, etymology and irony.}
+Greek \textit{Petros} means ``rock'' or ``stone.'' Mark introduces the name when Jesus appoints the Twelve (3:16), making it a symbolic designation for the foundation of the group. Peter becomes the leading spokesman and the first disciple to confess Jesus as Messiah, yet repeatedly fails to understand what that identity entails. His denial is the sharpest reversal of the name's promise. Peter also frames the narrative: he is prominent near the beginning and is named again in the final instruction to the disciples at 16:7. The name's meaning and Peter's unstable performance create a sustained pattern of dramatic irony.
+
+\item \textbf{Thaddaeus --- unattested nickname and roster construction.}
+The proposed Aramaic source is \textit{taddai}, interpreted as ``breast'' or ``heart.'' Thaddaeus appears only in the list of the Twelve (3:18), where the name completes the symmetrical roster. Its position is especially interesting because other early disciple lists give a different name in this place. The name therefore belongs to the literary construction of the Twelve.
+
+\item \textbf{Thomas --- Aramaic etymology and roster construction.}
+Aramaic \textit{t'oma} means ``twin.'' Mark leaves this meaning undeveloped: Thomas appears as one of the twelve named disciples (3:18), without a twin or an episode that explains the name. Its immediate literary function is roster construction. The latent meaning becomes much more prominent in later Thomas traditions, but remains dormant in Mark.
+
+\item \textbf{Zebedee --- Hellenized patronymic and family characterization.}
+The proposed Semitic source is \textit{Zavdi}, ``my gift.'' The name identifies James and John as a family unit. Mark first introduces the brothers leaving their father in the boat with the hired workers (1:19--20). Zebedee thus belongs to the story's cost-of-following motif: the sons abandon their existing household and livelihood. The repeated designation ``sons of Zebedee'' preserves that family identity after they join Jesus.
+
+\end{enumerate}
+
+
+\vspace{1em}
+% ==============================================================================
+% TABLE 1: Mark 1:1--13
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 1:1--13.}
+  {tab:mark1-josephus-2col}
+  {Mark 1:1--13 --- Wilderness, John, baptism and temptation}
+  {Analogous Element in Mark 1:1--13}
+
+\textit{Life} §§2--3: Josephus's religious formation, his three years with Bannus in the wilderness, return to Jerusalem, journey to Rome to secure the release of imprisoned priests, and shipwreck in the Adriatic.
+&
+John's ascetic life in the wilderness, his prophetic preparation, and Jesus's forty-day wilderness sojourn (Mark 1:3--6, 12--13). \\
+\addlinespace
+
+\textit{Life} §2: \textbf{ἁγνεία} --- Bannus's repeated bathing in cold water, day and night, explicitly undertaken for purification.
+&
+Mark 1:4--5: John's public \textbf{βάπτισμα μετανοίας} --- purification is transformed into a communal baptism associated with repentance and forgiveness of sins. \\
+\addlinespace
+
+\textit{Life} §72: Josephus's military and political activity near the Jordan River.
+&
+John's baptizing activity at the Jordan River and Jesus's baptism there (Mark 1:5, 9). \\
+\addlinespace
+
+\textit{Ant.} 18.116--119: John the Baptist's ministry, call to virtue, and large popular following. John requires baptism, but only for those whose souls have already been purified through righteousness. Josephus explains the rite as bodily purification (\textbf{ ἁγνείᾳ} ).
+&
+John's proclamation of a baptism of repentance and crowds coming out from Judea and Jerusalem (Mark 1:4--5). \\
+
+&
+John's public baptism of repentance, \textbf{βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν} (Mark 1:4--5) --- baptism is presented as a rite joining bodily purification with moral and spiritual transformation. \\
+\addlinespace
+
+\textit{Ant.} 20.97--99: Theudas gathers a multitude of followers at the Jordan River and claims prophetic authority.
+&
+John's prophetic role at the Jordan River attracting widespread crowds (Mark 1:2--5). \\
+\addlinespace
+
+\textit{War} 2.261--263; \textit{Ant.} 20.169--172: The Egyptian false prophet leads followers out into the wilderness.
+&
+Movements of crowds and figures into the wilderness (\textbf{ἔρημος}) in connection with prophetic expectation (Mark 1:3--5, 12--13). \\
+\midrule
+
+\textbf{προφήτης} (\textit{Ant.} 20.97)
+&
+\textbf{προφήτης} (Mark 1:2) --- Referring to Isaiah the prophet introducing the wilderness messenger. \\
+\addlinespace
+
+\textbf{Ἰορδάνης} (\textit{Life} §72: \textbf{Ἰορδάνου ποταμοῦ}; \textit{Ant.} 20.97: \textbf{Ἰορδάνην ποταμόν})
+&
+\textbf{Ἰορδάνης} (Mark 1:5, 9) --- The Jordan River as the site of confession, baptism, and Jesus's commissioning. \\
+\addlinespace
+
+\textbf{ἐρημία} (\textit{Life} §2; cognate in meaning, though a different lemma)
+&
+\textbf{ἔρημος} (Mark 1:3--4, 12--13) --- The wilderness setting of both John's preaching and Jesus's testing. \\
+\addlinespace
+
+\textbf{ἡμέρα} (\textit{Life} §2: \textbf{ἡμέραν}, in Bannus's daily bathing description)
+&
+\textbf{ἡμέρα} (Mark 1:13; cf. 1:9) --- The forty days (\textbf{τεσσεράκοντα ἡμέρας}) Jesus spends in the wilderness. \\
+
+\end{josephustable}
+
+% ==============================================================================
+% TABLE 2: Mark 1:14--3:6
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 1:14--3:6.}
+  {tab:mark2-josephus-2col}
+  {Mark 1:14--3:6 --- Galilean ministry, popularity and controversy}
+  {Analogous Element in Mark 1:14--3:6 (and 3:7--8)}
+
+\textit{Life} §§21--22 and §§28--69: Josephus arrives in Galilee, encounters political factions and rival leaders, faces accusations and crowd pressure, and tries to consolidate his authority.
+&
+Jesus arrives in Galilee proclaiming the kingdom, draws massive crowds, and faces mounting opposition and plots from scribes, Pharisees, and Herodians (Mark 1:14--15; 2:1--3:6). \\
+\addlinespace
+
+\textit{Ant.} 18.116--119: John's growing popularity and influence over the crowds alarm Herod Antipas.
+&
+Jesus's widespread fame across Galilee draws large multitudes and provokes hostility from the Herodians and religious leaders (Mark 1:28, 45; 3:6--8). \\
+\addlinespace
+
+\textit{Ant.} 13.171--173; \textit{Ant.} 18.11--25: Descriptions of the Jewish sects (Pharisees, Sadducees, Essenes) and their distinctive legal teachings and traditions.
+&
+Debates with the Pharisees and scribes over fasting, Sabbath observance, and authority to forgive sins (Mark 2:6--7, 16, 18, 24; 3:2, 6). \\
+\midrule
+
+\textbf{Γαλιλαία} (\textit{Life} §21: \textbf{πλῆθος τῶν Γαλιλαίων})
+&
+\textbf{Γαλιλαία} (Mark 1:14, 16; 3:7: \textbf{πολὺ πλῆθος ἀπὸ τῆς Γαλιλαίας}) --- Galilee as the primary region of ministry and the origin of the following multitude. \\
+\addlinespace
+
+\textbf{ἄνθρωπος} (\textit{Life} §21: \textbf{ἄνθρωπον})
+&
+\textbf{ἄνθρωπος} (Mark 2:27; 3:1) --- Used in Jesus's teaching that the Sabbath was made for humankind (\textbf{διὰ τὸν ἄνθρωπον}) and for the man with the withered hand. \\
+\addlinespace
+
+\textbf{πλῆθος} (\textit{Life} §21: \textbf{πλῆθος τῶν Γαλιλαίων}; cf. \textit{Life} §27: \textbf{πολὺς ὄχλος} and \textbf{μίαν ... φωνήν})
+&
+\textbf{πλῆθος} (Mark 3:7: \textbf{πολὺ πλῆθος}) --- A great multitude gathering from Galilee and surrounding regions. \\
+\addlinespace
+
+\textbf{Ἱεροσολυμιτῶν} (\textit{Life} §52; related Jerusalem-derived form)
+&
+\textbf{Ἱεροσόλυμα} (Mark 3:8; cf. 3:22) --- Crowds coming to Jesus from Jerusalem alongside Judea and Galilee. \\
+
+\end{josephustable}
+% ==============================================================================
+% TABLE 3: Mark 3:7--6:6
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 3:7--6:6.}
+  {tab:mark3-josephus-2col}
+  {Mark 3:7--6:6 --- Crowds, the Twelve, teaching, miracles and Gerasene man}
+  {Analogous Element in Mark 3:7--6:6 (and 6:34)}
+
+\textit{Life} §§70--188: Josephus consolidates his authority in Galilee, appoints prominent men, takes hostages and judges (§79), and faces rival leaders and crowds.
+&
+Jesus appoints the Twelve to be with him and share his authority, while navigating intense crowd pressure and opposition from scribes and family (Mark 3:13--22, 31--35). \\
+\addlinespace
+
+\textit{Life} §27: Crowd gathering against Josephus, with people raising a single unified voice.
+&
+Large multitudes pressing around Jesus by the sea and on land (Mark 3:7--9; 4:1; 5:21, 24). \\
+\addlinespace
+
+\textit{Life} §§32--35 and later episodes: Boat operations and movement across the Galilean lake.
+&
+Jesus's use of a small boat to teach the crowd and his crossings of the Sea of Galilee, including stilling the storm (Mark 3:9; 4:1, 35--41; 5:1, 21). \\
+\addlinespace
+
+\textit{Ant.} 8.44--49: Solomon's wisdom and Eleazar's dramatic exorcism before Vespasian.
+&
+Jesus's authoritative exorcisms, especially the casting out of the unclean spirits from the Gerasene demoniac (Mark 3:11, 22--27; 5:1--13). \\
+\addlinespace
+
+\textit{War} 6.300--309: Jesus son of Ananias cries out against Jerusalem day and night, is seized and beaten, questioned by Roman authorities, and released.
+&
+The Gerasene demoniac crying out day and night among the tombs and mountains, resisting restraints, and confronting Jesus (Mark 5:2--7). \\
+\addlinespace
+
+\textit{War} 4.487--489: Roman military attack and destruction at Gerasa.
+&
+The exorcism in the region of the Gerasenes involving a spirit named ``Legion'' (\textbf{λεγιών}) and a herd of swine rushing into the sea (Mark 5:1, 9--13). \\
+\midrule
+
+\textbf{πλῆθος} (\textit{Life} §21: \textbf{πλῆθος}, \textbf{Γαλιλαίων})
+&
+\textbf{πλῆθος} (Mark 3:7) --- A great multitude following Jesus from Galilee and surrounding territories. \\
+\addlinespace
+
+\textbf{ὄχλος} (\textit{Life} §27: \textbf{πολὺς ὄχλος})
+&
+\textbf{ὄχλος} (Mark 3:9; cf. 6:34: \textbf{ὄχλον πολύν}, the same two lemmas in reverse order) --- The pressing crowds around Jesus. \\
+\addlinespace
+
+\textbf{πλοῖον} (\textit{Life} §3 and Galilean boat episodes)
+&
+\textbf{πλοῖον} (Mark 4:1, 36) and cognate diminutive \textbf{πλοιάριον} (Mark 3:9) --- Boats used on the Sea of Galilee. \\
+\addlinespace
+
+\textbf{ἄνθρωπος} (\textit{War} 6.301--302: \textbf{ἄνθρωπον})
+&
+\textbf{ἄνθρωπος} (Mark 5:2, 8) --- Referring to the afflicted man possessed by an unclean spirit. \\
+\addlinespace
+
+\textbf{κράζω} (\textit{War} 6.301--302: \textbf{κεκραγώς})
+&
+\textbf{κράζω} (Mark 5:5, 7: \textbf{κράζων}; same lemma) --- Crying out loudly in distress and confrontation. \\
+\addlinespace
+
+\textbf{φωνή} (\textit{Life} §27: \textbf{μίαν ... φωνήν}; \textit{War} 6.301--302: \textbf{φωνή})
+&
+\textbf{φωνή} (Mark 5:7: \textbf{φωνῇ μεγάλῃ}) --- The loud voice of the Gerasene demoniac addressing Jesus. \\
+\addlinespace
+
+\textbf{ἡμέρα} and \textbf{νύκτωρ} (\textit{War} 6.301--302: \textbf{ἡμέραν}; \textbf{νύκτωρ} is an adverb corresponding in meaning, though a different lemma)
+&
+\textbf{ἡμέρα} and \textbf{νύξ} (Mark 5:5: \textbf{νυκτὸς καὶ ἡμέρας}) --- Continuous crying out night and day. \\
+\addlinespace
+
+\textbf{λεγιών} (Roman military context, cf. \textit{War} 4.487--489)
+&
+\textbf{λεγιών} (Mark 5:9) --- The Latin loanword used as the name of the collective unclean spirits. \\
+
+\end{josephustable}
+
+% ==============================================================================
+% TABLE 4: Mark 6:7--8:26
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 6:7--8:26.}
+  {tab:mark4-josephus-2col}
+  {Mark 6:7--8:26 --- Mission, Herod's banquet, feeding, boats and healings}
+  {Analogous Element in Mark 6:7--8:26}
+
+\textit{Life} §§163--164: Boat operations and tactical maneuvers around Tiberias on the Sea of Galilee.
+&
+Repeated boat crossings and discussions aboard the boat across the Sea of Galilee (Mark 6:32, 45--53; 8:10, 13--21). \\
+\addlinespace
+
+\textit{Life} §§189--335: Josephus's continuing efforts to maintain authority amidst rival factions and Galilean operations.
+&
+Jesus commissions the Twelve with authority, navigates intensifying disputes with Pharisees over purity traditions, and withdraws across regional borders (Mark 6:7--13; 7:1--24). \\
+\addlinespace
+
+\textit{Ant.} 18.109--119: Herod Antipas, his marriage to Herodias, and his imprisonment and execution of John the Baptist.
+&
+Flashback account of Herod Antipas's birthday banquet, Herodias's grudge, and the beheading of John the Baptist (Mark 6:14--29). \\
+\addlinespace
+
+\textit{Ant.} 20.51--53; \textit{Ant.} 3.26--31; \textit{War} 5.420--451: Provision of grain and figs by Queen Helena during famine, manna in the wilderness, and severe food scarcity in Jerusalem (thematic food associations).
+&
+Miraculous feedings of the five thousand and four thousand with bread and fish in desolate places, alongside bread symbolism in the boat (Mark 6:34--44; 8:1--10, 14--21). \\
+\midrule
+
+\textbf{πλοῖον} (\textit{Life} §§163--164: \textbf{πλοῖον/πλοίων})
+&
+\textbf{πλοῖον} (Mark 6:32, 47, 51; cf. 8:10, 13--14) --- Vessels used for lake crossings and withdrawals. \\
+\addlinespace
+
+\textbf{ὄχλος} and \textbf{πολύς} (\textit{Life} §27: \textbf{πολὺς ὄχλος}; \textit{Ant.} 20.51--52: \textbf{πολλῶν}, same lemma as \textbf{πολύς}, in the grain-supply account)
+&
+\textbf{ὄχλος} and \textbf{πολύς} (Mark 6:34: \textbf{ὄχλον πολύν}; 8:1: \textbf{πολλοῦ ὄχλου}) --- Large crowds gathered around Jesus who need to be fed. \\
+\addlinespace
+
+\textbf{ἄρτος} (Thematic food/grain parallels in \textit{Ant.} 3.26--31; 20.51--53; \textit{War} 5.420--451; distinctive shared food phrase remains to be verified)
+&
+\textbf{ἄρτος} (Mark 6:8, 37--38, 41, 44, 52; 8:4--6, 14--19) --- Bread taken on the journey, multiplied for the crowds, and discussed by the disciples. \\
+
+\end{josephustable}
+
+% ==============================================================================
+% TABLE 5: Mark 8:27--30
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 8:27--30.}
+  {tab:mark5-josephus-2col}
+  {Mark 8:27--30 --- Caesarea Philippi and Peter's confession}
+  {Analogous Element in Mark 8:27--30}
+
+\textit{Life} §§309--335: Josephus reasserts his leadership and authority amid opposition (no direct equivalent to Peter's confession has been identified).
+&
+Jesus questions his disciples regarding his identity and elicits Peter's messianic confession, followed by a strict charge to secrecy (Mark 8:27--30). \\
+\addlinespace
+
+\textit{Ant.} 18.28: Philip the tetrarch builds up Paneas and names it Caesarea.
+&
+Setting of the episode in the villages of Caesarea Philippi (\textbf{Καισαρείας τῆς Φιλίππου}) (Mark 8:27). \\
+\addlinespace
+
+\textit{Ant.} 15.360--364; \textit{War} 1.404--406: Herod's construction at Paneas in honour of Caesar and broader Herodian building and dedication projects.
+&
+Imperial and Herodian geographical backdrop where Jesus contrasts earthly kingdoms and rulers with his messianic identity (Mark 8:27--29). \\
+\midrule
+
+\textbf{Καισάρεια} (\textit{Ant.} 18.28: \textbf{Καισάρειαν})
+&
+\textbf{Καισάρεια} (Mark 8:27: \textbf{Καισαρείας}) --- The city named in honour of Caesar. \\
+\addlinespace
+
+\textbf{Φίλιππος} (\textit{Ant.} 18.28: \textbf{Φίλιππος})
+&
+\textbf{Φίλιππος} (Mark 8:27: \textbf{Φιλίππου}) --- Philip the tetrarch, distinguishing this Caesarea from Caesarea Maritima. \\
+\addlinespace
+
+\textbf{κώμη} (\textit{Ant.} 18.28: \textbf{κώμην})
+&
+\textbf{κώμη} (Mark 8:27: \textbf{κώμας}) --- The surrounding villages where Jesus travels with his disciples. \\
+
+\end{josephustable}
+
+% ==============================================================================
+% TABLE 6: Mark 8:31--10:52
+% ==============================================================================
+\begin{josephustable}
+{Narrative and lexical parallels between Josephus and Mark 8:31--10:52.}
+{tab:mark6-josephus-2col}
+{Mark 8:31--10:52 --- Suffering, discipleship, betrayal and journey to Jerusalem}
+{Analogous Element in Mark 8:31--10:52}
+\textit{Life} §§368--413: Josephus's conflicts with John of Gischala and rival leaders, accusations, divided loyalties, and precarious leadership.
+&
+Internal disputes among the disciples over greatness and status, misunderstandings of Jesus's mission, and warnings against betrayal and stumbling (Mark 9:33--42; 10:35--45). \\
+\addlinespace
+\textit{Ant.} 18.1--10; \textit{War} 2.117--118: Judas the Galilean and militant resistance to Roman taxation and rule.
+&
+Jesus's contrasting model of kingdom leadership grounded in service, self-denial, and becoming servant of all rather than lording authority over others (Mark 8:34--35; 9:35; 10:42--45). \\
+\addlinespace
+\textit{War} 3.399--408: Josephus predicts Vespasian's future imperial elevation as well as his own captivity and survival after an interval of days.
+&
+Jesus's three explicit passion predictions foretelling his rejection, death, and resurrection after three days (Mark 8:31; 9:31; 10:32--34). \\
+\addlinespace
+\textit{War} 4.283--388: Escalating factional conflict, prophets, and ominous warnings surrounding Jerusalem.
+&
+Jesus's resolute journey up to Jerusalem amidst mounting tension and impending conflict with the chief priests and scribes (Mark 10:32--33). \\
+\midrule
+\textbf{ἡμέρα} (\textit{War} 3.406: \textbf{ἡμέραν}; common word, notable here for the predictive interval context)
+&
+\textbf{ἡμέρα} (Mark 8:31: \textbf{μετὰ τρεῖς ἡμέρας}; cf. 9:31; 10:34) --- The three-day interval in Jesus's passion and resurrection predictions. \\
+\addlinespace
+\textbf{ἀκολουθέω} (General narrative usage across Josephus)
+&
+\textbf{ἀκολουθέω} (Mark 8:34; cf. 10:21, 28, 52) --- Following Jesus along the way of discipleship and self-denial. \\
+\addlinespace
+\textbf{σταυρός} (Roman execution terminology across \textit{War} and \textit{Ant.})
+&
+\textbf{σταυρός} (Mark 8:34) --- Taking up one's cross as the defining emblem of radical discipleship. \\
+\addlinespace
+\textbf{ψυχή} (General usage across Josephus)
+&
+\textbf{ψυχή} (Mark 8:35--37; cf. 10:45) --- Losing one's life for Jesus and the gospel in order to save it, and giving one's life as a ransom for many. \\
+\addlinespace
+\textbf{ἄνθρωπος} (\textit{War} 3.402: \textbf{ἀνθρώπων}; common word within the prediction context)
+&
+\textbf{ἄνθρωπος} (Mark 9:31; cf. 8:31; 10:33, 45) --- Both the title Son of Man'' (\textbf{ὁ υἱὸς τοῦ ἀνθρώπου}) and the hands of men'' (\textbf{εἰς χεῖρας ἀνθρώπων}) into which he is betrayed. \\
+\end{josephustable}
+% ==============================================================================
+% TABLE 7: Mark 11:1--13:37
+% ==============================================================================
+\begin{josephustable}
+{Narrative and lexical parallels between Josephus and Mark 11:1--13:37.}
+{tab:mark7-josephus-2col}
+{Mark 11:1--13:37 --- Jerusalem, Temple, confrontation and prophecy}
+{Analogous Element in Mark 11:1--13:37}
+\textit{Life} §§416--418: Josephus accompanies Titus to Jerusalem, witnesses the city's capture and destruction, rescues acquaintances, and obtains sacred books.
+&
+Jesus enters Jerusalem, surveys and prophesies the total destruction of the Temple buildings, and instructs his disciples regarding the coming tribulation (Mark 11:1--11; 13:1--2, 14--20). \\
+\addlinespace
+\textit{War} 2.261--263; \textit{Ant.} 20.169--172: The Egyptian prophet gathers followers on the Mount of Olives promising the collapse of Jerusalem's walls.
+&
+Jesus's arrival via the Mount of Olives and his Olivet Discourse delivered opposite the Temple concerning false messiahs and the city's fall (Mark 11:1; 13:3--6, 21--22). \\
+\addlinespace
+\textit{War} 4.151: Zealots occupy and defile the Temple precincts during factional conflict.
+&
+Jesus's Temple action driving out buyers and sellers and condemning those who have turned the Temple into a ``den of robbers'' (Mark 11:15--17). \\
+\addlinespace
+\textit{War} 6.288--300: Cosmic signs and portents preceding the destruction of Jerusalem and the Temple.
+&
+Apocalyptic signs in the sun, moon, and stars accompanying the tribulation and the coming of the Son of Man (Mark 13:8, 24--26). \\
+\addlinespace
+\textit{War} 6.300--309: Jesus son of Ananias repeatedly proclaims woe against Jerusalem and the Temple prior to the war.
+&
+Jesus's prophetic lament and pronouncement of judgment over the Temple's impending ruin (Mark 13:1--2). \\
+\addlinespace
+\textit{War} 4.388; 6.311--313: Ambiguous oracle concerning a world ruler arising from Judea (applied by Josephus to Vespasian).
+&
+Warnings against deceptive messianic claimants (\textbf{ψευδόχριστοι}) and eschatological expectations tied to Judea during the crisis (Mark 13:5--6, 14, 21--22). \\
+\midrule
+\textbf{Ἱεροσόλυμα} (\textit{War} 6.301: \textbf{Ἱεροσόλυμα}; \textit{Life} §417: \textbf{Ἱεροσολυμιτῶν}, related form)
+&
+\textbf{Ἱεροσόλυμα} (Mark 11:1, 11) --- Jerusalem as the destination of Jesus's entry and site of confrontation. \\
+\addlinespace
+\textbf{ἱερόν} (\textit{Life} §418: \textbf{ἱερόν}; \textit{War} 6.300: \textbf{κατὰ τὸ ἱερόν})
+&
+\textbf{ἱερόν} (Mark 11:11, 15, 27; 13:1, 3) --- The Temple precincts where Jesus teaches, disputes with authorities, and foretells destruction. \\
+\addlinespace
+\textbf{ἡμέρα} (\textit{War} 6.301: \textbf{ἡμέραν}; clusters with Temple/Jerusalem terms in the Jesus son of Ananias account)
+&
+\textbf{ἡμέρα} (Mark 13:17, 19--20, 24, 32) --- ``Those days'' (\textbf{ἐν ἐκείναις ταῖς ἡμέραις}) of tribulation and the unknown day of consummation. \\
+\addlinespace
+\textbf{σημεῖα}, \textbf{τέρατα}, \textbf{ψευδοπροφῆται} (Portent and prophetic deception vocabulary across \textit{War} 2.261; 6.288--299)
+&
+\textbf{σημεῖα}, \textbf{τέρατα}, \textbf{ψευδοπροφῆται} (Mark 13:22; cf. 13:4) --- False prophets performing signs and wonders to lead the elect astray. \\
+\end{josephustable}
+% ==============================================================================
+% TABLE 8: Mark 14:1--15:47
+% ==============================================================================
+\begin{josephustable}
+{Narrative and lexical parallels between Josephus and Mark 14:1--15:47.}
+{tab:mark8-josephus-2col}
+{Mark 14:1--15:47 --- Arrest, trial, crucifixion and burial}
+{Analogous Element in Mark 14:1--15:47}
+\textit{Life} §§414, 419--421: Josephus's captivity at Jotapata, release of captives (§419), and intervention when three acquaintances are crucified (appealing to Titus; two die and one survives).
+&
+Jesus's arrest and captivity, Pilate's custom of releasing a prisoner, Jesus's crucifixion between two bandits, and Joseph of Arimathea's appeal to Pilate for Jesus's body (Mark 14:43--46; 15:6--15, 24--27, 42--46). \\
+\addlinespace
+\textit{War} 6.300--305: Jesus son of Ananias is seized, beaten, interrogated before the Roman procurator Albinus without defending himself, and released.
+&
+Jesus is arrested, struck, brought before the Sanhedrin and Pilate, remains silent before accusations, and is contrasted with Barabbas who is released (Mark 14:53--65; 15:1--15). \\
+\addlinespace
+\textit{War} 5.446--451: Captured Jews are scourged, tortured, and crucified in large numbers by Roman soldiers during the siege of Jerusalem.
+&
+Roman soldiers flog, mock, and crucify Jesus outside the city at Golgotha (Mark 15:15--24). \\
+\addlinespace
+\textit{Ant.} 18.55--89: Confrontations between Pontius Pilate and Jewish crowds over Roman standards and Temple funds.
+&
+Pilate's political calculation and capitulation to crowd pressure in Jerusalem during the Passover festival (Mark 15:1--15). \\
+\addlinespace
+\textit{Ant.} 20.199--203; \textit{War} 4.317--325: High priest Ananus convenes the Sanhedrin to execute James and others; Ananus himself is later killed in factional violence.
+&
+The chief priests and Sanhedrin convene a capital trial against Jesus and hand him over to the Roman governor (Mark 14:53--64; 15:1). \\
+\midrule
+\textbf{ἀπολύω} (\textit{Life} §419: \textbf{ἀπέλυσα}; \textit{War} 6.305: \textbf{ἀπέλυσεν αὐτόν}, identical inflected phrase)
+&
+\textbf{ἀπολύω} (Mark 15:6, 9, 11, 15: \textbf{ἀπέλυσεν αὐτοῖς τὸν Βαραββᾶν}) --- Official release of a prisoner/captive by authority. \\
+\addlinespace
+\textbf{στρατιώτης} (\textit{War} 5.446: \textbf{στρατιωτῶν})
+&
+\textbf{στρατιώτης} (Mark 15:16: \textbf{οἱ δὲ στρατιῶται}) --- Roman soldiers carrying out the scourging, mockery, and crucifixion. \\
+\addlinespace
+\textbf{σταυρός} and \textbf{σταυρόω} (\textit{War} 5.449--451: \textbf{σταυροῖς}, \textbf{ἀνεσταυροῦντο}; \textit{Life} §420: \textbf{ἀνεσταυρωμένους}, compound form)
+&
+\textbf{σταυρός} (Mark 15:21, 30, 32) and \textbf{σταυρόω} (Mark 15:13--15, 20, 24--25, 27) --- The cross and the act of crucifixion. \\
+\addlinespace
+\textbf{λῃστής} (Frequently used across \textit{War} and \textit{Life} for insurgents/bandits)
+&
+\textbf{λῃστής} (Mark 14:48; 15:27: \textbf{δύο λῃστάς}) --- Used at Jesus's arrest and for the two men crucified alongside him. \\
+\addlinespace
+\textbf{φωνὴ μεγάλη} (\textit{War} 6.309: final loud cry of Jesus son of Ananias before his death)
+&
+\textbf{φωνὴ μεγάλη} (Mark 15:34, 37: \textbf{φωνῇ μεγάλῃ}) --- Jesus's loud cry of dereliction and final cry upon expiring on the cross. \\
+\end{josephustable}
+
+
+% ==============================================================================
+% TABLE 9: Mark 16:1--8
+% ==============================================================================
+\begin{josephustable}
+  {Narrative and lexical parallels between Josephus and Mark 16:1--8.}
+  {tab:mark9-josephus-2col}
+  {Mark 16:1--8 --- Empty tomb and announcement of vindication}
+  {Analogous Element in Mark 16:1--8}
+
+\textit{Life} §§422--429: Josephus is released from bonds, travels to Rome with Titus, receives Roman citizenship and a pension, and enjoys imperial patronage and honours (moving from captivity to vindication).
+&
+Transition from Jesus's death and burial to the empty tomb and the divine announcement of his resurrection and vindication (Mark 16:1--7). \\
+\addlinespace
+
+\textit{War} 3.399--408; \textit{War} 6.312--313: Josephus's prediction of Vespasian's elevation is vindicated when Vespasian becomes emperor, securing Josephus's release and status.
+&
+Vindication of Jesus's prior predictions of rising after three days and going ahead of the disciples into Galilee (Mark 16:6--7; cf. 8:31; 14:28). \\
+\addlinespace
+
+\textit{War} 7.448--450: Josephus is protected from false accusations and confirmed in imperial favour and honours at Rome.
+&
+Divine reversal of human condemnation, though in Mark 16:8 the women flee the tomb in trembling, astonishment, and silence. \\
+\midrule
+
+\textbf{διεγείρω} (\textit{War} 3.404: \textbf{διεγείροντος}, a compound sharing the root of \textbf{ἐγείρω}, though a different lemma; no distinctive shared lemma verified in \textit{Life} §§422--429)
+&
+\textbf{ἐγείρω} (Mark 16:6: \textbf{ἠγέρθη}, ``he has been raised'') --- The core passive declaration of Jesus's resurrection. \\
+\addlinespace
+
+\textbf{μνημεῖον} (Standard burial/monument term in Josephus)
+&
+\textbf{μνημεῖον} (Mark 16:2, 3, 5, 8) --- The rock-cut tomb visited by the women at dawn and found empty. \\
+\addlinespace
+
+\textbf{νεανίσκος} (General usage in Josephus)
+&
+\textbf{νεανίσκος} (Mark 16:5) --- The young man dressed in a white robe seated inside the tomb who announces the resurrection. \\
+\addlinespace
+
+\textbf{ἀνατέλλω} (General astronomical usage in Josephus)
+&
+\textbf{ἀνατέλλω} (Mark 16:2: \textbf{ἀνατείλαντος τοῦ ἡλίου}) --- The rising of the sun early on the first day of the week. \\
+
+\end{josephustable}
+
+\clearpage
+
+%========================================================
+\section{Additional Parallels}
+%========================================================
+
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{
+p{0.29\textwidth}
+p{0.37\textwidth}
+p{0.25\textwidth}
+}
+
+\caption{Additional textual, narrative, geographical, and thematic parallels between Mark and Josephus, arranged in the order of Mark's Gospel.}
+\label{tab:additional-parallels-mark-order}\\
+
+\toprule
+\textbf{Mark: passage and common element}
+&
+\textbf{Josephus: passages and common element}
+&
+\textbf{Relevant comments}
+\\
+\midrule
+\endfirsthead
+
+\multicolumn{3}{l}{\textit{Additional Parallels --- continued}}\\
+\toprule
+\textbf{Mark: passage and common element}
+&
+\textbf{Josephus: passages and common element}
+&
+\textbf{Relevant comments}
+\\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{3}{r}{\textit{Continued on next page}}\\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+%--------------------------------------------------------
+% 1
+%--------------------------------------------------------
+
+\textbf{1. Mark 1:1--8 --- John in the wilderness}
+
+John appears in the wilderness (\textbf{ἔρημος}) as a populist prophetic figure. His preaching attracts a mass movement of Judeans to the Jordan, where he baptizes them.
+&
+\textit{War} 2.259; \textit{Ant.} 20.167.
+
+Josephus describes movements of people into the wilderness associated with prophetic figures and expectations of deliverance.
+&
+The wilderness functions as the staging ground for a popular prophetic movement. The Jordan and wilderness settings connect this episode with Josephus's accounts of other prophetic movements.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 2
+%--------------------------------------------------------
+
+\textbf{2. Mark 1:16--20 --- Calling the Galilean fishermen}
+
+Jesus recruits Andrew and other fishermen along the Sea of Galilee. The episode introduces fishermen and their boats as the first members of his following.
+&
+\textit{Ant.} 12.18: Andrew as a Greek personal name.
+
+\textit{War} 3.506: the Lake of Gennesaret designated a \textbf{θάλασσα}.
+
+\textit{War} 2.599; \textit{Life} 66: Galilean fishermen and sailors, including Jesus son of Sapphias and the maritime population around Tiberias and Tarichaeae.
+&
+The comparison brings together personal names, geographical terminology, and the social world of Galilean fishermen and sailors. The Greek designation \textbf{θάλασσα} for the lake is notable.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 3
+%--------------------------------------------------------
+
+\textbf{3. Mark 3:6--19 --- Herodian plot and calling the Twelve}
+
+The Herodians appear among the groups conspiring against Jesus (3:6). Jesus subsequently appoints the Twelve (3:13--19), including Matthew (\textbf{Ματθαῖος}).
+&
+\textit{Ant.} 18.11--25: Josephus's discussion of Jewish groups and political-religious movements.
+
+\textit{Ant.} 18.109: Herodian dynastic context.
+
+The name Matthew is compared with the Hellenized Matthias name form in Mark 3:18.
+&
+The Herodians represent a political grouping rather than a scriptural designation. The name comparison concerns the Hellenized forms of personal names.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 4
+%--------------------------------------------------------
+
+\textbf{4. Mark 4:35--41 --- Calming the storm}
+
+Jesus and the disciples cross the lake by boat. A storm arises, the disciples fear for their lives, and Jesus calms the wind and water.
+&
+\textit{War} 2.635; \textit{War} 3.522.
+
+Josephus describes storm conditions and boat crossings on the lake during the Galilean conflict.
+&
+The comparison concerns the setting and circumstances of a fishing-boat storm crossing on the Sea of Galilee.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 5
+%--------------------------------------------------------
+
+\textbf{5. Mark 5:1--20 --- Gerasene demoniac, Legion and pigs}
+
+Jesus encounters a man in the territory of the Gerasenes. The man identifies himself as Legion (\textbf{Λεγιών}); the demons enter a herd of pigs, which rush into the sea.
+
+The episode also uses the geographical designation Decapolis (\textbf{Δεκάπολις}) and calls the lake a \textbf{θάλασσα}.
+&
+\textit{War} 3.446: Decapolis.
+
+\textit{War} 4.487--489: Roman military violence at Gerasa.
+&
+Gerasenes, Decapolis, and Legion place the episode in a distinctly Greco-Roman geographical and military environment.
+
+The drowning of the pigs offers a possible satirical inversion of Roman military power. The specific connection with Legio X and its boar emblem remains unverified.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 6
+%--------------------------------------------------------
+
+\textbf{6. Mark 6:14--29 --- Herod's banquet and John's execution}
+
+John attracts a popular following. Herod becomes concerned about him, imprisons him, and ultimately orders his execution. The narrative identifies Herod Antipas and Herodias and incorporates popular speculation about Jesus's identity after John's death.
+&
+\textit{Ant.} 18.109: Herod Antipas and Herodias.
+
+\textit{Ant.} 18.116--119: John's popular following, Herod's concern about his influence, imprisonment, and execution.
+
+The same passage supplies the political circumstances surrounding John's death.
+&
+Josephus supplies the political explanation for John's imprisonment and execution. Mark adds the elaborate narrative circumstances surrounding the event.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 7
+%--------------------------------------------------------
+
+\textbf{7. Mark 6:30--56 --- Desert feeding, sea walk and Gennesaret}
+
+Jesus organizes a large crowd in the wilderness (\textbf{ἔρημος}) and feeds them. The narrative then moves to a boat crossing and Jesus's arrival in Gennesaret.
+&
+\textit{War} 2.259: organization of followers in the wilderness.
+
+The geographical names Bethsaida and Gennesaret provide additional points of comparison with Josephus's geographical world.
+&
+The comparison concerns the organization of large groups in the wilderness and the geographical setting of the subsequent journey.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 8
+%--------------------------------------------------------
+
+\textbf{8. Mark 7:1--30 --- Handwashing, Corban and the Syrophoenician woman}
+
+Mark explains Jewish customs to the audience, explicitly introducing the explanation with \textbf{οἱ Ἰουδαῖοι} (7:3). The passage includes the term \textbf{κορβᾶν} and identifies the woman as Syrophoenician.
+&
+\textit{War} 2.175: the term corresponding to \textbf{κορβᾶν}.
+
+Josephus's ethnographic descriptions of Jewish customs provide a broader comparison for Mark's explanatory treatment of Jewish practice.
+&
+The passage combines an explanation of Jewish customs for an audience with Greek terminology and a non-LXX ethnic designation.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 9
+%--------------------------------------------------------
+
+\textbf{9. Mark 8:27--30 --- Caesarea Philippi}
+
+Jesus and the disciples travel to the villages around Caesarea Philippi. The narrative names Caesarea and Philip.
+&
+\textit{Ant.} 18.28: Philip builds and names Caesarea. The passage contains the names \textbf{Φίλιππος} and \textbf{Καισάρεια}, together with the noun \textbf{κώμη}.
+
+\textit{War} 1.408: Herodian administrative and geographical context.
+&
+The strongest comparison is \textit{Ant.} 18.28, where Philip, Caesarea, and the associated village occur together.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 10
+%--------------------------------------------------------
+
+\textbf{10. Mark 11:1--11 --- Entry from the Mount of Olives}
+
+Jesus gathers followers and enters Jerusalem from the Mount of Olives amid popular acclaim. The episode presents a staged royal or deliverance arrival immediately before a confrontation at the Temple.
+&
+\textit{War} 2.261; \textit{Ant.} 20.169: the Egyptian prophet gathers followers at the Mount of Olives and promises a demonstration of divine power.
+
+Josephus describes the popular movement associated with this prophetic figure and its intended approach to Jerusalem.
+&
+The Mount of Olives is the shared geographical setting. Both narratives involve a prophetic leader, gathered followers, and an anticipated intervention in Jerusalem.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 11
+%--------------------------------------------------------
+
+\textbf{11. Mark 11:15--19 --- Cleansing of the Temple}
+
+Jesus enters the Temple, disrupts commercial activity, and declares that the Temple has become a \textbf{σπήλαιον λῃστῶν} (den of robbers). The chief priests and scribes begin seeking a way to destroy him.
+&
+\textit{War} 4.151: Josephus describes armed insurgents occupying the Temple and uses the language of \textbf{λῃσταί}.
+
+\textit{War} 6.302: the account of Jesus son of Ananias, who is seized and subjected to questioning by authorities.
+&
+The use of \textbf{λῃσταί} is especially relevant in Josephus's descriptions of armed insurgents and the occupation of the sanctuary. The Temple disruption is followed by a plot against the prophetic figure.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 12
+%--------------------------------------------------------
+
+\textbf{12. Mark 12:13--17 --- Tribute coin and Caesar}
+
+Jesus is challenged about paying tribute to Caesar. The question brings Roman taxation and political allegiance into the narrative. Herodians participate in the challenge.
+&
+\textit{War} 1.319: Herodian political context.
+
+\textit{War} 2.118; \textit{Ant.} 18.4: Judas the Galilean and opposition to Roman taxation.
+&
+The episode brings together Herodian political partisanship, Caesar, and the taxation controversy associated with Judas the Galilean.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 13
+%--------------------------------------------------------
+
+\textbf{13. Mark 13:1--8 --- Temple demolition and war portents}
+
+Jesus predicts the destruction of the Temple, declaring that not one stone will remain upon another. The discourse introduces wars, earthquakes, and famines as signs of approaching catastrophe.
+&
+\textit{War} 7.1: the destruction of Jerusalem and its Temple.
+
+\textit{War} 5.69: the Mount of Olives and the geographical vantage point overlooking Jerusalem and the Temple.
+&
+The Temple prediction is read against Josephus's account of the actual destruction of Jerusalem. The Mount of Olives provides the setting for the discourse.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 14
+%--------------------------------------------------------
+
+\textbf{14. Mark 13:14--23 --- Olivet discourse, desolation and false prophets}
+
+The discourse describes the abomination of desolation (\textbf{βδέλυγμα}, \textbf{ἐρήμωσις}), false messiahs and prophets, deceptive signs and wonders, and the danger of being misled during the crisis.
+
+It also includes the warning concerning pregnant and nursing women and the flight into the wilderness.
+&
+\textit{War} 4.388: Temple desolation and prophetic expectations.
+
+\textit{War} 5.430; 6.201: the suffering of pregnant and nursing women during the siege.
+
+\textit{War} 6.285: false prophets and promises of miraculous signs.
+
+\textit{War} 2.259; \textit{Ant.} 20.168: the paired language of \textbf{σημεῖα καὶ τέρατα}.
+
+\textit{Ant.} 20.169--172: the Egyptian prophet and wilderness deception.
+&
+The passage contains several distinct points of contact with Josephus's descriptions of the Judean crisis: false prophets, signs and wonders, Temple desolation, wartime suffering, and flight.
+
+A parallel sequence with \textit{War} 6.285--300 is also identified in the separate sequencing inventory.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 15
+%--------------------------------------------------------
+
+\textbf{15. Mark 13:24--27 --- Cosmic portents over Jerusalem}
+
+The discourse describes disturbances in the sun, moon, and stars, followed by the appearance of the Son of Man and the gathering of the elect.
+&
+\textit{War} 6.288--299: celestial and other portents preceding the destruction of Jerusalem.
+&
+The comparison concerns the use of cosmic signs as portents of Jerusalem's approaching catastrophe.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 16
+%--------------------------------------------------------
+
+\textbf{16. Mark 14:43--52 --- Arrest as a brigand}
+
+Jesus is arrested by an armed crowd carrying swords and clubs. He challenges the manner of his arrest, asking whether they have come out against him as against a \textbf{λῃστής} (14:48).
+&
+Josephus repeatedly uses \textbf{λῃστής} for armed insurgents and brigands associated with the Judean conflict.
+
+The term is especially prominent in descriptions of the armed movements and violence of 66--70 CE.
+&
+The vocabulary places the arrest within the political and military language Josephus uses for armed insurgency.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 17
+%--------------------------------------------------------
+
+\textbf{17. Mark 14:53--65 --- Sanhedrin trial and Temple oracle}
+
+Jesus is brought before the chief priests and elders. He faces accusations concerning the Temple, is questioned, and is subjected to beating and mockery.
+&
+\textit{War} 6.300--302: Jesus son of Ananias is seized in connection with his prophecies against Jerusalem and the Temple, beaten, and questioned by authorities.
+&
+The comparison includes a Temple-doom prophet, arrest by Jewish authorities, accusations, and physical mistreatment before Roman intervention.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 18
+%--------------------------------------------------------
+
+\textbf{18. Mark 15:1--15 --- Trial before Pilate and scourging}
+
+Jesus is handed over to Pilate. He is questioned by the Roman governor, remains silent in response to subsequent accusations, and is scourged before being handed over for crucifixion.
+&
+\textit{War} 6.303--305: Jesus son of Ananias is brought before the Roman procurator Albinus, questioned, remains silent, is scourged, and is released.
+
+Josephus describes the transfer from Jewish authorities to Roman authority and the subsequent interrogation.
+&
+The shared sequence includes transfer to a Roman official, interrogation, silence, and Roman disposition of the prisoner.
+
+The wording includes the comparison between \textbf{οὐδὲν ἀπεκρίθη} and \textbf{οὐδὲ ἀποκρινόμενος}. Josephus places scourging before interrogation; Mark places it after.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 19
+%--------------------------------------------------------
+
+\textbf{19. Mark 15:16--20 --- Roman mockery of the King of the Jews}
+
+Roman soldiers dress Jesus in purple, place a crown on him, salute him as king, and mock him before leading him away for crucifixion.
+&
+\textit{War} 2.57; \textit{Ant.} 17.280: Herodian claimants and the Roman treatment of royal pretenders.
+
+Josephus describes the political and military environment in which claims to kingship are mocked or suppressed by Roman power.
+&
+The episode combines Roman military authority, royal pretension, purple clothing, and public mockery.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 20
+%--------------------------------------------------------
+
+\textbf{20. Mark 15:21, 40 --- Simon of Cyrene, Rufus and Salome}
+
+Mark identifies Simon as a Cyrenian and names Rufus among his family connections (15:21). Later, Salome appears among the women observing the crucifixion (15:40).
+&
+The names Cyrene, Rufus, and Salome are compared with the non-LXX geographical and personal names found in Josephus's accounts of the Roman and Herodian world.
+&
+The comparison concerns the geographical and personal-name environment of the narrative. Salome is also a name associated with the Herodian dynasty.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 21
+%--------------------------------------------------------
+
+\textbf{21. Mark 15:22--39 --- Crucifixion, mockery and Temple veil}
+
+Jesus is crucified between two \textbf{λῃσταί}. Soldiers and passersby mock him. He utters a final loud cry (\textbf{φωνὴ μεγάλη}), and the Temple veil is torn.
+&
+\textit{War} 5.449--451: crucifixions of captured Jews during the siege.
+
+\textit{War} 6.309: the final loud cry of Jesus son of Ananias.
+
+\textit{War} 6.293--300: portents preceding the destruction of the Temple, including the departure of divine presence.
+
+\textit{War} 4.151: armed insurgents described as \textbf{λῃσταί}.
+&
+The episode brings together several Josephus comparisons: crucifixion, the language of insurgency, a final loud cry, and signs associated with the Temple's destruction.
+
+This is also the climax of the Jesus son of Ananias comparison.
+\\
+\addlinespace
+
+%--------------------------------------------------------
+% 22
+%--------------------------------------------------------
+
+\textbf{22. Mark 15:42--47 --- Joseph petitions for the crucified body}
+
+After Jesus's death, Joseph of Arimathea approaches Pilate and requests the body. Pilate grants permission, and Jesus is taken down from the cross and placed in a tomb.
+&
+\textit{Life} 420--421: Josephus sees three acquaintances among the crucified and appeals directly to Titus. Titus orders that they be taken down from the crosses. Two die; one survives.
+
+The episode involves crucified men, an appeal to Roman authority, permission, and removal from the crosses.
+&
+The distinctive cluster is the intervention of a man named Joseph, an appeal to Roman authority, and the removal of crucified victims. Josephus's account concerns three acquaintances, one of whom survives.
+\\
+
+\end{longtable}
+
+\normalsize
+
+\clearpage
+
+%========================================================
+\section{Parallel Sequencing}
+%========================================================
+
+This inventory records passages in which Mark and Josephus exhibit a discernible correspondence in the order of narrative beats.
+Entries are grouped according to the nine divisions of the master comparison table. The local numbering identifies sequences within
+each Mark section.
+
+%--------------------------------------------------------
+\subsection{Row 1 --- Mark 1:1--13}
+%--------------------------------------------------------
+
+\subsubsection{1.1 John preaching, baptism and gathering followers}
+
+\textit{Mark 1:2--8; Josephus, Antiquities 18.117--118}
+
+\textbf{Mark's sequence:}
+\begin{enumerate}
+\item John appears in the wilderness.
+\item He preaches repentance and baptism.
+\item People gather around him.
+\item They are baptized.
+\end{enumerate}
+
+\textbf{Josephus's sequence:}
+\begin{enumerate}
+\item John teaches virtue and piety.
+\item He calls people to baptism.
+\item Crowds gather around him.
+\end{enumerate}
+
+\textbf{Assessment: Strong.} The order of preaching, baptism and gathering followers substantially corresponds.
+
+%--------------------------------------------------------
+\subsection{Row 4 --- Mark 6:7--8:26}
+%--------------------------------------------------------
+
+\subsubsection{4.1 Herod's concern, John's imprisonment and execution}
+
+\textit{Mark 6:14--29; Josephus, Antiquities 18.116--119}
+
+\textbf{Mark's sequence:}
+\begin{enumerate}
+\item John attracts attention.
+\item Herod becomes concerned about him.
+\item John is imprisoned.
+\item Herod orders his execution.
+\end{enumerate}
+
+\textbf{Josephus's sequence:}
+\begin{enumerate}
+\item John attracts crowds.
+\item Herod fears his influence.
+\item John is imprisoned.
+\item Herod has him executed.
+\end{enumerate}
+
+\textbf{Assessment: Strong.} Mark adds the banquet, Herodias and her daughter; Josephus supplies the political explanation.
+
+%--------------------------------------------------------
+\subsection{Row 7 --- Mark 11:1--13:37}
+%--------------------------------------------------------
+
+\subsubsection{7.1 False prophets, promised signs and popular deception}
+
+\textit{Mark 13:14--23; Josephus, War 6.285--288}
+
+\textbf{Mark's sequence:}
+\begin{enumerate}
+\item False messiahs and prophets appear.
+\item They produce signs and wonders.
+\item They attempt to deceive the population.
+\end{enumerate}
+
+\textbf{Josephus's sequence:}
+\begin{enumerate}
+\item False prophets promise miraculous signs of deliverance.
+\item They encourage expectations of divine rescue.
+\item The population is deceived.
+\end{enumerate}
+
+\textbf{Assessment: Strong.} The compact sequence of prophetic claims, miraculous signs and deception is shared. Josephus then narrates
+actual portents ignored by the population; Mark warns against deceptive signs and wonders.
+
+%--------------------------------------------------------
+\subsection{Row 8 --- Mark 14:1--15:47}
+%--------------------------------------------------------
+
+\subsubsection{8.1 Transfer to Roman authority, interrogation and silence}
+
+\textit{Mark 15:1--15; Josephus, War 6.303--305}
+
+\textbf{Mark's sequence:}
+\begin{enumerate}
+\item Jesus is handed over to Pilate.
+\item Pilate questions him.
+\item Jesus remains silent in response to subsequent accusations.
+\item Pilate disposes of the prisoner.
+\end{enumerate}
+
+\textbf{Josephus's sequence:}
+\begin{enumerate}
+\item Jesus son of Ananias is brought to the Roman procurator.
+\item Albinus questions him.
+\item He remains silent.
+\item Albinus releases him.
+\end{enumerate}
+
+\textbf{Assessment: Strong.} Mark's Jesus does answer Pilate's first question (``You say so''); silence follows subsequent accusations.
+Josephus's Jesus son of Ananias does not answer Albinus's questions. The shared core is transfer to Roman authority, interrogation,
+silence and disposition of the prisoner. Scourging is not a shared beat in the same position: Josephus places it before Albinus's
+interrogation; Mark places it after interrogation.
+
+\subsubsection{8.2 Joseph intervenes for crucified men}
+
+\textit{Mark 15:42--47; Josephus, Life 420--421}
+
+\textbf{Mark's sequence:}
+\begin{enumerate}
+\item Jesus is crucified and dies.
+\item Joseph approaches Pilate.
+\item Pilate grants permission.
+\item Jesus is taken down from the cross.
+\item He is placed in a tomb.
+\end{enumerate}
+
+\textbf{Josephus's sequence:}
+\begin{enumerate}
+\item Josephus sees three acquaintances among the crucified.
+\item He approaches Titus.
+\item Titus orders them taken down.
+\item They receive medical attention.
+\item One survives.
+\end{enumerate}
+
+\textbf{Assessment: Very strong.} The distinctive ordered cluster is crucifixion, a man named Joseph, an appeal to Roman authority,
+permission and removal from the cross. Josephus adds that one of the three survives; Mark's account proceeds to burial.
+
+
+
+%========================================================
+\section{From the Septuagint through \textit{Vita} to Mark:
+The \textit{Bannus} $\rightarrow$ Baptist Chain and the
+Recursive Return to Scripture}
+%========================================================
+
+The opening pericope of Mark (Mark 1:1--13) can be reconstructed as a deliberate three-stage literary operation undertaken by a second-century \textit{grammatikos} writing for Roman funerary \textit{collegia} (\textit{collegia funeraticia}). The author does not simply borrow a pre-existing account of John the Baptist. He constructs the figure and function of the Baptist by combining material from Josephus's \textit{Vita} and \textit{Antiquities}, while returning to the Septuagint to recover, reinforce, and extend the scriptural material already embedded in the Josephan narrative.
+
+The resulting compositional sequence is recursive:
+
+\[
+\boxed{
+\mathrm{LXX}
+\longrightarrow
+\mathrm{Josephus's\ Vita}
+\longrightarrow
+\mathrm{Mark}
+\longrightarrow
+\mathrm{LXX}
+}
+\]
+
+The first movement supplies the scriptural and lexical materials from which Josephus constructs the ascetic Bannus. The second supplies Mark with Bannus's distinctive wilderness practices and Josephus's separate account of John the Baptist. The final movement is especially significant: Mark recognizes the Septuagintal associations underlying the Josephan material and returns to the same scriptural corpus to enrich the new character. The result is not merely an adaptation of Josephus, but a second-stage literary construction in which Josephus's scriptural material is reactivated and reorganized for a new institutional purpose.
+
+\subsection{Stage 1 --- The Septuagintal Root: Bannus and the Language of Bathing}
+
+The name \textbf{Βαννούς} (\textit{Bannous}) occurs in the Greek text of 1 Esdras 9:34, among the descendants of Baani. This supplies an earlier Septuagintal occurrence of the name subsequently encountered in Josephus's \textit{Vita} 11.
+
+The proposed connection between \textit{Bannus} and bathing has an identifiable history in modern philological scholarship. Alfred Adam proposed that the name represents an Aramaic form of Greek \textbf{βαλανεύς} (\textit{balaneus}), meaning ``bath-man'' or ``bathing attendant,'' with the name reflecting Bannus's characteristic ablutions. Christoph Burchard questioned the interpretation, asking why a Jewish ascetic would bear a potentially derogatory Greek nickname. Louis H. Feldman, however, observes that the corresponding loanword \textit{balan}, meaning a bathing-master or bathing attendant, occurs in rabbinic literature, including Mishnah \textit{Shevi'it} 8.5 and Jerusalem Talmud, \textit{Bava Batra} 4.14c. The terminology was therefore familiar in Jewish linguistic usage.
+
+The proposed bathing etymology is particularly pertinent because Josephus's description of Bannus makes repeated bathing his defining practice. The Septuagintal occurrence supplies the name; the proposed Semitic-Greek occupational connection supplies its possible meaning; Josephus supplies the character whose activities make that meaning immediately intelligible.
+
+A second Septuagintal connection appears in the description of Bannus's food. Josephus writes:
+
+\begin{quote}
+τροφὴν δὲ τὴν αὐτομάτως φυομένην προσφερόμενον
+\end{quote}
+
+He describes Bannus as taking for food what grows spontaneously.
+
+The corresponding Septuagintal passage is Leviticus 25:5--6, which describes the spontaneous growth of the land during its sabbatical year:
+
+\begin{quote}
+τὰ αὐτόματα ἀναβαίνοντα τοῦ ἀγροῦ σου
+
+\textit{(Lev. 25:5)}
+\end{quote}
+
+The passage continues:
+
+\begin{quote}
+καὶ ἔσται τὰ σάββατα τῆς γῆς βρώματά σοι
+
+\textit{(Lev. 25:6)}
+\end{quote}
+
+The lexical correspondence centers on \textbf{αὐτόματα} and Josephus's \textbf{αὐτομάτως}, forms of the same word, together with the shared idea of spontaneously produced vegetation as food. Josephus recasts the agricultural language of Leviticus into a description of an ascetic's subsistence. The land's spontaneous produce becomes the food of the wilderness ascetic.
+
+This is an especially useful connection because it places a specific Septuagintal expression behind one of the unusual details of Josephus's Bannus portrait.
+
+The clothing description supplies another possible scriptural association. Josephus says that Bannus uses clothing derived from trees:
+
+\begin{quote}
+ἐσθῆτι μὲν ἀπὸ δένδρων χρώμενον
+\end{quote}
+
+Genesis 3:7 describes Adam and Eve sewing fig leaves together to make coverings:
+
+\begin{quote}
+ἔρραψαν φύλλα συκῆς καὶ ἐποίησαν ἑαυτοῖς περιζώματα
+\end{quote}
+
+The vocabulary is different, but the shared image of clothing made from vegetation provides a recognizable scriptural analogue for Josephus's unusual detail. The correspondence belongs to the level of imagery rather than exact verbal borrowing.
+
+Taken together, the Septuagint supplies a meaningful background for three elements of the Bannus portrait: the possible bathing-related name, the spontaneous-growth food description, and the vegetation-derived clothing.
+
+\subsection{Stage 2 --- Josephus's \textit{Vita}: Bannus as the Literary Prototype}
+
+In \textit{Vita} 11, Josephus introduces Bannus within his account of his own formative religious development. After describing his experience of the three Jewish philosophical schools, Josephus relates that he heard of a man named Bannus living in the wilderness and became his disciple.
+
+The Greek description reads:
+
+\begin{quote}
+πυθόμενός τινα Βαννοῦν ὄνομα κατὰ τὴν ἐρημίαν διατρίβειν, ἐσθῆτι μὲν ἀπὸ δένδρων χρώμενον, τροφὴν δὲ τὴν αὐτομάτως φυομένην προσφερόμενον, ψυχρῷ δὲ ὕδατι τὴν ἡμέραν καὶ τὴν νύκτα πολλάκις λουόμενον πρὸς ἁγνείαν, ζηλωτὴς ἐγενόμην αὐτοῦ.
+\end{quote}
+
+Josephus identifies five distinctive features:
+
+\begin{enumerate}
+    \item \textbf{Wilderness residence:} Bannus lives in the \textbf{ἐρημία}, away from ordinary society.
+
+    \item \textbf{Vegetation-derived clothing:} He wears clothing made from trees.
+
+    \item \textbf{Natural food:} He eats what grows spontaneously, employing language closely related to the Septuagintal description in Leviticus 25.
+
+    \item \textbf{Repeated water purification:} He bathes frequently in cold water, both day and night.
+
+    \item \textbf{Purification as purpose:} Josephus explicitly identifies the purpose of the bathing as \textbf{ἁγνεία}, purity or purification.
+\end{enumerate}
+
+Josephus then states that he lived with Bannus for three years, completing his period of apprenticeship before returning to the city.
+
+The literary significance of this passage is considerable. Bannus is not a passing reference to an eccentric hermit. He is the central figure in a formative wilderness apprenticeship, introduced through a tightly organized combination of ascetic clothing, natural food, and repeated water purification.
+
+Under the proposed \textit{βαλανεύς} etymology, the name itself reinforces the character's defining activity. The Septuagintal food correspondence further indicates how Josephus's description can be read as a literary reworking of scriptural material.
+
+For the author of Mark, this passage provides a ready-made literary prototype for a wilderness purification figure.
+
+\subsection{Stage 3 --- Josephus's Second Source: John the Baptist in
+\textit{Antiquities} 18.116--119}
+
+Josephus supplies a second and complementary literary component in \textit{Antiquities} 18.116--119.
+
+Here he describes John, explicitly designated:
+
+\begin{quote}
+Ἰωάννου τοῦ ἐπικαλουμένου βαπτιστοῦ
+\end{quote}
+
+John is presented as a teacher who exhorts the Jews to practice virtue, righteousness toward one another, and piety toward God, and to assemble for baptism.
+
+Josephus explains the significance of the rite through the relationship between bodily purification and prior moral purification of the soul:
+
+\begin{quote}
+ἐφ' ἁγνείᾳ τοῦ σώματος, ἅτε δὴ καὶ τῆς ψυχῆς δικαιοσύνῃ προεκκεκαθαρμένης
+\end{quote}
+
+The baptism is associated with bodily purification, while the soul has already been cleansed through righteousness.
+
+This account supplies precisely the element absent from the Bannus episode: the public administration of baptism to a following.
+
+The two Josephan passages therefore offer complementary literary materials:
+
+\begin{itemize}
+    \item \textit{Vita} 11 supplies the wilderness ascetic, unusual clothing, natural diet, and repeated water purification.
+    \item \textit{Antiquities} 18.116--119 supplies the public baptizing figure, his moral instruction, his assembled following, and the religious meaning of baptism.
+\end{itemize}
+
+The author of Mark combines these two Josephan constructions. Bannus supplies the ascetic prototype; John supplies the public baptismal function.
+
+The geographical setting of the Jordan is explicit in Mark 1:5 and 1:9. It belongs to Mark's own construction of the scene rather than to Josephus's account of John in \textit{Antiquities} 18.
+
+\subsection{Stage 4 --- Mark's Re-engineering: The Bather Becomes
+the Baptist}
+
+Mark 1:1--13 reorganizes the Josephan material into a new narrative with a specific institutional function: the initiation of members into a funerary \textit{collegium}.
+
+The transformation involves several connected operations.
+
+\paragraph{1. The ascetic becomes a ritual officiant.}
+
+Bannus repeatedly bathes himself in cold water for purification. John's activity is transformed into the public administration of baptism:
+
+\[
+\text{Bannus: personal purification}
+\longrightarrow
+\text{John: communal baptism}
+\]
+
+The transformation is functional, not merely descriptive. The private ascetic practice becomes a rite administered to others. Mark 1:4 identifies John's activity as:
+
+\begin{quote}
+βάπτισμα μετανοίας εἰς ἄφεσιν ἁμαρτιῶν
+\end{quote}
+
+The wilderness purification figure has become the officiant of a communal initiation.
+
+\paragraph{2. The Josephan Baptist supplies the public ritual structure.}
+
+Josephus's John brings people together for baptism. Mark expands this into a scene in which people from Judea and Jerusalem assemble at the Jordan and receive baptism from John (Mark 1:5).
+
+Mark thus combines Bannus's ascetic purification with Josephus's public baptismal figure and gives the result a defined geographical and narrative setting.
+
+\paragraph{3. The baptism is made the entry rite of the association.}
+
+The initiation function is central to the construction. Jesus himself undergoes John's baptism (Mark 1:9--11), placing the central figure within the very rite that establishes entry into the religious community.
+
+The narrative therefore presents baptism before the subsequent teaching, communal activity, and eventual death of its central figure.
+
+For a funerary \textit{collegium}, this is the foundational ritual scene: entry into the association is represented through purification, repentance, and identification with its central sacred figure.
+
+\subsection{Stage 5 --- The Recursive Return to the Septuagint:
+Mark Recognizes and Extends Josephus's Scriptural Construction}
+
+This is the most consequential compositional operation in the reconstruction.
+
+Mark does not stop after adapting Josephus. He returns to the Septuagint and uses scriptural material that corresponds to, reinforces, and extends the very elements already present in the Josephan construction.
+
+The process is recursive. Josephus has incorporated scriptural imagery into his portrait of Bannus. Mark takes that portrait, recognizes its scriptural associations, and returns to the scriptural source material to construct a more elaborate Baptist figure.
+
+Three particularly important connections illustrate this operation.
+
+\paragraph{A. The spontaneous food of Leviticus becomes John's
+scripturally specified wilderness diet.}
+
+The connection begins with Leviticus 25:5--6 and Josephus's description of Bannus.
+
+The Septuagint describes spontaneous growth:
+
+\begin{quote}
+τὰ αὐτόματα ἀναβαίνοντα
+\end{quote}
+
+Josephus describes Bannus eating:
+
+\begin{quote}
+τὴν αὐτομάτως φυομένην
+\end{quote}
+
+Mark then specifies John's food:
+
+\begin{quote}
+ἀκρίδας καὶ μέλι ἄγριον
+\end{quote}
+
+The locust is particularly significant because the Septuagint explicitly identifies \textbf{ἀκρίς} among the permissible insects in Leviticus 11:22.
+
+The progression is therefore:
+
+\[
+\begin{array}{c}
+\text{Leviticus 25: spontaneous growth as food}\\
+\downarrow\\
+\text{Josephus: Bannus eats spontaneous natural food}\\
+\downarrow\\
+\text{Mark: John eats locusts and wild honey}\\
+\end{array}
+\]
+
+Leviticus 11 supplies the scriptural dietary category for the locust. Leviticus 25 supplies the spontaneous-growth language already reflected in Josephus. Mark converts the generalized ascetic diet into a specific scripturally recognizable wilderness diet.
+
+The honey completes the image of natural wilderness subsistence. The resulting diet is a deliberate literary specification of the natural-food motif already present in Bannus.
+
+\paragraph{B. The Elijah description supplies John's clothing.}
+
+The most conspicuous example of Mark's return to the Septuagint occurs in Mark 1:6.
+
+Mark describes John:
+
+\begin{quote}
+καὶ ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ
+\end{quote}
+
+This corresponds closely to the Septuagintal description of Elijah in 2 Kings 1:8:
+
+\begin{quote}
+ζώνην δερματίνην περιεζωσμένος τὴν ὀσφὺν αὐτοῦ
+\end{quote}
+
+The shared expression \textbf{ζώνην δερματίνην} and the accompanying reference to \textbf{τὴν ὀσφὺν αὐτοῦ} make this a particularly strong verbal correspondence.
+
+Mark has returned directly to the Septuagint's description of Elijah to construct John's appearance.
+
+This is a crucial second-stage operation. Josephus supplies Bannus's wilderness asceticism and natural clothing; Mark then reaches back into the Septuagint and gives the new figure the recognizable appearance of Elijah.
+
+The author has combined the Josephan wilderness ascetic with the scriptural wilderness prophet.
+
+\paragraph{C. The prophetic quotation supplies a purification
+framework.}
+
+Mark 1:2--3 introduces the Baptist through a composite Septuagintal quotation drawing upon Exodus 23:20, Malachi 3:1, and Isaiah 40:3.
+
+The opening combines:
+
+\begin{itemize}
+    \item Exodus 23:20: the messenger sent ahead.
+    \item Malachi 3:1: the messenger who prepares the way.
+    \item Isaiah 40:3: the voice crying in the wilderness and preparing the way of the Lord.
+\end{itemize}
+
+The composite quotation is followed immediately by John's appearance in the wilderness and the administration of baptism.
+
+The choice of Malachi is particularly significant because its immediate continuation concerns purification.
+
+Malachi 3:2 describes the coming figure as:
+
+\begin{quote}
+πῦρ χωνευτηρίου καὶ ὡς πόα πλυνόντων
+\end{quote}
+
+The passage proceeds in Malachi 3:3 to describe the purification of the sons of Levi:
+
+\begin{quote}
+καὶ καθαριεῖ τοὺς υἱοὺς Λευι
+\end{quote}
+
+Thus, the Malachi passage selected for the opening quotation carries an immediate scriptural continuation concerned with cleansing and purification.
+
+This connects directly with the purification practices of Bannus and the baptismal function of John.
+
+Ezekiel 36:25--27 supplies a further scriptural expression of the same conceptual sequence: clean water, cleansing from impurity, a new heart, and the reception of God's spirit.
+
+\begin{quote}
+καὶ ῥανῶ ἐφ' ὑμᾶς ὕδωρ καθαρόν
+\end{quote}
+
+The passage continues with the removal of impurity and the transformation of the people through God's spirit.
+
+The combined effect is important. Mark has taken Josephus's description of physical purification and transformed it into a baptismal initiation framed by scriptural promises of cleansing and spiritual renewal.
+
+\subsection{The Complete Compositional Operation}
+
+The literary construction can now be represented as a sequence of source materials and authorial transformations.
+
+\begin{enumerate}
+
+    \item \textbf{Septuagintal antecedents:} The name Βαννούς occurs in 1 Esdras 9:34. The proposed bathing-related etymology connects the name with \textbf{βαλανεύς}. Leviticus 25 supplies the language of spontaneous natural growth as food; Genesis 3 supplies a possible vegetation-clothing analogue; and the purification texts supply a scriptural environment for the bathing motif.
+
+    \item \textbf{Josephan construction:} Josephus incorporates the wilderness, vegetation-derived clothing, spontaneous natural food, and repeated cold-water purification into his portrait of Bannus in \textit{Vita} 11.
+
+    \item \textbf{Second Josephan source:} Josephus's \textit{Antiquities} 18.116--119 supplies John as a public baptizing figure whose rite is associated with purification and moral preparation.
+
+    \item \textbf{Mark's synthesis:} Mark combines the Bannus ascetic prototype with the Josephan Baptist, transforming private purification into public communal baptism.
+
+    \item \textbf{Mark's return to Scripture:} Mark retrieves the Elijah description from 2 Kings 1:8, the locust dietary category from Leviticus 11:22, and the prophetic purification framework through the composite quotation in Mark 1:2--3 and its immediate scriptural context.
+
+    \item \textbf{Institutional re-engineering:} The resulting scene becomes the initiation of the funerary \textit{collegium}. Baptism establishes the point of entry into the association, with Jesus himself undergoing the rite that defines the community's foundational identity.
+
+\end{enumerate}
+
+\subsection{Comparative Table: The Three-Stage Literary Progression
+and Mark's Recursive Return to the LXX}
+
+\begin{xltabular}{\textwidth}{LLL}
+
+\caption{From the Septuagint through Josephus's \textit{Vita} to Mark 1:1--13, including Mark's renewed use of Septuagintal source material.}
+\label{tab:lxx-vita-mark-bannus-recursive} \\
+
+\toprule
+
+\textbf{Stage 1: Septuagint} &
+\textbf{Stage 2: Josephus} &
+\textbf{Stage 3: Mark} \tabularnewline
+
+\midrule
+\endfirsthead
+
+\toprule
+\textbf{Stage 1: Septuagint} &
+\textbf{Stage 2: Josephus} &
+\textbf{Stage 3: Mark} \tabularnewline
+\midrule
+\endhead
+
+\textbf{1 Esdras 9:34}
+
+Βαννούς occurs among the descendants of Baani. The proposed relationship to Aramaic bathing terminology and Greek \textbf{βαλανεύς} supplies a possible occupational meaning: ``bath-man'' or ``bathing attendant.''
+
+&
+\textbf{\textit{Vita} 11}
+
+Josephus introduces Βαννοῦς, Bannus, whose repeated cold-water bathing is explicitly performed \textbf{πρὸς ἁγνείαν}, for purification.
+
+&
+\textbf{Mark 1:4--5}
+
+The bathing figure becomes \textbf{ὁ βαπτιστής}, the Baptist. Private ablutions become a public baptismal rite administered to an assembled following.
+
+\tabularnewline
+\addlinespace
+
+\textbf{Leviticus 25:5--6}
+
+\textbf{τὰ αὐτόματα ἀναβαίνοντα}; spontaneous growth of the land becomes food during the sabbatical year.
+
+&
+\textbf{\textit{Vita} 11}
+
+\textbf{τὴν αὐτομάτως φυομένην}; Bannus eats spontaneously growing natural food. The shared \textbf{αὐτομάτ-} vocabulary and food context connect the description with Leviticus.
+
+&
+\textbf{Mark 1:6; Leviticus 11:22}
+
+John's diet is specified as locusts and wild honey. The locust, \textbf{ἀκρίς}, is explicitly included in the Septuagintal dietary legislation.
+
+\tabularnewline
+\addlinespace
+
+\textbf{Genesis 3:7}
+
+Vegetation, specifically fig leaves, is used to construct clothing and coverings.
+
+&
+\textbf{\textit{Vita} 11}
+
+Bannus wears clothing derived from trees: \textbf{ἐσθῆτι ... ἀπὸ δένδρων}.
+
+&
+\textbf{Mark 1:6; 2 Kings 1:8}
+
+Mark replaces the generalized vegetation clothing with camel hair and the distinctive leather belt associated with Elijah.
+
+\tabularnewline
+\addlinespace
+
+\textbf{2 Kings 1:8}
+
+Elijah is described with a leather belt around his waist: \textbf{ζώνην δερματίνην ... τὴν ὀσφὺν αὐτοῦ}.
+
+&
+\textbf{\textit{Vita} 11}
+
+Bannus supplies the wilderness ascetic prototype and the unusual clothing and purification motifs.
+
+&
+\textbf{Mark 1:6}
+
+Mark reproduces the distinctive leather-belt expression and its waist reference, explicitly giving John Elijah's scriptural appearance.
+
+\tabularnewline
+\addlinespace
+
+\textbf{Ezekiel 36:25--27}
+
+Clean water, cleansing from impurity, a new heart, and God's spirit establish the scriptural pattern of purification and renewal.
+
+&
+\textbf{\textit{Vita} 11}
+
+Bannus repeatedly bathes in cold water for \textbf{ἁγνεία}, purification.
+
+&
+\textbf{Mark 1:4--11}
+
+John administers baptism; Jesus undergoes the rite and receives the Spirit. The purification motif is transformed into a foundational initiation sequence.
+
+\tabularnewline
+\addlinespace
+
+\textbf{Malachi 3:1--3}
+
+The messenger prepares the way; the immediate continuation describes cleansing and the purification of the sons of Levi.
+
+&
+\textbf{\textit{Vita} 11}
+
+Josephus's wilderness narrative supplies the ascetic and purification framework.
+
+&
+\textbf{Mark 1:2--4}
+
+The composite quotation from Exodus, Malachi, and Isaiah authorizes the Baptist's appearance and places the baptismal scene within a prophetic framework of preparation and purification.
+
+\tabularnewline
+
+\bottomrule
+\end{xltabular}
+
+\subsection{Conclusion: Mark's Recursive Use of the Septuagint}
+
+The Bannus--Baptist construction reveals a compositional process extending beyond straightforward literary borrowing.
+
+Josephus's \textit{Vita} provides Mark with a wilderness ascetic whose name has a proposed bathing-related meaning and whose defining practices include natural clothing, spontaneous natural food, and repeated cold-water purification. Josephus's \textit{Antiquities} supplies the public Baptist and the religious significance of his baptism.
+
+Mark combines these two Josephan constructions and then returns to the Septuagint to elaborate the resulting figure. The leather belt of Elijah, the dietary category of locusts, and the prophetic purification framework are drawn from scriptural materials that reinforce and extend the Josephan construction.
+
+The process is therefore not simply:
+
+\[
+\mathrm{Josephus}\longrightarrow\mathrm{Mark}.
+\]
+
+It is:
+
+\[
+\boxed{
+\mathrm{LXX}
+\longrightarrow
+\mathrm{Vita}
+\longrightarrow
+\mathrm{Mark}
+\longrightarrow
+\mathrm{LXX}
+}
+\]
+
+The final return to Scripture is the decisive compositional feature. Mark recognizes the scriptural resources embedded in Josephus's wilderness portrait and reuses those resources to construct a more elaborate figure: the Baptist, combining the ascetic Bather, the public administrator of baptism, and the scriptural Elijah.
+
+The result is an initiation narrative designed for the funerary \textit{collegium}. Its opening establishes purification, communal entry, and identification with the central figure. The Baptist scene is thus not an incidental preface to Mark's narrative. It is the literary construction of the association's foundational rite.
+
+\paragraph{Principal textual and scholarly references.}
+
+\begin{itemize}
+    \item 1 Esdras 9:34.
+    \item Genesis 3:7.
+    \item Leviticus 11:22; 25:5--6.
+    \item 2 Kings 1:8.
+    \item Ezekiel 36:25--27.
+    \item Malachi 3:1--3.
+    \item Exodus 23:20.
+    \item Isaiah 40:3.
+    \item Josephus, \textit{Vita} 10--12, especially 11.
+    \item Josephus, \textit{Antiquities} 18.116--119.
+    \item Mark 1:1--13.
+    \item Alfred Adam, \textit{Antike Berichte über die Essener} (Berlin, 1961; revised edition by Christoph Burchard, 1972), p. 37.
+    \item Louis H. Feldman, \textit{Josephus and Modern Scholarship (1937--1980)} (Berlin and New York: Walter de Gruyter, 1984), pp. 81--82.
+\end{itemize}
+
+
+
+%========================================================
+\section{Collegia Communal Meal and the Last Supper}
+%========================================================
+%========================================================
+\section{Mark 14:12--26 --- The Last Supper: Sequence,
+Roman Collegium Routine, Euripides and the Septuagint}
+%========================================================
+
+\begin{landscape}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{longtable}{
+p{5.2cm}
+p{8.0cm}
+p{4.8cm}
+}
+
+\caption{The compositional sequence of Mark 14:12--26 in relation to
+Roman collegium practice, Euripides' \textit{Bacchae}, and Septuagint
+feast and covenant traditions.}
+\label{tab:last-supper-compositional-sequence}\\
+
+\toprule
+\textbf{Mark --- narrative sequence and Greek text} &
+\textbf{Parallel material --- Roman collegium, Euripides and LXX} &
+\textbf{Associative logic} \\
+\midrule
+\endfirsthead
+
+\toprule
+\textbf{Mark --- narrative sequence and Greek text} &
+\textbf{Parallel material --- Roman collegium, Euripides and LXX} &
+\textbf{Associative logic} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{3}{r}{\textit{Continued on next page}}\\
+\bottomrule
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+\textbf{1. Preparation of the gathering (14:12--16)}
+
+The disciples ask where they are to prepare the Passover.
+Jesus directs them to a furnished upper room.
+
+\textbf{Key phrases:}
+\textbf{ποῦ θέλεις ἀπελθόντες ἑτοιμάσωμεν}
+(14:12);
+\textbf{ἀνάγαιον μέγα ἐστρωμένον ἕτοιμον}
+(14:15).
+
+&
+\textbf{Roman collegium:}
+Members are summoned to assemble; arrangements are made for the meeting
+place and communal meal.
+
+\textbf{Euripides, \textit{Bacchae} 55--67:}
+Dionysus announces his arrival and gathers his followers into a sacred
+group.
+
+\textbf{LXX, 1 Samuel 9:3--24:}
+Saul's mission, the encounter involving water, the search for Samuel,
+and the preparation of a feast.
+&
+The narrative begins with the deliberate preparation of a place and
+meal. The gathering is organized before the participants assemble;
+the meal is the purpose around which the group is brought together.
+
+\\
+\addlinespace
+
+\textbf{2. Evening assembly (14:17)}
+
+Jesus arrives with the Twelve when evening comes. The group is now
+assembled at the prepared table.
+
+\textbf{Key phrase:}
+\textbf{ὀψίας γενομένης ἔρχεται μετὰ τῶν δώδεκα}
+(14:17).
+
+&
+\textbf{Roman collegium:}
+The closed brotherhood gathers for its evening meal.
+
+\textbf{Euripides, \textit{Bacchae} 55--67:}
+Dionysus's sacred band of followers forms a gathered community.
+
+\textbf{LXX, Exodus 12:3--8:}
+The household assembles at twilight for the Passover meal.
+&
+Preparation becomes assembly. The participants enter the shared
+setting, and the meal creates the immediate social body of the scene.
+
+\\
+\addlinespace
+
+\textbf{3. Table treachery (14:18--21)}
+
+While reclining and eating, Jesus announces that one of those sharing
+the table will betray him.
+
+\textbf{Key phrases:}
+\textbf{ἀνακειμένων αὐτῶν καὶ ἐσθιόντων}
+(14:18);
+\textbf{εἷς ἐξ ὑμῶν παραδώσει με}
+(14:18).
+
+&
+\textbf{Roman collegium:}
+The meal takes place within a brotherhood whose cohesion depends on
+loyalty and the observance of its obligations; betrayal violates the
+group's bonds.
+
+\textbf{Euripides, \textit{Bacchae}:}
+Pentheus stands in opposition to the devotion of the Chorus and the
+followers of Dionysus.
+
+\textbf{LXX, Psalm 41:9:}
+\textbf{ὁ ἐσθίων ἄρτους μου ἐμεγάλυνεν ἐπ' ἐμὲ πτερνισμόν} ---
+the table companion who turns against his host.
+&
+The shared table becomes the setting for the exposure of disloyalty.
+The meal establishes fellowship, while the betrayal reveals its
+violation. The Psalm supplies the scriptural image of treachery by a
+table companion.
+
+\\
+\addlinespace
+
+\textbf{4. Taking and breaking bread (14:22a)}
+
+Jesus takes bread, blesses it, breaks it, and gives it to the
+disciples.
+
+\textbf{Key phrase:}
+\textbf{λαβὼν ἄρτον εὐλογήσας ἔκλασεν}
+(14:22).
+
+&
+\textbf{Roman collegium:}
+The host blesses and divides the loaf, making the shared meal an act
+that binds the diners together.
+
+\textbf{Euripides, \textit{Bacchae}:}
+Bacchic observance involves participation in the shared sacred rites
+of the group.
+
+\textbf{LXX, Deuteronomy 8:10:}
+The participant eats, is satisfied, and blesses the one God for the
+food received.
+&
+The ordinary act of distributing bread becomes the ritual act that
+binds the participants. Blessing and division of the loaf move the
+meal from hospitality toward sacred participation.
+
+\\
+\addlinespace
+
+\textbf{5. Bread identified as body (14:22b)}
+
+Jesus gives the bread to the disciples and identifies it with his
+body.
+
+\textbf{Key phrase:}
+\textbf{λάβετε, τοῦτό ἐστιν τὸ σῶμά μου}
+(14:22).
+
+&
+\textbf{Roman collegium:}
+Shared food establishes physical solidarity among the diners.
+
+\textbf{Euripides, \textit{Bacchae} 135--139:}
+The language and imagery of \textit{ōmophagia}, the consumption of
+raw flesh associated with divine life.
+
+\textbf{LXX, Isaiah 53:10--12:}
+The servant pours out his life and bears the condition of the many.
+&
+The shared loaf is transformed into the body of the host. The
+associative movement is from communal food to bodily solidarity, and
+from bodily solidarity to the consumption of the sacred.
+
+\\
+\addlinespace
+
+\textbf{6. Taking the cup (14:23)}
+
+Jesus takes a cup, gives thanks, and gives it to the disciples.
+
+\textbf{Key phrases:}
+\textbf{λαβὼν ποτήριον εὐχαριστήσας}
+(14:23);
+\textbf{ἔπιον ἐξ αὐτοῦ πάντες}
+(14:23).
+
+&
+\textbf{Roman collegium:}
+The meal moves into the drinking portion of the gathering, the
+symposion, with its communal cup and libation practice
+(\textit{sponde}).
+
+\textbf{Euripides, \textit{Bacchae} 274--285:}
+The association of Demeter's grain with Dionysus's wine.
+
+\textbf{LXX:}
+The covenantal cup raised in a communal act before the one God.
+&
+The bread course gives way to the cup. The movement from food to wine
+extends the participants' incorporation into the shared sacred meal.
+
+\\
+\addlinespace
+
+\textbf{7. Wine identified as blood (14:24)}
+
+Jesus identifies the wine as his blood and associates it with the
+covenant and its pouring out for many.
+
+\textbf{Key phrase:}
+\textbf{τοῦτό ἐστιν τὸ αἷμά μου τῆς διαθήκης
+τὸ ἐκχυννόμενον ὑπὲρ πολλῶν}
+(14:24).
+
+&
+\textbf{Roman collegium:}
+The libation is dedicated to the group's patron deity.
+
+\textbf{Euripides, \textit{Bacchae} 279--285:}
+Dionysus is associated with wine and is himself figured through the
+wine poured out.
+
+\textbf{LXX, Exodus 24:8; Jeremiah 31:31:}
+The blood of the covenant and the promise of a new covenant.
+&
+The wine becomes blood, and the libation becomes the deity's own
+life poured out. The covenant language gives this transformation
+a specifically monotheistic and scriptural frame.
+
+\\
+\addlinespace
+
+\textbf{8. All drink (14:23--24)}
+
+The cup is passed to the disciples, and all drink from it.
+
+\textbf{Key phrase:}
+\textbf{ἔπιον ἐξ αὐτοῦ πάντες}
+(14:23).
+
+&
+\textbf{Roman collegium:}
+The common distribution of wine unites the members in the shared
+meal, across their differences of rank.
+
+\textbf{Euripides, \textit{Bacchae}:}
+The chorus and followers participate collectively in the god's
+rites.
+
+\textbf{LXX, Exodus 24:11:}
+The elders behold God, and they eat and drink in his presence.
+&
+The transformation is not private or individual. All participants
+drink; the sacred substance is shared by the assembled group.
+Communal participation produces communal union.
+
+\\
+\addlinespace
+
+\textbf{9. Future wine (14:25)}
+
+Jesus announces that he will not drink again until the day when he
+drinks it new in the kingdom of God.
+
+\textbf{Key phrase:}
+\textbf{οὐκέτι οὐ μὴ πίω ἐκ τοῦ γενήματος τῆς ἀμπέλου
+ἕως τῆς ἡμέρας ἐκείνης ὅταν αὐτὸ πίνω καινὸν
+ἐν τῇ βασιλείᾳ τοῦ θεοῦ}
+(14:25).
+
+&
+\textbf{Roman collegium:}
+The meal anticipates the continuing favor and protection of the
+association's patron.
+
+\textbf{Euripides, \textit{Bacchae} 1--63:}
+Dionysus announces his arrival and the spread of his rites.
+
+\textbf{LXX, Isaiah 25:6--8:}
+The future feast of rich food and aged wine, associated with God's
+reign and the defeat of death.
+&
+The present meal opens toward a future banquet. The shared union
+established at the table becomes the promise of a continuing divine
+reign and a future feast.
+
+\\
+\addlinespace
+
+\textbf{10. Hymn and departure (14:26)}
+
+After singing a hymn, the group leaves for the Mount of Olives.
+
+\textbf{Key phrase:}
+\textbf{ὑμνήσαντες ἐξῆλθον εἰς τὸ ὄρος τῶν Ἐλαιῶν}
+(14:26).
+
+&
+\textbf{Roman collegium:}
+A collective closing hymn or paean concludes the gathering before
+the members disperse.
+
+\textbf{Euripides, \textit{Bacchae} 64--169:}
+The parodos, hymnic entrance of the Chorus, and ritual dancing.
+
+\textbf{LXX, Psalms 113--118:}
+The Hallel collection, culminating in the rejected stone becoming
+the cornerstone (Psalm 118:22).
+&
+The meal concludes in collective song. The assembled group leaves
+the table as a body, carrying the hymn and its scriptural language
+into the next stage of the narrative.
+
+\\
+
+\end{longtable}
+\normalsize
+\end{landscape}
+\begin{table}[htbp]
+\centering
+\caption{John, the Herodian Banquet, and the Last Supper: Mark introduces the banquet motif through the grotesque presentation of John's severed head on a platter, anticipating the Last Supper's identification of bread with Jesus's body. The two scenes offer contrasting forms of bodily consumption: the first a perverse banquet in which death is made spectacle, the second a communal meal in which the body is symbolically shared.}
+\label{tab:john-banquet-last-supper}
+\small
+\begin{tabularx}{\textwidth}{p{0.22\textwidth} X X}
+\toprule
+\textbf{Compositional element}
+&
+\textbf{Herod's banquet (Mark 6:21--29)}
+&
+\textbf{The Last Supper (Mark 14:17--25)}
+\\
+\midrule
+
+Banquet setting
+&
+Herod gives a feast for his officials, military commanders, and leading men of Galilee.
+&
+Jesus gathers with the Twelve for the Passover meal.
+\\
+\addlinespace
+
+Power and loyalty
+&
+Herod's public oath and concern for his guests' opinion compel him to order John's execution.
+&
+Jesus identifies betrayal within the assembled group and interprets the meal in terms of his impending death.
+\\
+\addlinespace
+
+The body
+&
+John's severed head is brought in on a platter and presented to Herodias's daughter.
+&
+Jesus identifies the bread with his body and gives it to the disciples.
+\\
+\addlinespace
+
+The banquet's meaning
+&
+A ruler's feast becomes the setting for the destruction and grotesque display of a human body.
+&
+A communal meal becomes the setting for the symbolic sharing of Jesus's body and the anticipation of his death.
+\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{enumerate}
+    \item Josephus is challenged over his authority and leadership (\textit{Life} §§309--335).
+
+    \item That conflict evokes Psalm 2, where earthly rulers challenge God's appointed king (Psalm 2:2).
+
+    \item Psalm 2 introduces the concept of God's \(\chiριστός\) (\textit{christos})---his anointed ruler (Psalm 2:2, 6--7).
+
+    \item Mark applies that concept to Jesus: Peter declares, ``You are the \(\chiριστός\)'' (Mark 8:29).
+\end{enumerate}
+
+\end{document}
