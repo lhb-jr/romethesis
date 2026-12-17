@@ -1,0 +1,327 @@
+\section{Son of God Thread}
+
+\textit{Mark constructs Jesus' career through a biographical sequence that draws heavily on Josephus's account of his own early formation in the \textit{Vita}. Josephus's encounter with Bannus supplies an especially productive narrative germ: a young man seeks out a wilderness ascetic, submits to his discipline, undergoes purification, and subsequently enters public life. Mark divides this material between John and Jesus. John assumes Bannus's wilderness identity and ascetic practices; Jesus occupies the position of the younger figure who approaches the ascetic, undergoes his purification, endures a period of testing, and emerges to begin his public mission. Septuagintal material overlays this biographical structure with the identities of Joshua, Elijah, Moses, the Davidic king, and the suffering servant.}
+
+\subsection{The Opening Identification: Jesus as God's Son}
+
+\paragraph{Title and Prologue (1:1)}
+
+\begin{itemize}
+    \item \textbf{``The beginning'' (\textit{Arch\=e}):} The opening word recalls the creation incipit of Septuagint, Genesis 1:1 (\textit{En arch\=e epoi\=esen ho theos}). It gives the appearance of a new beginning: the narrative of Jesus is introduced in language associated with the beginning of creation. The word also establishes the Gospel's own beginning as a literary account, before the narrative moves into the biographical material associated with Josephus's \textit{Vita}.
+
+    \item \textbf{``The good news'' (\textit{euangelion}):} The term brings together two registers. In Septuagint, Isaiah 40:9 and 52:7, the announcement of good news concerns God's arrival and the restoration of his people (\textit{euangelizomenos}). In Roman public language, \textit{euangelion} also carried associations with imperial announcements and accession. The Priene Calendar Inscription, which associates Augustus's birthday with the beginning of good tidings, provides a particularly relevant imperial parallel. Mark's opening thus announces a new ruler and a new order in language recognizable to both scriptural and Roman audiences.
+
+    \item \textbf{``Jesus'' (\textit{I\=esous}):} The Greek form of Joshua's name activates the scriptural figure who succeeds Moses and leads Israel into the promised land (Septuagint, Joshua 1:1). This association becomes especially useful when Mark later places Jesus in the Jordan and develops the movement from wilderness into a new public mission.
+
+    \item \textbf{``Christ'' (\textit{Christos}):} The title identifies Jesus as the Anointed One. Its most immediate scriptural context is Psalm 2:2, where the rulers conspire against the Lord and his anointed (\textit{kata tou christou autou}). Daniel 9:25--26 supplies a further anointed-figure tradition. Psalm 2 is particularly important because its royal figure is identified as God's son in verse 7.
+
+    \item \textbf{``Son of God'' (\textit{huiou theou}):} The title draws on Psalm 2:7 (\textit{Huios mou ei sy}) and the Davidic covenant in 2 Samuel 7:14. These texts establish royal sonship as the central scriptural identity announced by the opening. The Roman imperial title \textit{Divi filius}, associated with the emperor's divine ancestry, supplies a contemporary political resonance. The narrative will repeatedly return to this identification, first through the heavenly voice at the baptism, then at the transfiguration, and finally through the Roman centurion's declaration at the crucifixion.
+\end{itemize}
+
+\subsection{The Wilderness Formation}
+
+\paragraph{John the Baptizer (1:2--8)}
+
+\begin{itemize}
+    \item \textbf{The messenger sent ahead (1:2):} Mark constructs the introductory citation by combining two Septuagint passages. Exodus 23:20 supplies the messenger sent ahead to prepare the way (\textit{Idou eg\=o apostell\=o ton angelon mou pro pros\=opou sou}); Malachi 3:1 supplies the messenger who prepares the way before the Lord's arrival (\textit{idou exapostell\=o ton angelon mou kai epiblepsetai hodon pro pros\=opou mou}). The combination turns John's appearance into the necessary preparation for the arrival of the principal figure. Mark attributes the composite quotation to Isaiah, whose prophecy supplies the next and controlling passage.
+
+    \item \textbf{The wilderness voice (1:3):} Isaiah 40:3 supplies the wording (\textit{Ph\=on\=e bo\=ontos en t\=e er\=em\=o}). Its placement makes the wilderness the setting for the preparation announced in the preceding verse. The passage also provides a scriptural rationale for locating John's activity away from settled society, a setting that coincides with Bannus's life in Josephus, \textit{Life} \S 11.
+
+    \item \textbf{John's identity and Bannus (1:4):} Mark takes the name and public role of John from Josephus, \textit{Antiquities} 18.116--119, which describes John as a popular baptizer who urged people to practice virtue and assemble for baptism. The wilderness ascetic profile, however, closely resembles Bannus in Josephus, \textit{Life} \S 11. Bannus lives in the wilderness, wears unusual clothing, eats food that grows spontaneously, and repeatedly washes in cold water. Mark's John combines the public baptizer of the \textit{Antiquities} with the ascetic practices of the \textit{Vita}. This combination is the first major indication that Mark is working with both Josephan accounts.
+
+    \item \textbf{Baptism and repentance (1:4--5):} The repeated washing of Bannus in Josephus, \textit{Life} \S 11 (\textit{pollakis louomenon}) provides a concrete model for John's immersion practice. Josephus's description of John's baptism in \textit{Antiquities} 18.117 supplies the public and moral dimension: John requires people to cultivate righteousness toward one another and piety toward God before coming together for the washing. Mark condenses these elements into a baptism of repentance for the forgiveness of sins. The prophetic call to turn from wrongdoing in Septuagint, Jeremiah 36:3 and Ezekiel 18:30, supplies the scriptural vocabulary for this moral transformation.
+
+    \item \textbf{The crowds coming to John (1:5):} Josephus, \textit{Antiquities} 18.118, describes the popular response to John and the crowds who gathered around him (\textit{t\=on all\=on systrephomen\=on}). Mark expands this into a mass movement involving the Judean countryside and Jerusalem. This detail is important to the subsequent Herod narrative: John's public following explains why his arrest and execution become politically consequential.
+
+    \item \textbf{The Jordan (1:5):} The river gives the baptism a second scriptural identity. Joshua leads Israel across the Jordan in Septuagint, Joshua 3:14--17; Elijah and Elisha cross it in 2 Kings 2:6--14; and Naaman is cleansed by washing in it in 2 Kings 5:10--14. The Joshua connection is especially apt for a character named Jesus (\textit{I\=esous}): the name and location together activate the successor who leads Israel through the Jordan. Confession of sins adds the ritual language of Leviticus 16:21 and Nehemiah 9:2.
+
+    \item \textbf{John's clothing (1:6):} Bannus's clothing, made from trees in Josephus, \textit{Life} \S 11 (\textit{esth\=eti men apo dendr\=on chr\=omenon}), provides the ascetic model. Mark then gives the clothing a more precise prophetic identity through Elijah in Septuagint, 2 Kings 1:8, who is described as a hairy man wearing a leather belt (\textit{An\=er dasys kai z\=on\=en dermatin\=en periez\=osmenos t\=en osphyn autou}). Zechariah 13:4, which mentions a hairy mantle, reinforces the prophetic costume. The Elijah reference is functional: it prepares for the explicit identification of John with Elijah later in the narrative.
+
+    \item \textbf{Locusts and wild honey (1:6):} Bannus eats food that grows spontaneously in Josephus, \textit{Life} \S 11 (\textit{troph\=en de t\=en automaten prospheromenon}). Mark translates this general description into a recognizable wilderness diet. Locusts are permitted food in Septuagint, Leviticus 11:22 (\textit{akris}); wild honey recalls the food found in the wilderness in 1 Samuel 14:25--27 and the abundance of honey in Psalm 81:16. The combination makes John's diet an intensified version of Bannus's self-sufficiency, expressed through scriptural wilderness imagery.
+
+    \item \textbf{The one who is coming (1:7):} The announcement of a stronger successor draws on Malachi 3:1--2, where the messenger prepares for the arrival of the Lord. John's declaration that he is unworthy to stoop and untie the coming figure's sandal establishes an extreme hierarchy between the two men. The detail also reverses the relationship in Josephus, \textit{Life} \S 11: Josephus approaches Bannus as a pupil and submits to his discipline; Mark's John announces that even the lowest act of service would be beneath his own worthiness in relation to Jesus.
+
+    \item \textbf{Water and the Holy Spirit (1:8):} The contrast between John's water baptism and the coming Spirit baptism transforms the washing motif from Josephus, \textit{Life} \S 11. Septuagint, Ezekiel 36:25--27 provides the sequence of cleansing water followed by God's Spirit; Joel 2:28 supplies the outpouring of the Spirit. The distinction establishes John's work as preparatory and Jesus' work as the fulfillment of the promised divine transformation.
+\end{itemize}
+
+\paragraph{Jesus' Baptism (1:9--11)}
+
+\begin{itemize}
+    \item \textbf{Jesus comes from Nazareth of Galilee (1:9):} The movement toward the wilderness ascetic follows the biographical pattern in Josephus, \textit{Life} \S 11: Josephus hears of Bannus and goes out to find him. Mark gives Jesus a Galilean origin, with Galilee already carrying prophetic significance through Septuagint, Isaiah 9:1. Nazareth supplies the specific hometown. Its possible association with the Hebrew \textit{netzer} (``shoot'') in Isaiah 11:1 is worth retaining as a potential secondary wordplay, although the text does not establish that derivation.
+
+    \item \textbf{Jesus submits to John's baptism (1:9):} This is the clearest transfer of Josephus's autobiographical position to Jesus. Josephus approaches Bannus and submits to his purification regimen; Jesus comes to John and receives baptism. Mark has divided the Josephan episode between two characters: John carries Bannus's identity and practices, while Jesus takes the role of the younger man who approaches him. The Jordan setting simultaneously activates the Joshua and Elijah-Elisha material already introduced.
+
+    \item \textbf{The heavens are torn open (1:10):} The opening of the heavens draws on the prophetic vision of Ezekiel 1:1, where the heavens are opened and the prophet sees a divine vision. Isaiah 64:1 supplies the more forceful image of the heavens being torn open in an appeal for God's intervention. Mark's verb, \textit{schizomenous}, gives the scene the character of an apocalyptic unveiling: the baptism reveals an identity inaccessible to the surrounding crowd.
+
+    \item \textbf{The Spirit descends like a dove (1:10):} Isaiah 11:2 and 61:1 provide the scriptural association between God's Spirit and the chosen, anointed figure. The dove may additionally recall Noah's dove in Genesis 8:8--12, which moves over the waters and signals the emergence of a renewed world after judgment. The combination makes the baptism an anointing and a new beginning. Genesis 1:2 contributes the primordial waters and divine Spirit, although it does not itself describe the Spirit as a dove.
+
+    \item \textbf{The heavenly declaration (1:11):} The voice identifies Jesus through a composite of three scriptural passages. ``You are my Son'' comes from Psalm 2:7 (\textit{Huios mou ei sy}), the declaration of the Davidic king. ``The Beloved'' recalls Isaac in Genesis 22:2, 12, 16 (\textit{ton huion sou ton agap\=eton}). ``With you I am well pleased'' comes from the chosen servant in Isaiah 42:1. The construction combines royal sonship, the beloved son offered by his father, and the servant chosen by God. These identities will govern the subsequent narrative: Jesus is the royal Son, yet his path will be that of the obedient and suffering servant.
+\end{itemize}
+
+\paragraph{Jesus' Temptation (1:12--13)}
+
+\begin{itemize}
+    \item \textbf{Driven into the wilderness (1:12):} The wilderness continues the biographical setting established through Bannus and Josephus's own retreat in \textit{Life} \S 11. Mark changes the direction of the movement: Josephus goes out to find Bannus, whereas Jesus is driven into the wilderness by the Spirit. The addition of divine compulsion makes the retreat part of Jesus' mission. The prophetic precedent of Elijah being moved by the Spirit in 1 Kings 18:12 and 2 Kings 2:16 provides a scriptural counterpart.
+
+    \item \textbf{Forty days (1:13):} Josephus spends three years with Bannus in \textit{Life} \S 12 (\textit{treis eniautous}). Mark compresses the period of formation into forty days, drawing on Moses' forty days on Sinai in Exodus 34:28, Elijah's forty-day journey in 1 Kings 19:8, and Israel's wilderness testing in Deuteronomy 8:2. The change gives Jesus's preparation the scriptural scale of a decisive ordeal.
+
+    \item \textbf{Tempted by Satan (1:13):} The discipline and testing of desire in Josephus, \textit{Life} \S\S 11--12, provide the biographical context. Mark turns this internal struggle into an encounter with an adversarial figure. The Satan of Job 1:6--12; 2:1--7 and Zechariah 3:1--2 supplies the scriptural figure who tests the righteous. The scene establishes Jesus' ability to endure testing before he begins his public work.
+
+    \item \textbf{Among the wild beasts (1:13):} The detail makes the wilderness a place of exposure to danger. Psalm 91:13 supplies the imagery of the righteous overcoming dangerous animals; Isaiah 11:6--9 and 65:25 provide the contrasting vision of peace among wild creatures. The latter passages allow the wilderness to suggest both threat and the restoration of an ordered creation.
+
+    \item \textbf{The angels minister to him (1:13):} The closest narrative parallel is Elijah's wilderness experience in 1 Kings 19:5--7, where an angel provides food and water after Elijah's exhaustion. Psalm 91:11--12 adds the promise of angelic protection for the righteous. The scene closes the period of testing with divine provision and completes the sequence of wilderness formation before Jesus enters public life.
+\end{itemize}
+\subsection{The Beginning of Jesus' Public Career}
+
+\paragraph{The Arrest of John and the Beginning of Jesus' Proclamation (1:14--15)}
+
+\begin{itemize}
+    \item \textbf{John is handed over (1:14):} Mark uses John's arrest as the transition from the wilderness preparation to Jesus' public career. The verb \textit{paradidomi} (``hand over'') will recur throughout the passion narrative, where Jesus himself is handed over. This creates an early structural link between John's fate and Jesus' eventual fate. Josephus, \textit{Antiquities} 18.119, supplies the political event: Antipas arrests John because his influence has become dangerous. Mark makes that event the narrative signal for Jesus to begin.
+
+    \item \textbf{Jesus comes into Galilee (1:14):} The movement from the wilderness into Galilee follows the pattern of Josephus's own return to public life after his time with Bannus (\textit{Life} \S 12). Mark relocates the emergence into a regional mission and gives Galilee a prophetic identity through Isaiah 9:1--2, where the region of Galilee is associated with the appearance of a great light. The geographical movement therefore carries both the Josephan biographical pattern and the scriptural promise of illumination.
+
+    \item \textbf{Proclaiming the good news of God (1:14):} The proclamation continues the opening use of \textit{euangelion} (1:1). Isaiah 52:7 supplies the herald who announces peace and salvation; Isaiah 40:9 announces the arrival of God. Mark makes Jesus the herald and the event being heralded at once: he announces God's approaching reign through his own public appearance.
+
+    \item \textbf{The kingdom of God has drawn near (1:15):} The announcement draws on the restoration language of Isaiah 52:7 and 59:20, and the royal rule of Psalm 96:10 and 97:1. The phrase \textit{engiken h\=e basileia tou theou} gives the proclamation an immediate force. The kingdom is approaching within the narrative, and the hearer is called to respond now.
+
+    \item \textbf{Repent and believe in the good news (1:15):} The call to repentance returns to the moral preparation associated with John's baptism in 1:4. The pairing of repentance and belief gives the audience a practical response to the proclamation. Mark's sequence is deliberate: John prepares a people through repentance; Jesus announces the divine rule for which that preparation has made them ready.
+\end{itemize}
+
+\paragraph{The Calling of the First Disciples (1:16--20)}
+
+\begin{itemize}
+    \item \textbf{Simon and Andrew fishing (1:16):} Mark introduces the first followers through an ordinary occupation and a recognizable economic setting. The fishing imagery has a scriptural precedent in Jeremiah 16:16, where God sends for fishers to gather people, and in Habakkuk 1:14--17, where human beings are caught like fish. The image can carry both recruitment and judgment associations. Here Mark redirects it toward the formation of Jesus' community.
+
+    \item \textbf{The call to become fishers of people (1:17):} The phrase \textit{halieis anthr\=op\=on} transforms the brothers' occupation into a metaphor for their new work. Jeremiah 16:16 is the strongest scriptural antecedent for the image of fishers sent out to gather people. The transformation is also practical: Jesus recruits people whose existing work already involves coordinated labor, repeated effort, and bringing a catch back to a shared point. The call turns familiar work into a model for collective mission.
+
+    \item \textbf{They leave their nets and follow (1:18):} The immediate response follows the succession pattern in 1 Kings 19:19--21. Elijah finds Elisha plowing; Elisha leaves his oxen, follows Elijah, and enters the prophetic vocation. Mark recasts this transfer of allegiance through fishermen leaving their nets. The Elijah-Elisha sequence is especially significant because it establishes a model of a senior prophetic figure recruiting a successor who abandons his former livelihood.
+
+    \item \textbf{James and John in the boat with Zebedee (1:19):} The second pair extends the recruitment scene and establishes a group rather than a single successor. Their presence with their father and hired workers makes the cost of departure concrete: they leave both family and an operating livelihood. The detail gives the call social and economic weight.
+
+    \item \textbf{They leave Zebedee and follow Jesus (1:20):} The parallel with Elisha becomes sharper. Elisha leaves his father and household after Elijah's call; James and John leave their father and the family business. Mark has converted prophetic succession into the formation of a traveling group. The repeated response, ``they followed him'' (\textit{\=ekolouth\=esan aut\=o}), establishes the defining relationship of discipleship that will govern the rest of the narrative.
+\end{itemize}
+
+\paragraph{Teaching and Exorcism in Capernaum (1:21--28)}
+
+\begin{itemize}
+    \item \textbf{Entering Capernaum and teaching in the synagogue (1:21):} Jesus' first public appearance in Galilee takes place in a synagogue, a recognizable institution of local communal life. Josephus describes synagogues as places of assembly and instruction; see \textit{Life} \S 277 and \textit{War} 2.289--292. The setting allows Mark to present Jesus' authority before an assembled community, rather than introducing him first through a private encounter.
+
+    \item \textbf{The crowd is astonished at his teaching (1:22):} The response establishes authority as a recurring measure of Jesus' public standing. Mark contrasts Jesus' teaching with that of the scribes, whose authority is derivative and interpretive. The contrast prepares for the repeated question of who has authority to teach, forgive, heal, and command spirits.
+
+    \item \textbf{The man with an unclean spirit (1:23--24):} The exorcism introduces a supernatural opponent who recognizes Jesus' identity before the human audience does. The spirit's address, ``the Holy One of God'' (\textit{ho hagios tou theou}), adds a new designation to the Son-of-God identity announced in 1:1 and 1:11. The scene also draws on the ancient Jewish tradition of expelling demons through authoritative names and commands. Josephus, \textit{Antiquities} 8.45--49, describes Solomon's knowledge of exorcistic practices and Eleazar's public expulsion of a demon before Vespasian and his officers. That account supplies a particularly relevant precedent for an exorcism performed before witnesses as a demonstration of authority.
+
+    \item \textbf{Jesus rebukes the spirit and commands it to be silent (1:25):} The command \textit{phim\=oth\=eti} (``be silenced'') presents Jesus' authority as effective without ritual apparatus or invocation of another power. This is the distinction from the Solomonic exorcism tradition: Josephus's Eleazar uses a ring, a prescribed root, and Solomon's incantations; Mark's Jesus commands directly. The contrast makes the scene a demonstration of superior authority.
+
+    \item \textbf{The spirit convulses the man and comes out (1:26):} The physical disturbance makes the expulsion visible to the assembled witnesses. The spirit's departure confirms the authority demonstrated by the command. Mark gives the event a public conclusion rather than leaving the exorcism as an invisible spiritual claim.
+
+    \item \textbf{The crowd asks what this new teaching is (1:27):} The crowd joins the exorcism and the teaching into one demonstration. Jesus' authority is new because his words produce an immediate result, including command over unclean spirits. This response introduces the central public question that will recur throughout the Gospel: what kind of authority does Jesus possess?
+
+    \item \textbf{The report spreads throughout Galilee (1:28):} The report extends the scene beyond Capernaum and begins the process by which Jesus' reputation gathers an audience. It also sets up the crowds who will seek him in the following episodes.
+\end{itemize}
+
+\paragraph{The Healing of Simon's Mother-in-Law (1:29--31)}
+
+\begin{itemize}
+    \item \textbf{Jesus enters the house of Simon and Andrew (1:29):} The movement from synagogue to household shifts the demonstration of authority from public assembly to domestic life. The house becomes an important setting for Mark's account of the community forming around Jesus.
+
+    \item \textbf{Simon's mother-in-law lies sick with a fever (1:30):} The episode introduces illness as a problem affecting an ordinary household. Its inclusion immediately after the public exorcism broadens Jesus' work from control over spirits to the restoration of bodily health. The woman is identified through her relationship to Simon, placing the healing inside the developing circle of disciples.
+
+    \item \textbf{Jesus takes her by the hand and lifts her up (1:31):} The gesture recalls the healing actions of Elisha, particularly the restoration of the Shunammite woman's son in 2 Kings 4:32--37, where the prophet physically approaches the child and the life of the household is restored. The parallel is thematic and gestural rather than an exact reproduction. Mark's \textit{egeiren aut\=en} (``raised her'') also gives the healing a vocabulary that will acquire greater significance in the resurrection narrative.
+
+    \item \textbf{The fever leaves her immediately (1:31):} The immediacy of the recovery confirms the effectiveness of Jesus' action. The terse account contrasts with the more elaborate ritual procedures associated with ancient healing and exorcism narratives.
+
+    \item \textbf{She begins to serve them (1:31):} Her immediate service (\textit{di\=ekonei autois}) demonstrates complete restoration and gives the healing a social consequence. She returns directly to participation in the household's shared life. The verb also introduces service as a recurring value in Mark, culminating in the declaration that the Son of Man came to serve (10:45).
+\end{itemize}
+
+\paragraph{The Evening Healings (1:32--34)}
+
+\begin{itemize}
+    \item \textbf{The sick and demon-possessed are brought to Jesus (1:32):} The private healing in Simon's house becomes a communal event. The people wait until sunset, when the Sabbath has ended, before bringing the sick. The detail places Jesus' work within the ordinary religious calendar and shows the practical effect of Sabbath restrictions on communal care.
+
+    \item \textbf{The whole city gathers at the door (1:33):} The doorway becomes a meeting point between the household and the surrounding population. Mark enlarges the scale of the healing activity while retaining the domestic setting. The house of a disciple functions as a place where the wider community can receive help.
+
+    \item \textbf{Jesus heals many and casts out many demons (1:34):} The paired actions complete the opening demonstration of Jesus' authority over bodily illness and spiritual affliction. The command that the demons remain silent continues the secrecy motif introduced in 1:25. Their recognition of Jesus' identity does not give them the right to announce it.
+\end{itemize}
+\paragraph{Withdrawal, Search, and the Galilean Circuit (1:35--39)}
+
+\begin{itemize}
+    \item \textbf{Jesus withdraws before dawn to pray (1:35):} The withdrawal continues the wilderness pattern established in 1:12--13. The deserted place (\textit{er\=emon topon}) recalls Elijah's withdrawal in 1 Kings 19:4--9, where the prophet retreats from public danger and encounters God. Mark gives the withdrawal a different function: Jesus returns from solitude ready to extend his mission. The scene also establishes prayer as the source of his independence from the demands of the crowds.
+
+    \item \textbf{Simon and the others search for Jesus (1:36--37):} The disciples' pursuit reverses the earlier recruitment sequence. They have followed Jesus out of their former occupations, and now they attempt to locate him and bring him back to the waiting population. The episode exposes an emerging tension between Jesus' mission and the expectations of those closest to him.
+
+    \item \textbf{Jesus refuses to return to the crowd and proposes visiting other towns (1:38):} His decision establishes the geographical scope of the mission. The prophetic circuit of Elijah and Elisha in 1 Kings 17--19 and 2 Kings 2--8 supplies a useful model for a prophet whose work extends across a region. Mark makes proclamation, rather than the continued satisfaction of one town's demands, the governing purpose of Jesus' movement.
+
+    \item \textbf{Jesus travels throughout Galilee, preaching and expelling demons (1:39):} The summary consolidates the two activities already demonstrated in Capernaum: authoritative teaching and exorcism. The reference to synagogues gives the circuit an institutional setting. Josephus's descriptions of Galilean synagogues in \textit{Life} \S\S 277, 280, and 293 provide the regional context. The passage closes the opening Capernaum sequence by turning a series of individual demonstrations into an established public ministry.
+\end{itemize}
+
+\subsection{The Fate of the Forerunner and the Identity of the Messiah}
+
+\paragraph{The Death of John the Baptizer (6:14--29)}
+
+\begin{itemize}
+    \item \textbf{Herod hears reports about Jesus (6:14--16):} Mark returns to the Herodian setting introduced through John's arrest. Josephus, \textit{Antiquities} 18.109--119, supplies the political actors and the conflict surrounding John. Mark adds the reports that Jesus is John raised from the dead, Elijah, or one of the prophets. The alternatives place Jesus inside a succession of prophetic figures, while Herod's conclusion that John has returned makes the execution narrative the explanation for his fear.
+
+    \item \textbf{Herod has John arrested and imprisoned (6:17):} This is the central historical framework supplied by Josephus, \textit{Antiquities} 18.119. Antipas imprisons John at Machaerus because he fears the influence John has acquired over the population. Mark retains the arrest and imprisonment but changes the explanation of the conflict into a personal and scriptural confrontation over Herod's marriage.
+
+    \item \textbf{Herodias and the marriage prohibition (6:17--18):} Josephus, \textit{Antiquities} 18.109--110, recounts Antipas's marriage to Herodias, who had been married to Herod, the son of Herod the Great. Mark identifies the former husband as Philip, a genealogical complication that appears to conflate Herod II with Philip the tetrarch. The prohibition itself comes from Leviticus 18:16 and 20:21, which forbid taking a brother's wife. Mark turns Josephus's account of a politically dangerous preacher into the familiar scriptural conflict between a prophet and a royal household.
+
+    \item \textbf{Herodias wants John killed, while Herod protects him (6:19--20):} The arrangement recalls Jezebel's hostility toward Elijah in 1 Kings 19:1--2, with the royal woman seeking the prophet's death. Josephus supplies the characterization of John as a righteous and pious man (\textit{Antiquities} 18.116). Mark combines the Josephan characterization with the Elijah narrative: the prophet's moral authority makes him dangerous to the royal household, while the ruler remains reluctant to destroy him.
+
+    \item \textbf{Herod's birthday banquet (6:21):} The banquet introduces the narrative mechanism through which John will be killed. The closest scriptural banquet structures are Pharaoh's birthday feast in Genesis 40:20--22, where a court official is executed, and Ahasuerus's royal banquets in Esther. Esther is particularly useful for the sequence that follows: a ruler makes a promise before his guests, a woman makes a request, and the ruler's public commitment becomes the instrument of another person's death.
+
+    \item \textbf{Herodias's daughter dances before the guests (6:22):} Josephus, \textit{Antiquities} 18.136, identifies Herodias's daughter as Salome. The dancing daughter is the narrative hinge that allows Mark to connect the banquet with the request for John's death. Esther supplies a broader court-intrigue context, although the dancing episode itself has no close equivalent in Esther. Mark's use of the daughter is therefore a compositional addition to the Josephan account.
+
+    \item \textbf{Herod promises her whatever she asks (6:22--23):} The wording closely follows Ahasuerus's offer to Esther in Esther 5:3 and 5:6, and 7:2: the king promises to grant her request, even to half his kingdom. Mark transfers the royal promise into a banquet scene and makes it the trap that determines John's fate. This is one of the clearest extended narrative parallels in the episode.
+
+    \item \textbf{The daughter consults her mother, who demands John's head (6:24--25):} The mother-daughter exchange supplies the decisive reversal of the Esther pattern. Esther requests the exposure and punishment of Haman; Herodias uses her daughter's access to the king to demand the death of John. The Elijah-Jezebel conflict in 1 Kings 19 and 21 supplies the underlying prophetic hostility, while Josephus supplies the historical execution of John. Mark has joined the Josephan event to a court-banquet plot in which a royal promise becomes fatal.
+
+    \item \textbf{Herod is distressed but unwilling to break his oath (6:26):} The distress is part of Mark's characterization of a ruler trapped by his own public performance. The scene has a general scriptural analogue in Darius's distress over the decree that condemns Daniel (Daniel 6:14), but the more immediate narrative cause is the banquet oath just made before the assembled guests. The detail gives the execution its mechanism: Herod's concern for his reputation overrides his reluctance to kill John.
+
+    \item \textbf{The executioner brings John's head on a platter (6:27--28):} Josephus, \textit{Antiquities} 18.119, supplies John's execution. Mark adds the grotesque banquet presentation, completing the reversal of the celebratory meal into a scene of death. The term \textit{spekoulator} is a Latin military loanword for a member of the imperial guard or an attendant performing security and execution duties. Its presence gives the scene a distinctly Roman institutional texture.
+
+    \item \textbf{John's disciples retrieve and bury his body (6:29):} Josephus reports John's execution but does not provide this burial episode. Mark gives John's followers the role of retrieving the body and placing it in a tomb. The action also prepares for the later burial of Jesus: in both cases, followers take responsibility for the body after an execution. The burial closes John's narrative and leaves his fate as a precedent for the fate awaiting Jesus.
+\end{itemize}
+
+\paragraph{The Confession at Caesarea Philippi (8:27--30)}
+
+\begin{itemize}
+    \item \textbf{The journey to Caesarea Philippi (8:27):} The location is politically charged. Caesarea Philippi was rebuilt by Philip the tetrarch and named in honor of Caesar Augustus; Josephus discusses the region and its rulers in \textit{Antiquities} 18.28 and \textit{War} 3.443. Mark places the question of Jesus' identity in a territory marked by Roman imperial patronage. The setting prepares the contrast between the identity claimed for Jesus and the claims attached to imperial rule.
+
+    \item \textbf{The competing identifications: John, Elijah, or one of the prophets (8:27--28):} The answers return to the identities introduced earlier. John connects Jesus to the recently executed prophet; Elijah connects him to the promised returning prophet of Malachi 3:23--24; and the unnamed prophet recalls the expectation of a prophet like Moses in Deuteronomy 18:15--18. The list shows that the public has recognized Jesus as a prophetic figure while failing to identify his particular role.
+
+    \item \textbf{Peter declares Jesus to be the Christ (8:29):} The confession returns to the royal identification announced in Mark 1:1 and Psalm 2:2, 6--8. The setting at Caesarea Philippi adds a Josephan political dimension. In \textit{War} 3.399--408, Josephus recounts the oracle that someone from Judea would become ruler of the world and applies it to Vespasian; in \textit{War} 6.312--313, he again interprets prophetic expectation in relation to Vespasian's accession. Mark places the confession of Jesus as the Messiah in a landscape associated with the Roman ruler whom Josephus presents as the fulfillment of Judean prophecy. The two claims compete for the same prophetic language of sovereignty.
+
+    \item \textbf{Jesus orders the disciples to tell no one (8:30):} The command preserves the distinction between public speculation and the identity disclosed to the disciples. It also contrasts with Josephus's public application of the Judean oracle to Vespasian. Mark's messianic identity remains concealed because its meaning is inseparable from the suffering and death that Jesus is about to explain.
+\end{itemize}
+
+\paragraph{The First Prediction of the Passion (8:31--32)}
+
+\begin{itemize}
+    \item \textbf{The Son of Man must suffer (8:31):} The title draws on Daniel 7:13, where one like a son of man approaches the Ancient of Days and receives dominion. Mark joins that exalted figure to the suffering righteous man of Wisdom 2:12--20 and the servant of Isaiah 52:13--53:12. The conjunction is central to the Gospel's construction: the figure destined for divine authority must first undergo rejection and death.
+
+    \item \textbf{Rejection by the elders, chief priests, and scribes (8:31):} The verb \textit{apodokimaz\=o} recalls Psalm 118:22 (117:22 LXX), the stone rejected by the builders. Mark uses the image to characterize the rejection of Jesus by Jerusalem's leadership. The three groups also anticipate the institutional authorities who will participate in the trial.
+
+    \item \textbf{He will be killed (8:31):} Wisdom 2:20 supplies the language of the righteous man's condemnation to a shameful death; Isaiah 53:7--8 supplies the servant led to slaughter and cut off from the land of the living. These texts give the prediction its governing pattern: the righteous figure is condemned by those who oppose him, and his death becomes the means through which his identity is disclosed.
+
+    \item \textbf{After three days he will rise (8:31):} Hosea 6:2 provides the third-day restoration formula: ``After two days he will revive us; on the third day he will raise us up.'' Jonah 1:17 supplies the three-day period in the belly of the great fish. Mark combines restoration language with the narrative pattern of descent and return. The prediction also establishes the time phrase that will recur in the subsequent passion predictions.
+
+    \item \textbf{Jesus speaks openly (8:32):} The phrase \textit{parr\=esia ton logon elalei} marks a change in the narrative. The identity concealed in 8:30 is now explained through suffering and resurrection. Peter's reaction in the following verse exposes the distance between recognizing Jesus as Messiah and understanding what Mark makes that title mean.
+\end{itemize}
+
+\paragraph{Peter's Rebuke and the Cost of Discipleship (8:32--9:1)}
+
+\begin{itemize}
+    \item \textbf{Peter takes Jesus aside and rebukes him (8:32):} Peter's response exposes the conflict between the expected victorious Messiah and Mark's suffering Messiah. The rebuke also reverses the relationship established at the confession: Peter has correctly named Jesus, but now attempts to direct what that identity is allowed to mean. The scene begins the sustained correction of the disciples' understanding.
+
+    \item \textbf{Jesus rebukes Peter as Satan (8:33):} The exchange returns to the wilderness temptation in 1:12--13. There Satan tested Jesus' fidelity; here Peter unwittingly performs the same adversarial function by opposing the path of suffering. The wording, \textit{hypage opis\=o mou, Satana}, recalls the command to Satan to depart. Mark makes the opposition internal to Jesus' own following: the danger comes through a disciple who cannot accept the necessity of the passion.
+
+    \item \textbf{Peter's mind is set on human things (8:33):} The contrast between divine and human concerns explains the failure. Peter evaluates the Messiah through ordinary expectations of power, honor, and survival. The scene prepares for the following teaching, in which the same reversal will be demanded of every follower.
+
+    \item \textbf{The crowd is called together with the disciples (8:34):} The teaching expands beyond the inner group. Mark makes the demands of discipleship public and general, addressing the audience as well as the characters. The call to follow Jesus now includes the possibility of suffering.
+
+    \item \textbf{Taking up the cross (8:34):} The image draws on the Roman practice of compelling condemned persons to carry the crossbeam to execution. It gives the metaphor a concrete political and bodily force for a Roman audience. The disciple's path is identified with the condemned figure's journey toward death.
+
+    \item \textbf{Losing one's life to save it (8:35):} The paradox is grounded in the language of surrender and preservation found in the scriptural tradition of the righteous sufferer. Wisdom 3:1--9 presents the souls of the righteous as secure despite apparent destruction; 2 Maccabees 7 develops the same principle through martyrs who accept death in expectation of divine restoration. Mark turns this conviction into a rule of discipleship.
+
+    \item \textbf{Gaining the world but forfeiting one's life (8:36--37):} The question recalls the wisdom tradition's critique of wealth and worldly advantage. Psalm 49:7--9 asks what ransom can redeem a life; Ecclesiastes 2:10--11 describes the emptiness of acquiring everything while facing death. Mark makes the value of life exceed all material acquisition.
+
+    \item \textbf{Being ashamed of Jesus and his words (8:38):} The warning reverses the social pressure that governs the disciples' behavior. Public allegiance to Jesus may bring humiliation and danger; disowning him carries a consequence at the final judgment. The coming of the Son of Man in glory draws on Daniel 7:13--14, where the human-like figure receives universal dominion.
+
+    \item \textbf{The Son of Man coming in the glory of his Father with the holy angels (8:38):} Daniel 7 supplies the enthroned human figure and universal authority; Zechariah 14:5 supplies the Lord's arrival accompanied by holy ones. The combination links the suffering figure to the future judge and ruler.
+
+    \item \textbf{Some standing there will see the kingdom come with power (9:1):} The saying bridges the teaching on suffering and the transfiguration that follows. Its language of the kingdom arriving in power prepares for the mountain revelation, where three disciples receive a vision of Jesus' transformed glory.
+\end{itemize}
+
+\paragraph{The Transfiguration (9:2--8)}
+
+\begin{itemize}
+    \item \textbf{Six days later (9:2):} The interval recalls Exodus 24:16, where the cloud covers Mount Sinai for six days before God calls Moses from within it. This is a strong structural parallel: Mark's six-day interval leads directly to a mountain, a cloud, and a divine voice. The timing signals that the scene is constructed as a new Sinai revelation.
+
+    \item \textbf{Jesus takes Peter, James, and John up a high mountain (9:2):} The three companions recall Moses' select companions at Sinai in Exodus 24:1, 9, while the mountain setting establishes the revelation as an encounter with divine presence. Mark uses the same three disciples who will later accompany Jesus at Gethsemane. Their privileged access to glory is paired with their subsequent proximity to his anguish.
+
+    \item \textbf{Jesus is transfigured before them (9:2--3):} The transformation of Jesus' appearance draws on the radiance of Moses after speaking with God in Exodus 34:29--35. Mark intensifies the image: Jesus' clothes become dazzling white, beyond what any earthly fuller could produce. Daniel 7:9, with the Ancient of Days clothed in white, contributes the imagery of heavenly purity and glory. The transformation reveals the divine status already announced at the baptism.
+
+    \item \textbf{Elijah and Moses appear (9:4):} The two figures gather the principal prophetic and legal authorities around Jesus. Moses represents the Torah and the Sinai revelation; Elijah represents the prophetic tradition and the expectation of his return in Malachi 3:23--24. Their presence also recalls the two figures associated with divine revelation on Horeb/Sinai: Moses in Exodus 24 and Elijah in 1 Kings 19. Mark presents Jesus in relation to both traditions and then places him above them through the voice that follows.
+
+    \item \textbf{Peter proposes three dwellings (9:5--6):} Peter's suggestion reflects his failure to understand the event. The three shelters may evoke the Feast of Booths, when Israel dwelt in temporary structures in remembrance of the wilderness journey (Leviticus 23:42--43). The proposal attempts to preserve the revelation as a continuing encampment. Mark explains Peter's confusion directly, making the remark a sign of the disciples' inability to interpret what they witness.
+
+    \item \textbf{A cloud overshadows them (9:7):} The cloud is the central sign of divine presence in Exodus 24:15--18 and 40:34--38. It also recalls the cloud that guides Israel in the wilderness in Exodus 13:21. Mark's cloud therefore identifies the mountain scene as a divine manifestation continuous with the Exodus revelation.
+
+    \item \textbf{The voice declares Jesus the beloved Son (9:7):} The declaration repeats the baptismal identification from Mark 1:11, joining Psalm 2:7 and the beloved son of Genesis 22:2. The repetition confirms the identity of Jesus to the three witnesses. The additional command, ``Listen to him'' (\textit{akouete autou}), recalls Deuteronomy 18:15, where Moses promises that God will raise up a prophet like himself and commands Israel to listen to him. Jesus is thereby presented as the authoritative successor to Moses.
+
+    \item \textbf{Moses and Elijah disappear; Jesus remains alone (9:8):} The disappearance of the two figures leaves Jesus as the sole object of the disciples' attention. The narrative resolves the three-person arrangement Peter proposed: the revelation does not establish three parallel authorities. The command to listen to Jesus governs the scene's meaning.
+\end{itemize}
+
+\paragraph{The Descent and the Question of Elijah (9:9--13)}
+
+\begin{itemize}
+    \item \textbf{Jesus orders silence until the Son of Man has risen (9:9):} The secrecy command continues the pattern established after Peter's confession. The disciples have seen Jesus' glory, but its meaning remains incomplete until the passion and resurrection. Mark makes the resurrection the interpretive key to the transfiguration.
+
+    \item \textbf{The disciples discuss what rising from the dead means (9:10):} Their confusion exposes the distance between witnessing a divine revelation and understanding the suffering sequence Jesus has announced. The question also allows Mark to connect the transfiguration directly to the expected return of Elijah.
+
+    \item \textbf{The scribes say Elijah must come first (9:11):} The question draws on Malachi 3:23--24, where Elijah is sent before the great and terrible day of the Lord. The disciples understand the prophetic timetable but do not yet understand how Jesus' suffering fits into it.
+
+    \item \textbf{Elijah comes first and restores all things (9:12):} The restoration language recalls Malachi's promise that Elijah will turn the hearts of parents and children. Jesus accepts the expectation while introducing the suffering of the Son of Man. The two strands are deliberately brought together: the restoration promised by prophecy passes through rejection and suffering.
+
+    \item \textbf{Elijah has already come and was treated as people pleased (9:13):} Mark identifies the returning Elijah with John the Baptizer. The fate of John, recounted in 6:14--29, becomes the interpretive precedent for Jesus' own rejection. The Elijah-John connection is therefore more than a resemblance in clothing and wilderness location: John's execution supplies the narrative pattern for the fate of the coming Son of Man.
+\end{itemize}
+
+\paragraph{The Healing of the Boy with an Unclean Spirit (9:14--29)}
+
+\begin{itemize}
+    \item \textbf{The disciples are surrounded by a crowd and disputing scribes (9:14):} The scene returns Jesus from the private mountain revelation to public conflict. The contrast is deliberate: the disciples have witnessed Jesus' glory but remain unable to exercise his authority. The scribes' presence restores the public controversy that has accompanied Jesus since Capernaum.
+
+    \item \textbf{A father brings his son, who has a spirit that prevents speech (9:17--18):} The symptoms combine speechlessness, convulsions, and physical danger. Mark presents the affliction in the language of spirit possession, while the father's account gives it a concrete domestic cost. The episode continues the healing thread in which Jesus' authority reaches into the ordinary suffering of households.
+
+    \item \textbf{The disciples have been unable to cast out the spirit (9:18):} Their failure distinguishes delegated authority from Jesus' own command. The earlier commission and successful exorcisms have not made the disciples independently capable. The episode exposes the gap between their status as followers and their actual understanding of the power they have been given.
+
+    \item \textbf{Jesus calls the generation faithless (9:19):} The rebuke recalls Moses' complaint against Israel in Deuteronomy 32:5, 20, where the people are described as a crooked and faithless generation. The wilderness setting of the transfiguration sequence makes this Mosaic language especially apt: Jesus confronts a generation that repeats Israel's failure to trust God.
+
+    \item \textbf{The spirit throws the boy into convulsions (9:20--22):} The description intensifies the destructive character of the affliction. The spirit repeatedly throws the child into fire and water, threatening his life. The pairing of fire and water creates a comprehensive image of danger and recalls the destructive forces from which God delivers Israel in the Exodus and wilderness traditions.
+
+    \item \textbf{The father's appeal, ``If you are able'' (9:22--23):} Jesus turns the conditional request back upon the father: ``All things are possible for the one who believes.'' The exchange makes faith the issue of the episode. The father's response, ``I believe; help my unbelief'' (9:24), gives the narrative a compact expression of divided trust, and provides the audience with a human response to the demand for faith.
+
+    \item \textbf{Jesus commands the spirit to leave and never return (9:25):} The command is direct and final. It contrasts with the repeated failure of the disciples and confirms that Jesus' authority does not depend on ritual technique. The prohibition against returning gives the healing a definitive character.
+
+    \item \textbf{The boy appears dead, but Jesus takes him by the hand and raises him (9:26--27):} The gesture recalls the healing of the Shunammite woman's son by Elisha in 2 Kings 4:32--37. Elisha enters the room, stretches himself over the child, and the child returns to life; Mark's Jesus takes the boy's hand and raises him. The verbal choice \textit{egeiren auton} (``he raised him'') gives the healing resurrection language. The Elisha pattern is transformed into an exorcism and restoration performed by command and touch.
+
+    \item \textbf{The disciples ask privately why they could not cast out the spirit (9:28--29):} Jesus answers that this kind can come out only through prayer. The explanation returns to the dependence on God that the disciples failed to display. It also links the episode with Jesus' own withdrawal to pray in 1:35 and his prayer in Gethsemane in 14:32--42.
+\end{itemize}
+\paragraph{The Second Prediction of the Passion (9:30--32)}
+
+\begin{itemize}
+    \item \textbf{Jesus passes through Galilee privately (9:30):} The withdrawal creates a contrast between Jesus' developing understanding of his fate and the disciples' continued misunderstanding. The private journey also recalls the earlier movement through Galilee in 1:39, but the subject of the teaching has now changed from public proclamation to the coming passion.
+
+    \item \textbf{The Son of Man will be handed over (9:31):} The verb \textit{paradidotai} continues the language used for John's arrest in 1:14 and anticipates Jesus' betrayal and delivery to the authorities. The passive construction leaves the agent unstated while presenting the event as part of the divinely determined course of the narrative. The prediction again combines the exalted Son of Man of Daniel 7 with the suffering righteous figure of Isaiah 53 and Wisdom 2.
+
+    \item \textbf{He will be killed and rise after three days (9:31):} The prediction repeats the sequence from 8:31. The third-day restoration language recalls Hosea 6:2, while the suffering and death of the righteous figure continue the pattern of Wisdom 2:12--20 and Isaiah 53. Repetition makes the passion an established element of Jesus' mission rather than an unforeseen interruption.
+
+    \item \textbf{The disciples do not understand and are afraid to ask (9:32):} Their silence contrasts with Peter's earlier attempt to correct Jesus. The disciples have moved from confident opposition to fearful incomprehension. Mark uses this failure to prepare for the teaching on status and service that follows.
+\end{itemize}
+
+\paragraph{The Dispute over Greatness (9:33--37)}
+
+\begin{itemize}
+    \item \textbf{The disciples argue about who is greatest (9:33--34):} The dispute reveals that the disciples still understand their association with Jesus in terms of rank and honor. It follows directly after the prediction of his humiliation and death, exposing the gap between Jesus' announced fate and their expectations of advancement.
+
+    \item \textbf{Jesus asks what they were discussing (9:33):} The question draws out the contradiction without immediately resolving it. The disciples' silence repeats the pattern of 9:32: they know their argument conflicts with what Jesus has taught, but they have not abandoned the assumptions that produced it.
+
+    \item \textbf{The first must be last and servant of all (9:35):} The reversal of rank is central to Mark's construction of the community. The saying anticipates 10:42--45, where Jesus explicitly contrasts the domination exercised by rulers with the service required of his followers. The principle also recalls the servant ideal in Isaiah 52:13--53:12, where the one who is exalted first accepts humiliation.
+
+    \item \textbf{Jesus places a child among them (9:36):} The child represents a person with little social status or power in the household hierarchy. The action makes the teaching visible: the community's standing is measured by how it receives those who cannot offer rank, influence, or reciprocal advantage.
+
+    \item \textbf{Receiving the child means receiving Jesus and the one who sent him (9:37):} The chain of reception establishes the theological value of hospitality toward the socially insignificant. The saying gives ordinary acts of welcome a direct relation to divine service. It also anticipates Mark's later attention to children and vulnerable people as tests of the disciples' conduct.
+\end{itemize}
+
+\paragraph{The Unrecognized Exorcist (9:38--41)}
+
+\begin{itemize}
+    \item \textbf{John reports that someone outside the group is casting out demons in Jesus' name (9:38):} The episode introduces a boundary dispute within the emerging movement. The man performs the same work as Jesus' disciples, but he does not belong to their immediate company. The question is whether authority depends on formal membership in the group or on the work being performed.
+
+    \item \textbf{The disciples tried to stop him because he was not following them (9:38):} Their objection reveals an institutional instinct to control access and authority. This is the opposite of the lesson about receiving the child: the disciples are concerned with protecting their own position rather than recognizing beneficial work performed by someone outside their circle.
+
+    \item \textbf{Jesus tells them not to stop him (9:39--40):} Jesus rejects the attempt to monopolize his name. The principle that whoever is not against them is for them gives the movement a broader boundary than the disciples themselves would impose. The saying is particularly significant for a community whose members may encounter assistance, sympathy, or cooperation from people who do not formally belong to it.
+
+    \item \textbf{A cup of water given in Jesus' name will be remembered (9:41):} The small act of hospitality receives explicit value. The cup of water is an ordinary service, yet it becomes significant through the giver's recognition of Jesus. The saying brings the teaching down from questions of authority and group membership to the smallest practical expression of solidarity.
+\end{itemize}
+
